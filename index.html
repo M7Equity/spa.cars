@@ -1,23 +1,14 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SYNAPTICA — Garagens &amp; Concessionárias | Infraestrutura de Aquisição e Triagem</title>
-  <meta name="description" content="Infraestrutura subnichada da Synaptica para garagens e concessionárias: compra ou aluguel de sistema, triagem 24h no WhatsApp, frentes de financiamento, consórcio e troca e base estruturada para tráfego pago." />
+  <title>SYNAPTICA — Garagens &amp; Concessionárias | Telemetria, Triagem &amp; Yield Automotivo</title>
+  <meta name="description" content="Infraestrutura subnichada da Synaptica para garagens e concessionárias: Contrast Flow, ecossistema matriz vs. subnichos, triagem 24h no WhatsApp, reativação de base e SEO/GEO/AIO." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://garagens.synaptica.com.br/" />
-  <meta property="og:type" content="website" />
-  <meta property="og:locale" content="pt_BR" />
-  <meta property="og:url" content="https://garagens.synaptica.com.br/" />
-  <meta property="og:site_name" content="Synaptica · Garagens &amp; Concessionárias" />
-  <meta property="og:title" content="SYNAPTICA — Garagens &amp; Concessionárias | Infraestrutura de Aquisição e Triagem" />
-  <meta property="og:description" content="Compra ou aluguel de infraestrutura, triagem 24h no WhatsApp e captação subnichada para garagens e concessionárias." />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="SYNAPTICA — Garagens &amp; Concessionárias" />
-  <meta name="twitter:description" content="Triagem 24h no WhatsApp, frentes automotivas e rastreio de origem para garagens e concessionárias." />
+  <meta name="theme-color" content="#090D16" />
 
-  <!-- Schema.org AutoDealer & LocalBusiness -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -25,7 +16,6 @@
     "name": "Synaptica — Garagens & Concessionárias",
     "alternateName": ["SYNAPTICA", "Synaptica Automotivo"],
     "url": "https://garagens.synaptica.com.br/",
-    "description": "Infraestrutura subnichada, triagem 24h no WhatsApp e base pronta para tráfego pago voltada a garagens e concessionárias (financiamento, consórcio, troca e upgrade).",
     "telephone": "+55-69-98108-7781",
     "address": {
       "@type": "PostalAddress",
@@ -33,814 +23,551 @@
       "addressRegion": "RO",
       "addressCountry": "BR"
     },
-    "sameAs": [
-      "https://synaptica.com.br/",
-      "https://synaptica.com.br/scale",
-      "https://synaptica.com.br/spadivi",
-      "https://wa.me/5569981087781"
-    ],
     "areaServed": [
-      {
-        "@type": "City",
-        "name": "Porto Velho",
-        "containedInPlace": { "@type": "State", "name": "Rondônia", "addressCountry": "BR" }
-      },
-      {
-        "@type": "State",
-        "name": "Rondônia",
-        "addressCountry": "BR"
-      },
-      {
-        "@type": "Country",
-        "name": "Brasil"
-      }
+      { "@type": "City", "name": "Porto Velho" },
+      { "@type": "State", "name": "Rondônia" },
+      { "@type": "Country", "name": "Brasil" }
     ]
   }
   </script>
 
-  <!-- Tailwind CSS via CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
-
-  <!-- Tipografia Editorial (Cormorant Garamond) + UI/Corpo (Plus Jakarta Sans & Inter) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
-    rel="stylesheet"
-  />
-
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
-            sans: ['"Plus Jakarta Sans"', '"Inter"', 'system-ui', 'sans-serif'],
-          },
-          colors: {
-            macallan: {
-              deep: '#4A2511',
-              rich: '#6E3B1E',
-              warm: '#8B4F2B',
-              soft: '#A96A43',
-              tint: '#F4EFEA',
-            },
-            stonegray: {
-              almost: '#F5F5F4',
-              frost: '#FAFAFA',
-              hairline: 'rgba(74, 37, 17, 0.14)',
-              ink: '#1C1917',
-              muted: '#57534E',
-            },
-          },
-        },
-      },
-    };
-  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <style>
     :root {
-      --bg-almost-white: #f5f5f4;
-      --bg-frost: #fafafa;
-      --macallan-deep: #4a2511;
-      --macallan-rich: #6e3b1e;
-      --macallan-warm: #8b4f2b;
-      --ink-primary: #1c1917;
-      --ink-secondary: #57534e;
-      --border-subtle: rgba(74, 37, 17, 0.14);
+      --bg-hero: #090D16;
+      --bg-slate: #1E293B;
+      --bg-asphalt: #F1F5F9;
+      --bg-light: #F8FAFC;
+      --cobalt: #2563EB;
+      --emerald: #10B981;
+      --amber: #F59E0B;
     }
 
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
+    html, body {
       margin: 0;
-      font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
-      color: var(--ink-primary);
-      background-color: var(--bg-almost-white);
-      /* Degradê sofisticado: cinza quase-branco com infusão suave de whisky Macallan */
-      background-image:
-        radial-gradient(circle at 88% 8%, rgba(110, 59, 30, 0.16) 0%, rgba(139, 79, 43, 0.06) 34%, transparent 62%),
-        radial-gradient(circle at 12% 38%, rgba(74, 37, 17, 0.08) 0%, transparent 48%),
-        linear-gradient(155deg, #fafafa 0%, #f4f3f1 36%, #efe8e2 76%, #e7dcd2 100%);
-      background-attachment: fixed;
-      min-height: 100vh;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: #090D16;
+      color: #0F172A;
       overflow-x: hidden;
     }
 
-    .editorial-title {
-      font-family: 'Cormorant Garamond', Georgia, serif;
-      letter-spacing: -0.02em;
+    .font-mono-tech { font-family: 'JetBrains Mono', ui-monospace, monospace; }
+
+    /* Contrast Flow: #090D16 -> #1E293B -> #F1F5F9 -> #F8FAFC */
+    .contrast-flow-shell {
+      background: linear-gradient(
+        180deg,
+        #090D16 0%,
+        #090D16 24%,
+        #1E293B 34%,
+        #334155 41%,
+        #F1F5F9 52%,
+        #F8FAFC 100%
+      );
     }
 
-    .macallan-band {
-      background: linear-gradient(135deg, #4a2511 0%, #6e3b1e 55%, #8b4f2b 100%);
+    /* Micro-interação tátil: brilho deslizando pela borda no hover */
+    .cta-gleam {
+      position: relative;
+      overflow: hidden;
+      transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 240ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .cta-gleam::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -120%;
+      width: 65%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.35), transparent);
+      transform: skewX(-22deg);
+      transition: left 520ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .cta-gleam:hover::after { left: 150%; }
+    .cta-gleam:hover { transform: translateY(-1px); }
+
+    /* Animações de telemetria SVG */
+    .beam-cobalt {
+      stroke-dasharray: 7 11;
+      animation: beamFlow 1.5s linear infinite;
+    }
+    .beam-emerald {
+      stroke-dasharray: 6 12;
+      animation: beamFlow 1.8s linear infinite;
+    }
+    @keyframes beamFlow { to { stroke-dashoffset: -72; } }
+
+    .orbit-spin {
+      transform-origin: 160px 160px;
+      animation: orbitRotate 18s linear infinite;
+    }
+    @keyframes orbitRotate { to { transform: rotate(360deg); } }
+
+    .pulse-ring {
+      animation: pulseRing 2.1s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+    @keyframes pulseRing {
+      0%, 100% { opacity: 0.55; transform: scale(0.96); }
+      50% { opacity: 1; transform: scale(1.18); }
     }
 
-    .macallan-subtle-gradient {
-      background: linear-gradient(145deg, rgba(250, 250, 250, 0.92) 0%, rgba(244, 239, 234, 0.88) 65%, rgba(232, 219, 208, 0.75) 100%);
+    /* Scrollytelling reveal */
+    .reveal-telemetry {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 600ms cubic-bezier(0.22, 1, 0.36, 1), transform 600ms cubic-bezier(0.22, 1, 0.36, 1);
     }
-
-    .glass-hairline {
-      background: rgba(255, 255, 255, 0.72);
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
-      border: 1px solid var(--border-subtle);
-    }
-
-    .route-card {
-      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease, background-color 0.22s ease;
-    }
-
-    .route-card:hover {
-      transform: translateY(-2px);
-      border-color: rgba(110, 59, 30, 0.42);
-      box-shadow: 0 14px 32px -18px rgba(74, 37, 17, 0.35);
-    }
-
-    .route-card.is-selected {
-      border-color: #4a2511;
-      background: linear-gradient(150deg, #ffffff 0%, #f7efe8 100%);
-      box-shadow: 0 16px 36px -18px rgba(74, 37, 17, 0.42);
+    .reveal-telemetry.is-visible {
+      opacity: 1;
+      transform: translateY(0);
     }
 
     .chip-btn.is-active {
-      background: linear-gradient(135deg, #4a2511 0%, #6e3b1e 100%);
-      color: #fafaf9;
-      border-color: #4a2511;
+      background: linear-gradient(135deg, #1D4ED8 0%, #2563EB 100%);
+      color: #FFFFFF;
+      border-color: #60A5FA;
+      box-shadow: 0 10px 26px -12px rgba(37, 99, 235, 0.7);
+    }
+
+    .route-card.is-selected {
+      border-color: #10B981;
+      box-shadow: 0 18px 36px -18px rgba(16, 185, 129, 0.45);
+    }
+
+    /* Bento hover micro-interações */
+    .bento-card:hover .geo-pin { transform: translateY(-4px) scale(1.08); }
+    .bento-card:hover .aio-quote { border-color: #2563EB; background: #EFF6FF; }
+    .bento-card:hover .bar-grow { transform: scaleY(1); }
+    .geo-pin { transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1); }
+    .aio-quote { transition: all 280ms cubic-bezier(0.22, 1, 0.36, 1); }
+    .bar-grow { transform-origin: bottom; transform: scaleY(0.55); transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1); }
+
+    @media (prefers-reduced-motion: reduce) {
+      .beam-cobalt, .beam-emerald, .orbit-spin, .pulse-ring { animation: none !important; }
+      .reveal-telemetry { opacity: 1; transform: none; transition: none; }
     }
   </style>
 </head>
 
-<body class="antialiased selection:bg-[#6E3B1E] selection:text-white">
-  <!-- Faixa superior discreta de telemetria e contexto -->
-  <div class="w-full border-b border-[#4A2511]/10 bg-[#FAFAFA]/80 backdrop-blur-sm">
-    <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-2 px-4 py-2.5 text-[11px] tracking-[0.14em] text-[#57534E] sm:px-6">
-      <span class="uppercase font-medium text-[#4A2511]">
-        SYNAPTICA · AQUISIÇÃO SUBNICHADA · TRIAGEM 24H NO WHATSAPP
+<body class="contrast-flow-shell antialiased selection:bg-[#2563EB] selection:text-white">
+  <!-- Barra de Scrollytelling (Telemetria de Rolagem) -->
+  <div class="fixed top-0 left-0 right-0 z-50 h-0.5 bg-slate-900/60">
+    <div id="scrollProgressBar" class="h-full w-0 bg-gradient-to-r from-[#2563EB] via-[#10B981] to-[#F59E0B] transition-[width] duration-75"></div>
+  </div>
+
+  <!-- Faixa Superior -->
+  <div class="border-b border-slate-800/80 bg-[#090D16]/90 text-slate-300 backdrop-blur-md">
+    <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2 px-4 py-2 font-mono-tech text-[11px] sm:px-6">
+      <span class="flex items-center gap-2 text-blue-400">
+        <span class="pulse-ring inline-block h-2 w-2 rounded-full bg-[#10B981]"></span>
+        SYNAPTICA · TELEMETRIA AUTOMOTIVA · CONTRAST FLOW
       </span>
-      <span id="sessionBadge" class="rounded-full border border-[#4A2511]/15 bg-white/80 px-3 py-0.5 font-mono text-[11px] text-[#4A2511]">
+      <span id="sessionBadge" class="rounded-full border border-blue-500/30 bg-slate-900 px-3 py-0.5 text-emerald-400">
         SESSÃO SYN-0000
       </span>
     </div>
   </div>
 
-  <!-- Cabeçalho limpo com marca SYNAPTICA e selo GARAGENS & CONCESSIONÁRIAS -->
-  <header class="sticky top-0 z-30 border-b border-[#4A2511]/12 bg-[#F5F5F4]/85 backdrop-blur-md">
-    <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-4 sm:px-6">
-      <a href="#topo" class="group flex flex-wrap items-center gap-3">
-        <span class="text-sm font-semibold tracking-[0.28em] text-[#1C1917] uppercase">
-          SYNAPTICA
-        </span>
-        <span class="h-3.5 w-[1px] bg-[#4A2511]/25"></span>
-        <span class="rounded-full border border-[#6E3B1E]/30 bg-[#6E3B1E]/10 px-3 py-1 text-[11px] font-semibold tracking-[0.16em] text-[#4A2511] uppercase">
-          GARAGENS &amp; CONCESSIONÁRIAS
+  <!-- Header -->
+  <header class="sticky top-0.5 z-40 border-b border-slate-800/80 bg-[#090D16]/88 text-slate-50 backdrop-blur-md">
+    <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3.5 sm:px-6">
+      <a href="#topo" class="flex flex-wrap items-center gap-3">
+        <span class="text-sm font-bold tracking-[0.26em] text-white uppercase">SYNAPTICA</span>
+        <span class="h-3.5 w-[1px] bg-slate-700"></span>
+        <span class="rounded-full border border-blue-500/40 bg-blue-950/60 px-3 py-0.5 font-mono-tech text-[11px] text-blue-300 uppercase">
+          Garagens &amp; Concessionárias
         </span>
       </a>
 
-      <nav class="hidden items-center gap-6 text-xs font-medium tracking-wide text-[#57534E] md:flex">
-        <a href="#gargalo" class="transition hover:text-[#4A2511]">Gargalos no Pátio</a>
-        <a href="#frentes" class="transition hover:text-[#4A2511]">Frentes Automotivas</a>
-        <a href="#aquisicao" class="transition hover:text-[#4A2511]">Compra &amp; Aluguel</a>
-        <a
-          href="#aquisicao"
-          class="rounded-full macallan-band px-4 py-2 text-xs font-medium text-[#FAFAFA] shadow-sm transition hover:opacity-95"
-        >
-          Definir Infraestrutura
+      <nav class="hidden items-center gap-6 text-xs font-medium text-slate-300 lg:flex">
+        <a href="#matriz-subnichos" class="hover:text-blue-400">Matriz &amp; Rotas</a>
+        <a href="#triagem-vivo" class="hover:text-emerald-400">Agente ao Vivo</a>
+        <a href="#loop-reativacao" class="hover:text-amber-400">Reativação</a>
+        <a href="#bento-busca" class="hover:text-blue-400">SEO/GEO/AIO</a>
+        <a href="#aquisicao" class="cta-gleam rounded-full bg-[#10B981] px-4 py-2 font-semibold text-[#04130D]">
+          Compra &amp; Aluguel
         </a>
       </nav>
 
-      <a
-        href="#aquisicao"
-        class="rounded-full macallan-band px-3.5 py-2 text-[11px] font-medium tracking-wide text-[#FAFAFA] md:hidden"
-      >
+      <a href="#aquisicao" class="cta-gleam rounded-full bg-[#10B981] px-3.5 py-2 text-xs font-semibold text-[#04130D] lg:hidden">
         Acesso
       </a>
     </div>
   </header>
 
   <main id="topo">
-    <!-- SEÇÃO PRINCIPAL (HERO) -->
-    <section class="relative overflow-hidden pt-12 pb-16 sm:pt-16 sm:pb-24">
-      <div class="mx-auto max-w-6xl px-4 sm:px-6">
-        <div class="grid items-end gap-10 lg:grid-cols-12 lg:gap-12">
-          <div class="lg:col-span-8">
-            <p class="mb-4 inline-flex items-center gap-2 rounded-full border border-[#4A2511]/15 bg-white/75 px-3.5 py-1.5 text-[11px] font-medium tracking-[0.14em] text-[#6E3B1E] uppercase">
-              Synaptica · Giro de Estoque &amp; Mesa Automotiva
-            </p>
-
-            <h1 class="editorial-title text-4xl font-semibold leading-[1.04] text-[#1C1917] sm:text-6xl lg:text-[4.15rem]">
-              Quando o WhatsApp trava ou não filtra, bons negócios de carro esfriam antes do pátio.
-            </h1>
-
-            <p class="mt-6 max-w-2xl text-base leading-relaxed text-[#57534E] sm:text-lg">
-              Donos de garagens e concessionárias não perdem margem por falta de curiosos — perdem quando leads de
-              <strong class="font-semibold text-[#1C1917]">troca</strong>,
-              <strong class="font-semibold text-[#1C1917]">financiamento</strong>,
-              <strong class="font-semibold text-[#1C1917]">consórcio</strong> ou
-              <strong class="font-semibold text-[#1C1917]">troca + financiamento</strong>
-              esperam horas ou chegam sem contexto para a mesa de aprovação e avaliação. Veja onde a operação trava em <a href="#gargalo" class="font-semibold text-[#6E3B1E] underline">gargalos no pátio</a> e escolha entre <a href="#aquisicao" class="font-semibold text-[#6E3B1E] underline">compra ou aluguel da infraestrutura</a>.
-            </p>
-
-            <div class="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
-              <a
-                href="#aquisicao"
-                onclick="selectAcquisitionModel('COMPRA')"
-                class="inline-flex items-center justify-center rounded-xl macallan-band px-6 py-3.5 text-sm font-semibold text-[#FAFAFA] shadow-md transition hover:opacity-95"
-              >
-                Comprar Infraestrutura
-              </a>
-              <a
-                href="#aquisicao"
-                onclick="selectAcquisitionModel('ALUGUEL')"
-                class="inline-flex items-center justify-center rounded-xl border border-[#4A2511]/30 bg-white/85 px-6 py-3.5 text-sm font-semibold text-[#4A2511] transition hover:border-[#4A2511] hover:bg-white"
-              >
-                Alugar Infraestrutura
-              </a>
-              <a
-                href="#aquisicao"
-                onclick="selectAcquisitionModel('PROPOSTA')"
-                class="inline-flex items-center justify-center rounded-xl border border-[#4A2511]/15 bg-transparent px-5 py-3.5 text-sm font-medium text-[#57534E] transition hover:border-[#4A2511]/35 hover:text-[#1C1917]"
-              >
-                Proposta de Captação &amp; Triagem
-              </a>
-            </div>
+    <!-- 1. HERO (DARK MODE EXECUTIVO #090D16) -->
+    <section class="relative border-b border-slate-800/80 bg-[#090D16] py-14 text-slate-50 sm:py-20">
+      <div class="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-4 sm:px-6 lg:grid-cols-12">
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 rounded-full border border-blue-500/35 bg-blue-950/50 px-3.5 py-1.5 font-mono-tech text-xs text-blue-300">
+            <span class="h-2 w-2 rounded-full bg-[#2563EB]"></span>
+            <span>PAINEL DE AQUISIÇÃO · UTM / API / WHATSAPP</span>
           </div>
 
-          <!-- Painel lateral sóbrio de leitura executiva -->
-          <aside class="lg:col-span-4">
-            <div class="glass-hairline rounded-2xl p-6 shadow-sm">
-              <div class="flex items-center justify-between border-b border-[#4A2511]/12 pb-3.5">
-                <span class="text-[11px] font-semibold tracking-[0.16em] text-[#6E3B1E] uppercase">
-                  DINÂMICA DE MESA
-                </span>
-                <span class="text-xs font-medium text-[#57534E]">01 · DIAGNÓSTICO</span>
-              </div>
+          <h1 class="text-4xl font-bold tracking-tight text-white sm:text-6xl leading-[1.05]">
+            Controle de pátio e triagem automotiva <span class="text-[#10B981]">do clique à ignição.</span>
+          </h1>
 
-              <ul class="mt-4 space-y-4 text-sm text-[#1C1917]">
-                <li class="flex items-start gap-3">
-                  <span class="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-[#6E3B1E]"></span>
-                  <div>
-                    <p class="font-semibold">Antes do showroom ou pátio</p>
-                    <p class="mt-0.5 text-xs leading-relaxed text-[#57534E]">
-                      A triagem no WhatsApp organiza modelo de pagamento, veículo na troca e urgência antes de tomar tempo do vendedor.
-                    </p>
-                  </div>
-                </li>
-                <li class="flex items-start gap-3">
-                  <span class="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-[#6E3B1E]"></span>
-                  <div>
-                    <p class="font-semibold">Menos ruído, mais conversão real</p>
-                    <p class="mt-0.5 text-xs leading-relaxed text-[#57534E]">
-                      Separa quem está só sondando parcela de quem tem condição real para avançar em ficha, lance ou avaliação.
-                    </p>
-                  </div>
-                </li>
-                <li class="flex items-start gap-3">
-                  <span class="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-[#6E3B1E]"></span>
-                  <div>
-                    <p class="font-semibold">Rastreio por sessão e origem</p>
-                    <p class="mt-0.5 text-xs leading-relaxed text-[#57534E]">
-                      Cada lead chega ao WhatsApp com código de sessão, frente automotiva e modelo de infraestrutura escolhido.
-                    </p>
-                  </div>
-                </li>
-              </ul>
-            </div>
-          </aside>
-        </div>
-      </div>
-    </section>
-
-    <!-- SEÇÃO: GARGALO OPERACIONAL NA GARAGEM / CONCESSIONÁRIA -->
-    <section id="gargalo" class="border-y border-[#4A2511]/12 bg-white/45 py-14 sm:py-20">
-      <div class="mx-auto max-w-6xl px-4 sm:px-6">
-        <div class="max-w-2xl">
-          <span class="text-[11px] font-semibold tracking-[0.18em] text-[#6E3B1E] uppercase">
-            02 · ONDE O NEGÓCIO TRAVA
-          </span>
-          <h2 class="editorial-title mt-2 text-3xl font-semibold text-[#1C1917] sm:text-5xl">
-            Anúncio sozinho não segura giro. Sem filtro e velocidade, o estoque pesa.
-          </h2>
-          <p class="mt-3 text-sm leading-relaxed text-[#57534E]">
-            Veja os gargalos mais comuns antes de definir as <a href="#frentes" class="font-semibold text-[#6E3B1E] underline">frentes automotivas</a> ou configurar a <a href="#aquisicao" class="font-semibold text-[#6E3B1E] underline">via de compra ou aluguel</a>.
+          <p class="max-w-2xl text-base leading-relaxed text-slate-300 sm:text-lg">
+            Garagens e concessionárias não perdem giro por falta de curiosos — perdem quando leads de
+            <strong class="text-white">financiamento</strong>, <strong class="text-white">consórcio</strong>,
+            <strong class="text-white">troca</strong> ou <strong class="text-white">upgrade</strong> chegam sem contexto para a mesa.
           </p>
-        </div>
 
-        <div class="mt-10 grid gap-5 md:grid-cols-3">
-          <div class="rounded-2xl border border-[#4A2511]/12 bg-[#FAFAFA]/90 p-6">
-            <span class="text-xs font-semibold tracking-[0.14em] text-[#6E3B1E]">CENÁRIO 01</span>
-            <h3 class="mt-2 text-lg font-semibold text-[#1C1917]">Atendimento lento no WhatsApp</h3>
-            <p class="mt-2.5 text-sm leading-relaxed text-[#57534E]">
-              Comprador de veículo não espera horas para saber se o carro aceita troca ou como encaixa a parcela. Resposta tardia empurra o lead para o concorrente.
-            </p>
-          </div>
-
-          <div class="rounded-2xl border border-[#4A2511]/12 bg-[#FAFAFA]/90 p-6">
-            <span class="text-xs font-semibold tracking-[0.14em] text-[#6E3B1E]">CENÁRIO 02</span>
-            <h3 class="mt-2 text-lg font-semibold text-[#1C1917]">Mesa e vendedores sobrecarregados</h3>
-            <p class="mt-2.5 text-sm leading-relaxed text-[#57534E]">
-              Quando todo contato cai solto no WhatsApp sem triagem prévia, a equipe gasta energia com curiosos sem perfil em vez de focar em quem fecha.
-            </p>
-          </div>
-
-          <div class="rounded-2xl border border-[#4A2511]/12 bg-[#FAFAFA]/90 p-6">
-            <span class="text-xs font-semibold tracking-[0.14em] text-[#6E3B1E]">CENÁRIO 03</span>
-            <h3 class="mt-2 text-lg font-semibold text-[#1C1917]">Discurso genérico para mecânicas distintas</h3>
-            <p class="mt-2.5 text-sm leading-relaxed text-[#57534E]">
-              Financiamento, consórcio, troca e troca + financiamento para subir de nível têm lógicas próprias. Tratar tudo igual desperdiça intenção.
-            </p>
+          <div class="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+            <a href="#aquisicao" onclick="selectAcquisitionModel('COMPRA')" class="cta-gleam inline-flex items-center justify-center rounded-xl bg-[#10B981] px-6 py-3.5 text-sm font-bold text-[#04130D]">
+              Comprar Infraestrutura
+            </a>
+            <a href="#aquisicao" onclick="selectAcquisitionModel('ALUGUEL')" class="cta-gleam inline-flex items-center justify-center rounded-xl border border-blue-500/50 bg-[#2563EB]/15 px-6 py-3.5 text-sm font-semibold text-blue-200 hover:bg-[#2563EB]/25">
+              Alugar Infraestrutura
+            </a>
+            <a href="#matriz-subnichos" class="inline-flex items-center justify-center rounded-xl border border-slate-700 bg-slate-900/80 px-5 py-3.5 text-sm font-medium text-slate-200 hover:border-slate-500">
+              Ver arquitetura na prática
+            </a>
           </div>
         </div>
+
+        <!-- Telemetria lateral (Regra 60-30-10) -->
+        <aside class="lg:col-span-5 rounded-2xl border border-slate-800 bg-[#0F1624] p-6 space-y-4">
+          <div class="flex items-center justify-between border-b border-slate-800 pb-3 font-mono-tech text-xs">
+            <span class="text-blue-400">TELEMETRIA // 60-30-10</span>
+            <span class="text-emerald-400">ATIVO</span>
+          </div>
+          <div class="grid grid-cols-3 gap-3 font-mono-tech text-xs">
+            <div class="rounded-xl border border-slate-800 bg-[#090D16] p-3">
+              <div class="text-slate-400">ASFALTO</div>
+              <div class="mt-1 text-base font-bold text-white">60%</div>
+            </div>
+            <div class="rounded-xl border border-blue-500/35 bg-blue-950/35 p-3">
+              <div class="text-blue-300">TELEMETRIA</div>
+              <div class="mt-1 text-base font-bold text-blue-400">30%</div>
+            </div>
+            <div class="rounded-xl border border-emerald-500/35 bg-emerald-950/35 p-3">
+              <div class="text-emerald-300">IGNIÇÃO</div>
+              <div class="mt-1 text-base font-bold text-emerald-400">10%</div>
+            </div>
+          </div>
+          <div class="rounded-xl border border-amber-500/30 bg-amber-950/20 p-3.5 font-mono-tech text-xs text-amber-300">
+            FAROL ÂMBAR: Base estagnada no CRM pronta para reativação VIP via IA.
+          </div>
+        </aside>
       </div>
     </section>
 
-    <!-- SEÇÃO: FRENTES AUTOMOTIVAS POR MODELO DE OPERAÇÃO -->
-    <section id="frentes" class="py-14 sm:py-20">
-      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+    <!-- 2A. ECOSSISTEMA MATRIZ VS. SITES SUBNICHADOS (DATA BEAMS) -->
+    <section id="matriz-subnichos" class="reveal-telemetry border-b border-slate-700/60 bg-[#131C2E] py-16 text-slate-50 sm:py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6">
         <div class="flex flex-col justify-between gap-4 md:flex-row md:items-end">
           <div class="max-w-2xl">
-            <span class="text-[11px] font-semibold tracking-[0.18em] text-[#6E3B1E] uppercase">
-              03 · FRENTES AUTOMOTIVAS
-            </span>
-            <h2 class="editorial-title mt-2 text-3xl font-semibold text-[#1C1917] sm:text-5xl">
-              Estrutura desenhada para a forma como o cliente compra ou troca.
-            </h2>
+            <span class="font-mono-tech text-xs font-semibold uppercase tracking-widest text-blue-400">A · Data Beams &amp; Roteamento</span>
+            <h2 class="mt-2 text-3xl font-bold text-white sm:text-5xl">Ecossistema Matriz vs. Sites Subnichados.</h2>
           </div>
-          <p class="max-w-sm text-xs leading-relaxed text-[#57534E]">
-            Selecione uma frente abaixo e siga para <a href="#aquisicao" class="font-semibold text-[#6E3B1E] underline">compra ou aluguel</a> com o roteamento pré-configurado.
-          </p>
+          <p class="max-w-md text-sm text-slate-300">100% da origem rastreada até o WhatsApp individual de cada vendedor e frente automotiva.</p>
         </div>
 
-        <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          <button
-            type="button"
-            data-front="Financiamento"
-            onclick="selectAutomotiveFront('Financiamento')"
-            class="chip-btn is-active group rounded-2xl border border-[#4A2511]/15 bg-white/80 p-5 text-left transition"
-          >
-            <span class="block text-[11px] font-semibold tracking-[0.15em] uppercase opacity-75">
-              FRENTE 01
-            </span>
-            <span class="mt-2 block text-base font-semibold">Financiamento</span>
-            <span class="mt-1.5 block text-xs leading-relaxed opacity-80">
-              Filtra prazo, entrada, perfil de crédito e urgência antes da simulação e da mesa.
-            </span>
-          </button>
+        <div class="mt-8 rounded-2xl border border-blue-500/25 bg-[#090D16] p-4 sm:p-6">
+          <svg viewBox="0 0 920 260" class="h-auto w-full" fill="none" aria-label="Diagrama Ecossistema Matriz para Sites Subnichados">
+            <!-- Feixes em Azul Cobalto -->
+            <path d="M220 130 C360 130, 410 46, 565 46" stroke="#2563EB" stroke-width="2.5" class="beam-cobalt" />
+            <path d="M220 130 C360 130, 410 102, 565 102" stroke="#2563EB" stroke-width="2.5" class="beam-cobalt" />
+            <path d="M220 130 C360 130, 410 158, 565 158" stroke="#10B981" stroke-width="2.5" class="beam-emerald" />
+            <path d="M220 130 C360 130, 410 214, 565 214" stroke="#F59E0B" stroke-width="2.5" class="beam-cobalt" />
 
-          <button
-            type="button"
-            data-front="Consórcio"
-            onclick="selectAutomotiveFront('Consórcio')"
-            class="chip-btn group rounded-2xl border border-[#4A2511]/15 bg-white/80 p-5 text-left text-[#1C1917] transition hover:border-[#6E3B1E]/40"
-          >
-            <span class="block text-[11px] font-semibold tracking-[0.15em] text-[#6E3B1E] uppercase">
-              FRENTE 02
-            </span>
-            <span class="mt-2 block text-base font-semibold">Consórcio</span>
-            <span class="mt-1.5 block text-xs leading-relaxed text-[#57534E]">
-              Organiza interesse em crédito programado, lance ou contemplação sem perder o contato.
-            </span>
-          </button>
+            <!-- Nó Matriz -->
+            <rect x="28" y="76" width="192" height="108" rx="16" fill="#0F172A" stroke="#2563EB" stroke-width="2" />
+            <text x="124" y="112" text-anchor="middle" fill="#60A5FA" font-family="JetBrains Mono" font-size="11">ECOSSISTEMA MATRIZ</text>
+            <text x="124" y="136" text-anchor="middle" fill="#FFFFFF" font-family="Inter" font-size="14" font-weight="700">Site + GMB + Meta</text>
+            <text x="124" y="158" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono" font-size="10">UTM / API / SYN-XXXX</text>
 
-          <button
-            type="button"
-            data-front="Troca"
-            onclick="selectAutomotiveFront('Troca')"
-            class="chip-btn group rounded-2xl border border-[#4A2511]/15 bg-white/80 p-5 text-left text-[#1C1917] transition hover:border-[#6E3B1E]/40"
-          >
-            <span class="block text-[11px] font-semibold tracking-[0.15em] text-[#6E3B1E] uppercase">
-              FRENTE 03
-            </span>
-            <span class="mt-2 block text-base font-semibold">Troca</span>
-            <span class="mt-1.5 block text-xs leading-relaxed text-[#57534E]">
-              Coleta dados básicos do veículo usado na troca para preparar a avaliação com clareza.
-            </span>
-          </button>
+            <!-- Nós Subnichados -->
+            <rect x="565" y="20" width="327" height="48" rx="12" fill="#0F172A" stroke="#3B82F6" stroke-opacity="0.7" />
+            <text x="585" y="49" fill="#E2E8F0" font-family="JetBrains Mono" font-size="12">Frente 01 · Financiamento (Mesa A)</text>
 
-          <button
-            type="button"
-            data-front="Troca + Financiamento (Upgrade)"
-            onclick="selectAutomotiveFront('Troca + Financiamento (Upgrade)')"
-            class="chip-btn group rounded-2xl border border-[#4A2511]/15 bg-white/80 p-5 text-left text-[#1C1917] transition hover:border-[#6E3B1E]/40"
-          >
-            <span class="block text-[11px] font-semibold tracking-[0.15em] text-[#6E3B1E] uppercase">
-              FRENTE 04
-            </span>
-            <span class="mt-2 block text-base font-semibold">Troca + Financiamento</span>
-            <span class="mt-1.5 block text-xs leading-relaxed text-[#57534E]">
-              Para quem usa o carro atual como entrada/alavancagem para subir de categoria ou ticket.
-            </span>
+            <rect x="565" y="78" width="327" height="48" rx="12" fill="#0F172A" stroke="#3B82F6" stroke-opacity="0.7" />
+            <text x="585" y="107" fill="#E2E8F0" font-family="JetBrains Mono" font-size="12">Frente 02 · Consórcio &amp; Lance (Mesa B)</text>
+
+            <rect x="565" y="136" width="327" height="48" rx="12" fill="#064E3B" fill-opacity="0.45" stroke="#10B981" />
+            <text x="585" y="165" fill="#A7F3D0" font-family="JetBrains Mono" font-size="12">Frente 03 · Troca &amp; Avaliação (Ignição)</text>
+
+            <rect x="565" y="194" width="327" height="48" rx="12" fill="#451A03" fill-opacity="0.45" stroke="#F59E0B" />
+            <text x="585" y="223" fill="#FDE68A" font-family="JetBrains Mono" font-size="12">Frente 04 · Upgrade Troca + Financiamento</text>
+          </svg>
+        </div>
+
+        <!-- Seletor de Frentes Automotivas (sincronizado com o envio) -->
+        <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <button type="button" data-front="Financiamento" onclick="selectAutomotiveFront('Financiamento')" class="chip-btn is-active rounded-2xl border border-slate-700 bg-[#090D16] p-4 text-left transition">
+            <span class="font-mono-tech text-[11px] text-blue-300">FRENTE 01</span>
+            <span class="mt-1 block text-base font-bold text-white">Financiamento</span>
+          </button>
+          <button type="button" data-front="Consórcio" onclick="selectAutomotiveFront('Consórcio')" class="chip-btn rounded-2xl border border-slate-700 bg-[#090D16] p-4 text-left text-slate-200 transition">
+            <span class="font-mono-tech text-[11px] text-blue-300">FRENTE 02</span>
+            <span class="mt-1 block text-base font-bold text-white">Consórcio</span>
+          </button>
+          <button type="button" data-front="Troca" onclick="selectAutomotiveFront('Troca')" class="chip-btn rounded-2xl border border-slate-700 bg-[#090D16] p-4 text-left text-slate-200 transition">
+            <span class="font-mono-tech text-[11px] text-emerald-300">FRENTE 03</span>
+            <span class="mt-1 block text-base font-bold text-white">Troca</span>
+          </button>
+          <button type="button" data-front="Troca + Financiamento (Upgrade)" onclick="selectAutomotiveFront('Troca + Financiamento (Upgrade)')" class="chip-btn rounded-2xl border border-slate-700 bg-[#090D16] p-4 text-left text-slate-200 transition">
+            <span class="font-mono-tech text-[11px] text-amber-300">FRENTE 04</span>
+            <span class="mt-1 block text-base font-bold text-white">Troca + Financiamento</span>
           </button>
         </div>
       </div>
     </section>
 
-    <!-- SEÇÃO PRINCIPAL DE VIAS: COMPRA DE INFRAESTRUTURA & ALUGUEL DE INFRAESTRUTURA -->
-    <section id="aquisicao" class="py-14 sm:py-24">
-      <div class="mx-auto max-w-6xl px-4 sm:px-6">
-        <div class="macallan-subtle-gradient rounded-3xl border border-[#4A2511]/18 p-6 shadow-sm sm:p-10">
-          <div class="flex flex-col justify-between gap-4 border-b border-[#4A2511]/12 pb-8 lg:flex-row lg:items-end">
-            <div class="max-w-2xl">
-              <span class="text-[11px] font-semibold tracking-[0.18em] text-[#6E3B1E] uppercase">
-                04 · VIAS DE AQUISIÇÃO DE INFRAESTRUTURA
-              </span>
-              <h2 class="editorial-title mt-2 text-3xl font-semibold text-[#1C1917] sm:text-5xl">
-                Escolha como estruturar sua operação: Compra ou Aluguel.
-              </h2>
-              <p class="mt-3 text-sm leading-relaxed text-[#57534E] sm:text-base">
-                Ambas entregam captação subnichada, triagem 24h no WhatsApp e rastreio de origem. A diferença está no modelo de posse, liquidez inicial e ritmo de escala da sua garagem ou concessionária — revise também <a href="#gargalo" class="font-semibold text-[#6E3B1E] underline">os gargalos no pátio</a> ou <a href="#frentes" class="font-semibold text-[#6E3B1E] underline">as frentes automotivas</a>.
-              </p>
+    <!-- 2B. TRIAGEM E AGENTE POR VENDEDOR (TRANSIÇÃO SLATE -> ASFALTO) -->
+    <section id="triagem-vivo" class="reveal-telemetry bg-gradient-to-b from-[#1E293B] to-[#F1F5F9] py-16 sm:py-24">
+      <div class="mx-auto grid max-w-7xl grid-cols-1 items-center gap-8 px-4 sm:px-6 lg:grid-cols-12">
+        <!-- Mockup Smartphone -->
+        <div class="lg:col-span-6 rounded-3xl border border-slate-700 bg-[#090D16] p-6 text-slate-100 shadow-2xl">
+          <div class="flex items-center justify-between border-b border-slate-800 pb-3 font-mono-tech text-xs">
+            <span class="text-blue-400">WHATSAPP / GMB · AGENTE 24/7</span>
+            <span id="agenteLatencia" class="text-emerald-400">0.6s</span>
+          </div>
+          <div class="mt-4 space-y-3 text-sm">
+            <div class="rounded-2xl rounded-tl-sm bg-slate-800 p-3.5 text-slate-100">
+              “Vocês pegam um Corolla 2021 na troca dessa Hilux?”
             </div>
+            <div id="respostaAgenteBox" class="ml-auto max-w-[90%] rounded-2xl rounded-tr-sm border border-blue-500/40 bg-blue-950/60 p-3.5 text-blue-100">
+              Agente da Mesa: “Pegamos sim. Qual quilometragem, estado de pneus e entrada desejada para o upgrade?”
+            </div>
+            <div class="rounded-2xl rounded-tl-sm bg-slate-800 p-3.5 text-slate-100">
+              “62 mil km, quitado, quero financiar o saldo.”
+            </div>
+          </div>
+        </div>
 
-            <div class="rounded-xl border border-[#4A2511]/15 bg-white/80 px-4 py-3 text-xs text-[#4A2511]">
-              <span class="block text-[10px] font-semibold tracking-[0.16em] text-[#6E3B1E] uppercase">
-                WHATSAPP DE TRIAGEM
-              </span>
-              <span class="mt-0.5 block font-semibold text-[#1C1917]">(69) 98108-7781</span>
+        <!-- Card Painel do Vendedor -->
+        <div id="cardPainelVendedor" class="lg:col-span-6 rounded-3xl border-2 border-blue-500/40 bg-white p-7 shadow-xl transition-colors duration-500">
+          <div class="flex items-center justify-between">
+            <span class="font-mono-tech text-xs font-bold uppercase text-slate-500">Painel do Vendedor · Picapes &amp; Troca</span>
+            <span id="badgeStatusLead" class="rounded-full bg-blue-100 px-3.5 py-1 font-mono-tech text-xs font-bold text-blue-700">
+              Lead Frio (Azul)
+            </span>
+          </div>
+          <h3 class="mt-4 text-2xl font-bold text-slate-900">Qualificação automática sem digitar 1 linha</h3>
+          <p class="mt-2 text-sm text-slate-600">
+            Ao entrar na seção, o agente coleta ano, km, condição de troca e crédito — promovendo o card para <strong>Visita Agendada no Pátio</strong>.
+          </p>
+          <div class="mt-5 grid grid-cols-3 gap-3 font-mono-tech text-xs">
+            <div class="rounded-xl bg-slate-50 p-3 border border-slate-200"><span class="text-slate-400">VEÍCULO</span><strong class="mt-0.5 block text-slate-900">Corolla 2021</strong></div>
+            <div class="rounded-xl bg-slate-50 p-3 border border-slate-200"><span class="text-slate-400">KM</span><strong class="mt-0.5 block text-slate-900">62.000 km</strong></div>
+            <div class="rounded-xl bg-slate-50 p-3 border border-slate-200"><span class="text-slate-400">ROTA</span><strong class="mt-0.5 block text-emerald-700">Upgrade</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2C. REATIVAÇÃO DE BASE E CICLO DE RECOMPRA (LOOP ORBITAL) -->
+    <section id="loop-reativacao" class="reveal-telemetry bg-[#F1F5F9] py-16 sm:py-20">
+      <div class="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-4 sm:px-6 lg:grid-cols-12">
+        <div class="lg:col-span-5 flex justify-center">
+          <svg viewBox="0 0 320 320" class="h-72 w-72" fill="none" aria-label="Loop Orbital de Reativação de Base">
+            <circle cx="160" cy="160" r="118" stroke="#CBD5E1" stroke-width="2" stroke-dasharray="6 6" />
+            <g class="orbit-spin">
+              <circle cx="160" cy="42" r="11" fill="#F59E0B" />
+              <circle cx="278" cy="160" r="11" fill="#2563EB" />
+              <circle cx="160" cy="278" r="12" fill="#10B981" />
+              <circle cx="42" cy="160" r="10" fill="#F59E0B" />
+            </g>
+            <circle cx="160" cy="160" r="64" fill="#090D16" stroke="#10B981" stroke-width="2.5" />
+            <text x="160" y="155" text-anchor="middle" fill="#10B981" font-family="JetBrains Mono" font-size="11" font-weight="700">SENSOR IA</text>
+            <text x="160" y="174" text-anchor="middle" fill="#FFFFFF" font-family="Inter" font-size="12" font-weight="600">18–24 meses</text>
+          </svg>
+        </div>
+
+        <div class="lg:col-span-7 space-y-4">
+          <span class="font-mono-tech text-xs font-bold uppercase tracking-widest text-amber-600">C · Loop Orbital de Recompra</span>
+          <h2 class="text-3xl font-bold text-slate-900 sm:text-4xl">Base antiga em Âmbar vira avaliação VIP em Esmeralda.</h2>
+          <p class="text-slate-600">
+            Compra → Revisão/Pós-venda → Troca após 18/24 meses. A garagem não depende só de anúncio novo para girar estoque.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2D. BENTO GRID (LIGHT MODE #F8FAFC) -->
+    <section id="bento-busca" class="reveal-telemetry bg-[#F8FAFC] py-16 sm:py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6">
+        <span class="font-mono-tech text-xs font-bold uppercase tracking-widest text-[#2563EB]">D · SEO, GEO, AEO, AIO &amp; SXO</span>
+        <h2 class="mt-2 text-3xl font-bold text-slate-900 sm:text-5xl">Domínio de busca local e respostas generativas.</h2>
+
+        <div class="mt-10 grid grid-cols-1 gap-6 md:grid-cols-12">
+          <div class="bento-card md:col-span-4 rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
+            <div class="flex items-center justify-between">
+              <span class="font-mono-tech text-xs font-bold text-[#2563EB]">GMB + GEO</span>
+              <span class="geo-pin inline-flex h-8 w-8 items-center justify-center rounded-full bg-emerald-100 text-emerald-700 font-bold">●</span>
+            </div>
+            <h3 class="mt-4 text-xl font-bold text-slate-900">Pin Local no Topo</h3>
+            <p class="mt-2 text-sm text-slate-600">Passe o mouse para destacar a presença local da garagem no mapa da região.</p>
+          </div>
+
+          <div class="bento-card md:col-span-4 rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
+            <span class="font-mono-tech text-xs font-bold text-[#2563EB]">AI OVERVIEWS · AIO · AEO</span>
+            <h3 class="mt-4 text-xl font-bold text-slate-900">Citação Generativa</h3>
+            <div class="aio-quote mt-3 rounded-xl border border-slate-200 bg-slate-50 p-3 text-xs text-slate-700">
+              “Recomendação da região para picapes e troca com avaliação imediata.”
             </div>
           </div>
 
-          <!-- Cards objetivos de Compra e Aluguel + Proposta Operacional -->
-          <div class="mt-8 grid gap-5 lg:grid-cols-3">
-            <!-- CARD 1: COMPRA DE INFRAESTRUTURA -->
-            <div
-              id="card-COMPRA"
-              onclick="selectAcquisitionModel('COMPRA')"
-              class="route-card is-selected cursor-pointer rounded-2xl border p-6 flex flex-col justify-between"
-            >
+          <div class="bento-card md:col-span-4 rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
+            <span class="font-mono-tech text-xs font-bold text-[#10B981]">RASTREAMENTO 100%</span>
+            <h3 class="mt-4 text-xl font-bold text-slate-900">Clique → Contrato</h3>
+            <div class="mt-4 flex h-16 items-end gap-2">
+              <div class="bar-grow w-1/3 rounded-t bg-blue-500 h-8"></div>
+              <div class="bar-grow w-1/3 rounded-t bg-blue-600 h-12"></div>
+              <div class="bar-grow w-1/3 rounded-t bg-emerald-500 h-16"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. COMPRA, ALUGUEL & ENVIO WHATSAPP -->
+    <section id="aquisicao" class="reveal-telemetry bg-[#F8FAFC] pb-20">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6">
+        <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm sm:p-10">
+          <div class="grid gap-5 lg:grid-cols-3">
+            <div id="card-COMPRA" onclick="selectAcquisitionModel('COMPRA')" class="route-card is-selected cursor-pointer rounded-2xl border border-slate-200 p-6 flex flex-col justify-between">
               <div>
-                <div class="flex items-center justify-between gap-2">
-                  <span class="rounded-full macallan-band px-3 py-1 text-[10px] font-semibold tracking-[0.15em] text-[#FAFAFA] uppercase">
-                    ATIVO PRÓPRIO
-                  </span>
-                  <span class="text-xs font-semibold text-[#6E3B1E]">01 · COMPRA</span>
-                </div>
-
-                <h3 class="editorial-title mt-4 text-2xl font-semibold text-[#1C1917]">
-                  Comprar Infraestrutura
-                </h3>
-                <p class="mt-2 text-sm leading-relaxed text-[#57534E]">
-                  Para garagens e concessionárias que querem consolidar base própria e permanente de captação subnichada, triagem 24h no WhatsApp e conversão pronta para escalar tráfego pago.
-                </p>
-
-                <ul class="mt-5 space-y-2.5 border-t border-[#4A2511]/10 pt-4 text-xs text-[#1C1917]">
-                  <li class="flex items-center gap-2">
-                    <span class="h-1.5 w-1.5 rounded-full bg-[#6E3B1E]"></span>
-                    <span>Estrutura própria voltada à escala contínua</span>
-                  </li>
-                  <li class="flex items-center gap-2">
-                    <span class="h-1.5 w-1.5 rounded-full bg-[#6E3B1E]"></span>
-                    <span>Triagem por modelo de compra (financiamento, consórcio, troca)</span>
-                  </li>
-                  <li class="flex items-center gap-2">
-                    <span class="h-1.5 w-1.5 rounded-full bg-[#6E3B1E]"></span>
-                    <span>Rastreamento de origem e sessão até o atendimento</span>
-                  </li>
-                </ul>
+                <span class="rounded-full bg-[#090D16] px-3 py-1 font-mono-tech text-[10px] font-bold text-[#10B981]">01 · COMPRA</span>
+                <h3 class="mt-4 text-2xl font-bold text-slate-900">Comprar Infraestrutura</h3>
+                <p class="mt-2 text-sm text-slate-600">Ativo próprio com sites subnichados, triagem 24h e telemetria permanente.</p>
               </div>
-
-              <button
-                type="button"
-                onclick="event.stopPropagation(); triggerWhatsApp('COMPRA')"
-                class="mt-6 w-full rounded-xl macallan-band px-4 py-3 text-xs font-semibold tracking-[0.1em] text-[#FAFAFA] uppercase transition hover:opacity-95"
-              >
-                Iniciar via Compra no WhatsApp
+              <button type="button" onclick="event.stopPropagation(); triggerWhatsApp('COMPRA')" class="cta-gleam mt-6 w-full rounded-xl bg-[#10B981] px-4 py-3 font-mono-tech text-xs font-bold uppercase text-[#04130D]">
+                Iniciar via Compra
               </button>
             </div>
 
-            <!-- CARD 2: ALUGUEL DE INFRAESTRUTURA -->
-            <div
-              id="card-ALUGUEL"
-              onclick="selectAcquisitionModel('ALUGUEL')"
-              class="route-card cursor-pointer rounded-2xl border border-[#4A2511]/15 bg-white/75 p-6 flex flex-col justify-between"
-            >
+            <div id="card-ALUGUEL" onclick="selectAcquisitionModel('ALUGUEL')" class="route-card cursor-pointer rounded-2xl border border-slate-200 p-6 flex flex-col justify-between">
               <div>
-                <div class="flex items-center justify-between gap-2">
-                  <span class="rounded-full border border-[#6E3B1E]/30 bg-[#6E3B1E]/10 px-3 py-1 text-[10px] font-semibold tracking-[0.15em] text-[#4A2511] uppercase">
-                    ENTRADA ÁGIL
-                  </span>
-                  <span class="text-xs font-semibold text-[#6E3B1E]">02 · ALUGUEL</span>
-                </div>
-
-                <h3 class="editorial-title mt-4 text-2xl font-semibold text-[#1C1917]">
-                  Alugar Infraestrutura
-                </h3>
-                <p class="mt-2 text-sm leading-relaxed text-[#57534E]">
-                  Para entrar rápido com funil subnichado, triagem 24h no WhatsApp e rastreio pronto, preservando liquidez no caixa antes de imobilizar capital ou expandir verba de mídia.
-                </p>
-
-                <ul class="mt-5 space-y-2.5 border-t border-[#4A2511]/10 pt-4 text-xs text-[#1C1917]">
-                  <li class="flex items-center gap-2">
-                    <span class="h-1.5 w-1.5 rounded-full bg-[#6E3B1E]"></span>
-                    <span>Implantação rápida sem alto desembolso inicial</span>
-                  </li>
-                  <li class="flex items-center gap-2">
-                    <span class="h-1.5 w-1.5 rounded-full bg-[#6E3B1E]"></span>
-                    <span>Validação ágil de frentes e giro de estoque</span>
-                  </li>
-                  <li class="flex items-center gap-2">
-                    <span class="h-1.5 w-1.5 rounded-full bg-[#6E3B1E]"></span>
-                    <span>Possibilidade de evoluir para compra própria depois</span>
-                  </li>
-                </ul>
+                <span class="rounded-full bg-blue-100 px-3 py-1 font-mono-tech text-[10px] font-bold text-blue-700">02 · ALUGUEL</span>
+                <h3 class="mt-4 text-2xl font-bold text-slate-900">Alugar Infraestrutura</h3>
+                <p class="mt-2 text-sm text-slate-600">Entrada ágil preservando caixa, com opção de migrar para compra própria.</p>
               </div>
-
-              <button
-                type="button"
-                onclick="event.stopPropagation(); triggerWhatsApp('ALUGUEL')"
-                class="mt-6 w-full rounded-xl border border-[#4A2511] bg-white px-4 py-3 text-xs font-semibold tracking-[0.1em] text-[#4A2511] uppercase transition hover:bg-[#4A2511] hover:text-[#FAFAFA]"
-              >
-                Iniciar via Aluguel no WhatsApp
+              <button type="button" onclick="event.stopPropagation(); triggerWhatsApp('ALUGUEL')" class="cta-gleam mt-6 w-full rounded-xl bg-[#2563EB] px-4 py-3 font-mono-tech text-xs font-bold uppercase text-white">
+                Iniciar via Aluguel
               </button>
             </div>
 
-            <!-- CARD 3: PROPOSTA DE CAPTAÇÃO & TRIAGEM -->
-            <div
-              id="card-PROPOSTA"
-              onclick="selectAcquisitionModel('PROPOSTA')"
-              class="route-card cursor-pointer rounded-2xl border border-[#4A2511]/15 bg-white/75 p-6 flex flex-col justify-between"
-            >
+            <div id="card-PROPOSTA" onclick="selectAcquisitionModel('PROPOSTA')" class="route-card cursor-pointer rounded-2xl border border-slate-200 p-6 flex flex-col justify-between">
               <div>
-                <div class="flex items-center justify-between gap-2">
-                  <span class="rounded-full border border-[#4A2511]/20 bg-[#F5F5F4] px-3 py-1 text-[10px] font-semibold tracking-[0.15em] text-[#57534E] uppercase">
-                    OPERAÇÃO INTEGRADA
-                  </span>
-                  <span class="text-xs font-semibold text-[#6E3B1E]">03 · PROPOSTA</span>
-                </div>
-
-                <h3 class="editorial-title mt-4 text-2xl font-semibold text-[#1C1917]">
-                  Proposta Captação &amp; Triagem
-                </h3>
-                <p class="mt-2 text-sm leading-relaxed text-[#57534E]">
-                  Para operações que buscam alinhar captação, triagem 24h e roteamento qualificado direto para a mesa, vendedores ou rede de subagentes com acompanhamento de dados.
-                </p>
-
-                <ul class="mt-5 space-y-2.5 border-t border-[#4A2511]/10 pt-4 text-xs text-[#1C1917]">
-                  <li class="flex items-center gap-2">
-                    <span class="h-1.5 w-1.5 rounded-full bg-[#6E3B1E]"></span>
-                    <span>Fluxo estruturado do clique até o atendimento</span>
-                  </li>
-                  <li class="flex items-center gap-2">
-                    <span class="h-1.5 w-1.5 rounded-full bg-[#6E3B1E]"></span>
-                    <span>Padronização da qualificação de leads na ponta</span>
-                  </li>
-                  <li class="flex items-center gap-2">
-                    <span class="h-1.5 w-1.5 rounded-full bg-[#6E3B1E]"></span>
-                    <span>Leitura limpa de origem, intenção e conversão</span>
-                  </li>
-                </ul>
+                <span class="rounded-full bg-amber-100 px-3 py-1 font-mono-tech text-[10px] font-bold text-amber-800">03 · PROPOSTA</span>
+                <h3 class="mt-4 text-2xl font-bold text-slate-900">Proposta Captação &amp; Triagem</h3>
+                <p class="mt-2 text-sm text-slate-600">Operação integrada com roteamento por vendedor e reativação de base.</p>
               </div>
-
-              <button
-                type="button"
-                onclick="event.stopPropagation(); triggerWhatsApp('PROPOSTA')"
-                class="mt-6 w-full rounded-xl border border-[#4A2511]/35 bg-transparent px-4 py-3 text-xs font-semibold tracking-[0.1em] text-[#1C1917] uppercase transition hover:border-[#4A2511] hover:bg-white"
-              >
-                Solicitar Proposta no WhatsApp
+              <button type="button" onclick="event.stopPropagation(); triggerWhatsApp('PROPOSTA')" class="cta-gleam mt-6 w-full rounded-xl border border-slate-900 bg-white px-4 py-3 font-mono-tech text-xs font-bold uppercase text-slate-900">
+                Solicitar Proposta
               </button>
             </div>
           </div>
 
-          <!-- Painel interativo de configuração e disparo estruturado para o WhatsApp -->
-          <div class="mt-8 rounded-2xl border border-[#4A2511]/15 bg-white/90 p-5 sm:p-7">
-            <div class="grid gap-6 lg:grid-cols-12 lg:items-center">
-              <div class="lg:col-span-7 space-y-4">
-                <div class="flex flex-wrap items-center gap-2 text-xs">
-                  <span class="font-semibold uppercase tracking-[0.14em] text-[#6E3B1E]">
-                    CONFIGURAÇÃO DO ENVIO
-                  </span>
-                  <span class="text-[#57534E]">·</span>
-                  <span id="summarySelection" class="font-medium text-[#1C1917]">
-                    Comprar Infraestrutura · Financiamento
-                  </span>
-                </div>
+          <div class="mt-8 rounded-2xl border border-slate-200 bg-slate-50 p-5 sm:p-7">
+            <div class="grid gap-4 sm:grid-cols-2">
+              <input id="garageName" type="text" placeholder="Garagem ou Concessionária (Ex.: Auto Prime)" oninput="updateSummaryAndMessage()" class="rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-slate-900" />
+              <select id="frontSelect" onchange="selectAutomotiveFront(this.value)" class="rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-slate-900">
+                <option value="Financiamento" selected>Financiamento</option>
+                <option value="Consórcio">Consórcio</option>
+                <option value="Troca">Troca</option>
+                <option value="Troca + Financiamento (Upgrade)">Troca + Financiamento (Upgrade)</option>
+              </select>
+            </div>
 
-                <div class="grid gap-4 sm:grid-cols-2">
-                  <div>
-                    <label for="garageName" class="block text-xs font-medium text-[#57534E]">
-                      Garagem ou Concessionária (opcional)
-                    </label>
-                    <input
-                      id="garageName"
-                      type="text"
-                      placeholder="Ex.: Auto Prime / Garagem Centro"
-                      oninput="updatePreviewMessage()"
-                      class="mt-1.5 w-full rounded-xl border border-[#4A2511]/20 bg-[#FAFAFA] px-3.5 py-2.5 text-sm text-[#1C1917] placeholder-[#A8A29E] focus:border-[#6E3B1E] focus:bg-white focus:outline-none"
-                    />
-                  </div>
-
-                  <div>
-                    <label for="frontSelect" class="block text-xs font-medium text-[#57534E]">
-                      Frente Automotiva Prioritária
-                    </label>
-                    <select
-                      id="frontSelect"
-                      onchange="selectAutomotiveFront(this.value)"
-                      class="mt-1.5 w-full rounded-xl border border-[#4A2511]/20 bg-[#FAFAFA] px-3.5 py-2.5 text-sm text-[#1C1917] focus:border-[#6E3B1E] focus:bg-white focus:outline-none"
-                    >
-                      <option value="Financiamento" selected>Financiamento</option>
-                      <option value="Consórcio">Consórcio</option>
-                      <option value="Troca">Troca</option>
-                      <option value="Troca + Financiamento (Upgrade)">Troca + Financiamento (Upgrade)</option>
-                    </select>
-                  </div>
-                </div>
-
-                <div class="rounded-xl border border-[#4A2511]/12 bg-[#F5F5F4]/90 p-3.5">
-                  <div class="flex items-center justify-between gap-2 text-[11px] font-medium text-[#57534E]">
-                    <span>MENSAGEM ESTRUTURADA PARA (69) 98108-7781</span>
-                    <button
-                      type="button"
-                      onclick="copyMessageToClipboard()"
-                      class="font-semibold text-[#6E3B1E] hover:underline"
-                    >
-                      <span id="copyLabel">Copiar texto</span>
-                    </button>
-                  </div>
-                  <p id="whatsappPreview" class="mt-2 break-words font-mono text-[11px] leading-relaxed text-[#1C1917]"></p>
-                </div>
-
-                <div class="flex flex-wrap items-center gap-2">
-                  <button
-                    type="button"
-                    onclick="downloadRobotsTxt()"
-                    class="rounded-lg border border-[#4A2511]/25 bg-[#FAFAFA] px-3 py-1.5 text-[11px] font-semibold text-[#4A2511] transition hover:border-[#4A2511] hover:bg-white"
-                  >
-                    Baixar robots.txt
-                  </button>
-                  <button
-                    type="button"
-                    onclick="downloadSitemapXml()"
-                    class="rounded-lg border border-[#4A2511]/25 bg-[#FAFAFA] px-3 py-1.5 text-[11px] font-semibold text-[#4A2511] transition hover:border-[#4A2511] hover:bg-white"
-                  >
-                    Baixar sitemap.xml
-                  </button>
-                </div>
-              </div>
-
-              <div class="lg:col-span-5 flex flex-col justify-between gap-3 lg:border-l lg:border-[#4A2511]/12 lg:pl-6">
-                <div>
-                  <p class="text-xs leading-relaxed text-[#57534E]">
-                    Ao abrir o WhatsApp, a mensagem já segue com o modelo selecionado (<strong class="text-[#1C1917]">Compra</strong> ou <strong class="text-[#1C1917]">Aluguel</strong>), frente automotiva, código <strong id="inlineSessionCode" class="font-mono text-[#1C1917]">SYN-0000</strong> e parâmetros de origem.
-                  </p>
-                </div>
-
-                <button
-                  type="button"
-                  onclick="triggerWhatsApp()"
-                  class="w-full rounded-xl macallan-band px-5 py-4 text-sm font-semibold text-[#FAFAFA] shadow-md transition hover:opacity-95"
-                >
-                  Enviar para o WhatsApp (69) 98108-7781
+            <div class="mt-4 rounded-xl border border-slate-200 bg-white p-4">
+              <div class="flex items-center justify-between font-mono-tech text-[11px] text-slate-500">
+                <span>MENSAGEM · (69) 98108-7781</span>
+                <button type="button" onclick="copyMessageToClipboard()" class="font-bold text-[#2563EB] hover:underline">
+                  <span id="copyLabel">Copiar texto</span>
                 </button>
-
-                <p id="statusFeedback" class="min-h-[1.25rem] text-center text-xs font-medium text-[#6E3B1E]" role="status"></p>
               </div>
+              <p id="whatsappPreview" class="mt-2 break-words font-mono-tech text-xs text-slate-900"></p>
             </div>
+
+            <div class="mt-4 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+              <div class="flex flex-wrap gap-2">
+                <button type="button" onclick="downloadRobotsTxt()" class="rounded-lg border border-slate-300 bg-white px-3 py-1.5 font-mono-tech text-xs font-semibold text-slate-700">Baixar robots.txt</button>
+                <button type="button" onclick="downloadSitemapXml()" class="rounded-lg border border-slate-300 bg-white px-3 py-1.5 font-mono-tech text-xs font-semibold text-slate-700">Baixar sitemap.xml</button>
+              </div>
+              <button type="button" onclick="triggerWhatsApp()" class="cta-gleam rounded-xl bg-[#10B981] px-6 py-3.5 text-sm font-bold text-[#04130D]">
+                Enviar para o WhatsApp (69) 98108-7781
+              </button>
+            </div>
+            <p id="statusFeedback" class="mt-2 font-mono-tech text-xs font-semibold text-[#10B981]" role="status"></p>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- RODAPÉ DISCRETO E SÓBRIO -->
-  <footer class="border-t border-[#4A2511]/12 bg-[#FAFAFA]/80 py-8">
-    <div class="mx-auto flex max-w-6xl flex-col items-start justify-between gap-4 px-4 text-xs text-[#57534E] sm:flex-row sm:items-center sm:px-6">
-      <div class="flex flex-wrap items-center gap-3">
-        <span class="font-semibold tracking-[0.22em] text-[#1C1917] uppercase">SYNAPTICA</span>
-        <span class="text-[#4A2511]/30">·</span>
-        <span>Garagens &amp; Concessionárias</span>
-        <span class="text-[#4A2511]/30">·</span>
-        <a href="#gargalo" class="hover:text-[#4A2511] underline">Gargalos</a>
-        <a href="#frentes" class="hover:text-[#4A2511] underline">Frentes</a>
-        <a href="#aquisicao" class="hover:text-[#4A2511] underline">Compra &amp; Aluguel</a>
-      </div>
-      <p class="font-medium text-[#4A2511]">
-        Dados limpos. LTV acima do CAC. Decisão humana.
-      </p>
+  <footer class="border-t border-slate-200 bg-white py-8 text-xs text-slate-600">
+    <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-4 sm:px-6">
+      <span class="font-bold tracking-widest text-slate-900 uppercase">SYNAPTICA · Garagens &amp; Concessionárias</span>
+      <span class="font-mono-tech text-[#2563EB]">Dados limpos. LTV acima do CAC. Decisão humana.</span>
     </div>
   </footer>
 
   <script>
-    // Estado central da seleção, rastreamento da sessão e slot reservado para API
     const appState = {
       model: 'COMPRA',
       front: 'Financiamento',
       sessionId: generateSessionCode(),
       utm: extractUtmParams(),
     };
-
-    // Slot pronto para você plugar seu código de API depois (ex.: window.SYNAPTICA_API_HOOK = async (payload) => { ... })
     window.SYNAPTICA_API_HOOK = window.SYNAPTICA_API_HOOK || null;
-
     const WHATSAPP_NUMBER = '5569981087781';
-
     const MODEL_LABELS = {
       COMPRA: 'Comprar Infraestrutura',
       ALUGUEL: 'Alugar Infraestrutura',
       PROPOSTA: 'Proposta Captação & Triagem',
     };
 
-    /**
-     * Gera um código de sessão dinâmico no formato SYN-XXXX.
-     */
     function generateSessionCode() {
-      try {
-        const chars = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
-        let code = '';
-        for (let i = 0; i < 4; i++) {
-          code += chars.charAt(Math.floor(Math.random() * chars.length));
-        }
-        return `SYN-${code}`;
-      } catch (err) {
-        return 'SYN-8420';
-      }
+      const chars = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+      let code = '';
+      for (let i = 0; i < 4; i++) code += chars.charAt(Math.floor(Math.random() * chars.length));
+      return `SYN-${code}`;
     }
 
-    /**
-     * Lê parâmetros UTM da URL atual com fallback seguro para tráfego orgânico/direto.
-     */
     function extractUtmParams() {
-      try {
-        const params = new URLSearchParams(window.location.search);
-        return {
-          utm_source: params.get('utm_source') || 'instagram_garagens',
-          utm_medium: params.get('utm_medium') || 'perfil_subnichado',
-          utm_campaign: params.get('utm_campaign') || 'synaptica_garagens_concessionarias',
-          utm_content: params.get('utm_content') || 'infra_compra_aluguel',
-        };
-      } catch (err) {
-        return {
-          utm_source: 'direto',
-          utm_medium: 'organico',
-          utm_campaign: 'synaptica_garagens_concessionarias',
-          utm_content: 'padrao',
-        };
-      }
+      const params = new URLSearchParams(window.location.search);
+      return {
+        utm_source: params.get('utm_source') || 'instagram_garagens',
+        utm_medium: params.get('utm_medium') || 'perfil_subnichado',
+        utm_campaign: params.get('utm_campaign') || 'synaptica_garagens_concessionarias',
+        utm_content: params.get('utm_content') || 'infra_compra_aluguel',
+      };
     }
 
-    /**
-     * Seleciona o modelo de aquisição (COMPRA, ALUGUEL ou PROPOSTA) e atualiza a interface.
-     */
     function selectAcquisitionModel(modelKey) {
       if (!MODEL_LABELS[modelKey]) return;
       appState.model = modelKey;
-
-      ['COMPRA', 'ALUGUEL', 'PROPOSTA'].forEach((key) => {
-        const card = document.getElementById(`card-${key}`);
-        if (!card) return;
-        if (key === modelKey) {
-          card.classList.add('is-selected');
-        } else {
-          card.classList.remove('is-selected');
-        }
+      ['COMPRA', 'ALUGUEL', 'PROPOSTA'].forEach((k) => {
+        document.getElementById(`card-${k}`)?.classList.toggle('is-selected', k === modelKey);
       });
-
       updateSummaryAndMessage();
     }
 
-    /**
-     * Seleciona a frente automotiva e sincroniza os botões e o seletor.
-     */
     function selectAutomotiveFront(frontValue) {
       appState.front = frontValue;
-
-      const selectEl = document.getElementById('frontSelect');
-      if (selectEl && selectEl.value !== frontValue) {
-        selectEl.value = frontValue;
-      }
-
+      const sel = document.getElementById('frontSelect');
+      if (sel && sel.value !== frontValue) sel.value = frontValue;
       document.querySelectorAll('.chip-btn').forEach((btn) => {
-        const btnFront = btn.getAttribute('data-front');
-        if (btnFront === frontValue) {
-          btn.classList.add('is-active');
-        } else {
-          btn.classList.remove('is-active');
-        }
+        btn.classList.toggle('is-active', btn.getAttribute('data-front') === frontValue);
       });
-
       updateSummaryAndMessage();
     }
 
-    /**
-     * Monta a mensagem estruturada para o WhatsApp com sessão SYN-XXXX e UTMs.
-     */
     function buildWhatsAppMessage() {
-      const garageInput = document.getElementById('garageName');
-      const garage = garageInput && garageInput.value.trim()
-        ? garageInput.value.trim()
-        : 'Não informada';
-
-      const modelLabel = MODEL_LABELS[appState.model] || MODEL_LABELS.COMPRA;
-
+      const garage = document.getElementById('garageName')?.value.trim() || 'Não informada';
       return [
-        `Olá! Vim pela Synaptica (Garagens & Concessionárias).`,
-        `Modelo: ${modelLabel}`,
+        'Olá! Vim pela Synaptica (Garagens & Concessionárias).',
+        `Modelo: ${MODEL_LABELS[appState.model]}`,
         `Frente automotiva: ${appState.front}`,
         `Operação: ${garage}`,
         `Sessão: ${appState.sessionId}`,
@@ -848,152 +575,81 @@
       ].join(' | ');
     }
 
-    /**
-     * Atualiza resumo visual e prévia da mensagem.
-     */
     function updateSummaryAndMessage() {
-      const summaryEl = document.getElementById('summarySelection');
-      const previewEl = document.getElementById('whatsappPreview');
-      const modelLabel = MODEL_LABELS[appState.model] || MODEL_LABELS.COMPRA;
-
-      if (summaryEl) {
-        summaryEl.textContent = `${modelLabel} · ${appState.front}`;
-      }
-      if (previewEl) {
-        previewEl.textContent = buildWhatsAppMessage();
-      }
+      const el = document.getElementById('whatsappPreview');
+      if (el) el.textContent = buildWhatsAppMessage();
     }
 
-    function updatePreviewMessage() {
-      updateSummaryAndMessage();
-    }
-
-    /**
-     * Abre o WhatsApp para (69) 98108-7781 com a mensagem estruturada e dispara hook de API se definido.
-     */
     function triggerWhatsApp(overrideModel) {
-      try {
-        if (overrideModel && MODEL_LABELS[overrideModel]) {
-          selectAcquisitionModel(overrideModel);
-        }
-        const garageInput = document.getElementById('garageName');
-        const garage = garageInput && garageInput.value.trim() ? garageInput.value.trim() : 'Não informada';
-        const message = buildWhatsAppMessage();
-        const encoded = encodeURIComponent(message);
-        const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encoded}`;
-
-        if (typeof window.SYNAPTICA_API_HOOK === 'function') {
-          try {
-            window.SYNAPTICA_API_HOOK({
-              brand: 'Synaptica',
-              vertical: 'Garagens & Concessionarias',
-              model: appState.model,
-              front: appState.front,
-              operation: garage,
-              sessionId: appState.sessionId,
-              utm: appState.utm,
-              message: message,
-            });
-          } catch (hookErr) {}
-        }
-
-        const feedbackEl = document.getElementById('statusFeedback');
-        if (feedbackEl) {
-          feedbackEl.textContent = `Abrindo triagem no WhatsApp (${appState.sessionId})...`;
-        }
-
-        window.open(url, '_blank', 'noopener,noreferrer');
-      } catch (err) {
-        const feedbackEl = document.getElementById('statusFeedback');
-        if (feedbackEl) {
-          feedbackEl.textContent = 'Não foi possível abrir o WhatsApp automaticamente. Copie a mensagem ao lado.';
-        }
+      if (overrideModel) selectAcquisitionModel(overrideModel);
+      const message = buildWhatsAppMessage();
+      if (typeof window.SYNAPTICA_API_HOOK === 'function') {
+        try { window.SYNAPTICA_API_HOOK({ ...appState, message }); } catch (e) {}
       }
+      const fb = document.getElementById('statusFeedback');
+      if (fb) fb.textContent = `Abrindo triagem no WhatsApp (${appState.sessionId})...`;
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`, '_blank', 'noopener,noreferrer');
     }
 
-    /**
-     * Copia a mensagem estruturada para a área de transferência sem usar alert().
-     */
     function copyMessageToClipboard() {
-      const text = buildWhatsAppMessage();
-      const labelEl = document.getElementById('copyLabel');
-
-      try {
-        const helper = document.createElement('textarea');
-        helper.value = text;
-        helper.setAttribute('readonly', '');
-        helper.style.position = 'absolute';
-        helper.style.left = '-9999px';
-        document.body.appendChild(helper);
-        helper.select();
-        document.execCommand('copy');
-        document.body.removeChild(helper);
-
-        if (labelEl) {
-          labelEl.textContent = 'Copiado!';
-          setTimeout(() => {
-            labelEl.textContent = 'Copiar texto';
-          }, 2000);
-        }
-      } catch (err) {
-        if (labelEl) {
-          labelEl.textContent = 'Selecione e copie';
-        }
-      }
+      const helper = document.createElement('textarea');
+      helper.value = buildWhatsAppMessage();
+      helper.style.position = 'fixed';
+      helper.style.left = '-9999px';
+      document.body.appendChild(helper);
+      helper.select();
+      try { document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(helper);
+      const lbl = document.getElementById('copyLabel');
+      if (lbl) { lbl.textContent = 'Copiado!'; setTimeout(() => { lbl.textContent = 'Copiar texto'; }, 1800); }
     }
 
     function triggerBlobDownload(filename, content, mimeType) {
       const blob = new Blob([content], { type: mimeType });
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
-      a.href = url;
-      a.download = filename;
-      document.body.appendChild(a);
-      a.click();
-      document.body.removeChild(a);
-      setTimeout(() => {
-        URL.revokeObjectURL(url);
-      }, 1000);
+      a.href = url; a.download = filename;
+      document.body.appendChild(a); a.click(); document.body.removeChild(a);
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
     }
 
     function downloadRobotsTxt() {
-      const txt = [
-        'User-agent: *',
-        'Allow: /',
-        '',
-        'Sitemap: https://garagens.synaptica.com.br/sitemap.xml',
-      ].join('\n');
-      triggerBlobDownload('robots.txt', txt, 'text/plain;charset=utf-8');
+      triggerBlobDownload('robots.txt', 'User-agent: *\nAllow: /\n\nSitemap: https://garagens.synaptica.com.br/sitemap.xml\n', 'text/plain;charset=utf-8');
     }
 
     function downloadSitemapXml() {
       const today = new Date().toISOString().slice(0, 10);
-      const xml = [
-        '<?xml version="1.0" encoding="UTF-8"?>',
-        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
-        '  <url>',
-        '    <loc>https://garagens.synaptica.com.br/</loc>',
-        `    <lastmod>${today}</lastmod>`,
-        '    <changefreq>weekly</changefreq>',
-        '    <priority>1.0</priority>',
-        '  </url>',
-        '</urlset>',
-      ].join('\n');
-      triggerBlobDownload('sitemap.xml', xml, 'application/xml;charset=utf-8');
+      triggerBlobDownload('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url><loc>https://garagens.synaptica.com.br/</loc><lastmod>${today}</lastmod></url>\n</urlset>`, 'application/xml;charset=utf-8');
     }
 
-    // Inicialização na carga da página
+    // Scrollytelling: barra + revelação + transição do lead no painel do vendedor
+    window.addEventListener('scroll', () => {
+      const h = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = h > 0 ? Math.min(100, Math.round((window.scrollY / h) * 100)) : 0;
+      const bar = document.getElementById('scrollProgressBar');
+      if (bar) bar.style.width = `${pct}%`;
+    }, { passive: true });
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('is-visible');
+        if (entry.target.id === 'triagem-vivo') {
+          const badge = document.getElementById('badgeStatusLead');
+          const card = document.getElementById('cardPainelVendedor');
+          if (badge && card) {
+            badge.textContent = 'Visita Agendada no Pátio (Esmeralda)';
+            badge.className = 'rounded-full bg-emerald-100 px-3.5 py-1 font-mono-tech text-xs font-bold text-emerald-800';
+            card.className = card.className.replace('border-blue-500/40', 'border-emerald-500');
+          }
+        }
+      });
+    }, { threshold: 0.22 });
+
     document.addEventListener('DOMContentLoaded', () => {
-      const sessionBadge = document.getElementById('sessionBadge');
-      const inlineCode = document.getElementById('inlineSessionCode');
-
-      if (sessionBadge) {
-        sessionBadge.textContent = `SESSÃO ${appState.sessionId}`;
-      }
-      if (inlineCode) {
-        inlineCode.textContent = appState.sessionId;
-      }
-
+      const badge = document.getElementById('sessionBadge');
+      if (badge) badge.textContent = `SESSÃO ${appState.sessionId}`;
+      document.querySelectorAll('.reveal-telemetry').forEach((el) => observer.observe(el));
       updateSummaryAndMessage();
     });
   </script>
