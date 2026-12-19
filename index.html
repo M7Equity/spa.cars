@@ -52,10 +52,10 @@
       font-family: 'Inter', system-ui, -apple-system, sans-serif;
       background-color: #090D16;
       color: #0F172A;
-      overflow-x: hidden;
+      overflow-x: clip;
     }
 
-    section[id] { scroll-margin-top: 84px; }
+    section[id], div[id="painelEnvio"] { scroll-margin-top: 90px; }
 
     .font-mono-tech { font-family: 'JetBrains Mono', ui-monospace, monospace; }
 
@@ -224,12 +224,12 @@
           </p>
 
           <div class="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-            <a href="#aquisicao" onclick="selectAcquisitionModel('COMPRA')" class="cta-gleam inline-flex items-center justify-center rounded-xl bg-[#10B981] px-6 py-3.5 text-sm font-bold text-[#04130D]">
+            <button type="button" onclick="irParaPainelEnvio('COMPRA')" class="cta-gleam inline-flex items-center justify-center rounded-xl bg-[#10B981] px-6 py-3.5 text-sm font-bold text-[#04130D]">
               Comprar Infraestrutura
-            </a>
-            <a href="#aquisicao" onclick="selectAcquisitionModel('ALUGUEL')" class="cta-gleam inline-flex items-center justify-center rounded-xl border border-blue-500/50 bg-[#2563EB]/15 px-6 py-3.5 text-sm font-semibold text-blue-200 hover:bg-[#2563EB]/25">
+            </button>
+            <button type="button" onclick="irParaPainelEnvio('ALUGUEL')" class="cta-gleam inline-flex items-center justify-center rounded-xl border border-blue-500/50 bg-[#2563EB]/15 px-6 py-3.5 text-sm font-semibold text-blue-200 hover:bg-[#2563EB]/25">
               Alugar Infraestrutura
-            </a>
+            </button>
             <a href="#matriz-subnichos" class="inline-flex items-center justify-center rounded-xl border border-slate-700 bg-slate-900/80 px-5 py-3.5 text-sm font-medium text-slate-200 hover:border-slate-500">
               Ver arquitetura na prática
             </a>
@@ -325,10 +325,9 @@
       </div>
     </section>
 
-    <!-- 2B. TRIAGEM E AGENTE POR VENDEDOR (DESTINO DO SCROLL AO CLICAR NAS FRENTES) -->
+    <!-- 2B. TRIAGEM E AGENTE POR VENDEDOR -->
     <section id="triagem-vivo" class="reveal-telemetry bg-gradient-to-b from-[#1E293B] to-[#F1F5F9] py-16 sm:py-24">
       <div class="mx-auto grid max-w-7xl grid-cols-1 items-center gap-8 px-4 sm:px-6 lg:grid-cols-12">
-        <!-- Notificação / Mockup do Agente Fora do Horário -->
         <div id="notificacaoAgenteBox" class="lg:col-span-6 rounded-3xl border border-amber-500/40 bg-[#090D16] p-6 text-slate-100 shadow-2xl">
           <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-3 font-mono-tech text-xs">
             <span class="inline-flex items-center gap-2 text-amber-300">
@@ -355,7 +354,6 @@
           </div>
         </div>
 
-        <!-- Card Painel do Vendedor -->
         <div id="cardPainelVendedor" class="lg:col-span-6 rounded-3xl border-2 border-blue-500/40 bg-white p-7 shadow-xl transition-colors duration-500">
           <div class="flex flex-wrap items-center justify-between gap-2">
             <span id="painelVendedorTitulo" class="font-mono-tech text-xs font-bold uppercase text-slate-500">Painel do Vendedor · Financiamento</span>
@@ -446,41 +444,46 @@
       <div class="mx-auto max-w-7xl px-4 sm:px-6">
         <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm sm:p-10">
           <div class="grid gap-5 lg:grid-cols-3">
-            <div id="card-COMPRA" onclick="selectAcquisitionModel('COMPRA')" class="route-card is-selected cursor-pointer rounded-2xl border border-slate-200 p-6 flex flex-col justify-between">
+            <div id="card-COMPRA" onclick="irParaPainelEnvio('COMPRA')" class="route-card is-selected cursor-pointer rounded-2xl border border-slate-200 p-6 flex flex-col justify-between">
               <div>
                 <span class="rounded-full bg-[#090D16] px-3 py-1 font-mono-tech text-[10px] font-bold text-[#10B981]">01 · COMPRA</span>
                 <h3 class="mt-4 text-2xl font-bold text-slate-900">Comprar Infraestrutura</h3>
                 <p class="mt-2 text-sm text-slate-600">Ativo próprio com sites subnichados, triagem 24h e telemetria permanente.</p>
               </div>
-              <button type="button" onclick="event.stopPropagation(); triggerWhatsApp('COMPRA')" class="cta-gleam mt-6 w-full rounded-xl bg-[#10B981] px-4 py-3 font-mono-tech text-xs font-bold uppercase text-[#04130D]">
+              <button type="button" onclick="event.stopPropagation(); irParaPainelEnvio('COMPRA')" class="cta-gleam mt-6 w-full rounded-xl bg-[#10B981] px-4 py-3 font-mono-tech text-xs font-bold uppercase text-[#04130D]">
                 Iniciar via Compra
               </button>
             </div>
 
-            <div id="card-ALUGUEL" onclick="selectAcquisitionModel('ALUGUEL')" class="route-card cursor-pointer rounded-2xl border border-slate-200 p-6 flex flex-col justify-between">
+            <div id="card-ALUGUEL" onclick="irParaPainelEnvio('ALUGUEL')" class="route-card cursor-pointer rounded-2xl border border-slate-200 p-6 flex flex-col justify-between">
               <div>
                 <span class="rounded-full bg-blue-100 px-3 py-1 font-mono-tech text-[10px] font-bold text-blue-700">02 · ALUGUEL</span>
                 <h3 class="mt-4 text-2xl font-bold text-slate-900">Alugar Infraestrutura</h3>
                 <p class="mt-2 text-sm text-slate-600">Entrada ágil preservando caixa, com opção de migrar para compra própria.</p>
               </div>
-              <button type="button" onclick="event.stopPropagation(); triggerWhatsApp('ALUGUEL')" class="cta-gleam mt-6 w-full rounded-xl bg-[#2563EB] px-4 py-3 font-mono-tech text-xs font-bold uppercase text-white">
+              <button type="button" onclick="event.stopPropagation(); irParaPainelEnvio('ALUGUEL')" class="cta-gleam mt-6 w-full rounded-xl bg-[#2563EB] px-4 py-3 font-mono-tech text-xs font-bold uppercase text-white">
                 Iniciar via Aluguel
               </button>
             </div>
 
-            <div id="card-PROPOSTA" onclick="selectAcquisitionModel('PROPOSTA')" class="route-card cursor-pointer rounded-2xl border border-slate-200 p-6 flex flex-col justify-between">
+            <div id="card-PROPOSTA" onclick="irParaPainelEnvio('PROPOSTA')" class="route-card cursor-pointer rounded-2xl border border-slate-200 p-6 flex flex-col justify-between">
               <div>
                 <span class="rounded-full bg-amber-100 px-3 py-1 font-mono-tech text-[10px] font-bold text-amber-800">03 · PROPOSTA</span>
                 <h3 class="mt-4 text-2xl font-bold text-slate-900">Proposta Captação &amp; Triagem</h3>
                 <p class="mt-2 text-sm text-slate-600">Operação integrada com roteamento por vendedor e reativação de base.</p>
               </div>
-              <button type="button" onclick="event.stopPropagation(); triggerWhatsApp('PROPOSTA')" class="cta-gleam mt-6 w-full rounded-xl border border-slate-900 bg-white px-4 py-3 font-mono-tech text-xs font-bold uppercase text-slate-900">
+              <button type="button" onclick="event.stopPropagation(); irParaPainelEnvio('PROPOSTA')" class="cta-gleam mt-6 w-full rounded-xl border border-slate-900 bg-white px-4 py-3 font-mono-tech text-xs font-bold uppercase text-slate-900">
                 Solicitar Proposta
               </button>
             </div>
           </div>
 
-          <div id="painelEnvio" class="mt-8 rounded-2xl border border-slate-200 bg-slate-50 p-5 sm:p-7">
+          <div id="painelEnvio" class="mt-8 rounded-2xl border border-slate-200 bg-slate-50 p-5 sm:p-7 transition-shadow duration-300">
+            <div class="mb-4 flex flex-wrap items-center justify-between gap-2">
+              <span class="font-mono-tech text-xs font-bold uppercase text-slate-700">1. Configure os dados antes de enviar com rastreio</span>
+              <span id="modeloAtivoBadge" class="rounded-full bg-emerald-100 px-3 py-1 font-mono-tech text-[11px] font-bold text-emerald-800">MODELO: COMPRA</span>
+            </div>
+
             <div class="grid gap-4 sm:grid-cols-2">
               <input id="garageName" type="text" placeholder="Garagem ou Concessionária (Ex.: Auto Prime)" oninput="updateSummaryAndMessage()" class="rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-slate-900" />
               <select id="frontSelect" onchange="selectAutomotiveFront(this.value, false)" class="rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-slate-900">
@@ -636,7 +639,31 @@
       ['COMPRA', 'ALUGUEL', 'PROPOSTA'].forEach((k) => {
         document.getElementById(`card-${k}`)?.classList.toggle('is-selected', k === modelKey);
       });
+      const badge = document.getElementById('modeloAtivoBadge');
+      if (badge) badge.textContent = `MODELO: ${modelKey}`;
       updateSummaryAndMessage();
+    }
+
+    function irParaPainelEnvio(modelKey) {
+      selectAcquisitionModel(modelKey);
+      const painel = document.getElementById('painelEnvio');
+      const input = document.getElementById('garageName');
+      const fb = document.getElementById('statusFeedback');
+      if (fb) fb.textContent = `Modelo "${MODEL_LABELS[modelKey]}" selecionado. Preencha o nome da garagem e a frente antes de enviar.`;
+
+      if (painel) {
+        const header = document.querySelector('header');
+        const offset = (header ? header.getBoundingClientRect().height : 72) + 20;
+        const top = Math.max(0, painel.getBoundingClientRect().top + window.scrollY - offset);
+        try { painel.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {}
+        window.scrollTo({ top, behavior: 'smooth' });
+        painel.classList.add('notify-focus');
+        setTimeout(() => painel.classList.remove('notify-focus'), 1400);
+      }
+
+      setTimeout(() => {
+        if (input) input.focus({ preventScroll: true });
+      }, 380);
     }
 
     function selectAutomotiveFront(frontValue, shouldScroll = false) {
