@@ -141,6 +141,11 @@
       box-shadow: 0 18px 36px -18px rgba(16, 185, 129, 0.45);
     }
 
+    .notify-focus {
+      box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.55), 0 24px 48px -18px rgba(16, 185, 129, 0.45);
+      transition: box-shadow 350ms ease;
+    }
+
     .bento-card:hover .geo-pin { transform: translateY(-4px) scale(1.08); }
     .bento-card:hover .aio-quote { border-color: #2563EB; background: #EFF6FF; }
     .bento-card:hover .bar-grow { transform: scaleY(1); }
@@ -257,7 +262,7 @@
       </div>
     </section>
 
-    <!-- 2A. ECOSSISTEMA MATRIZ VS. SITES SUBNICHADOS (MAIOR ÁREA DE ANIMAÇÃO + CAIXAS COMPACTAS + SCROLL AUTO) -->
+    <!-- 2A. ECOSSISTEMA MATRIZ VS. SITES SUBNICHADOS -->
     <section id="matriz-subnichos" class="reveal-telemetry border-b border-slate-700/60 bg-[#131C2E] py-14 text-slate-50 sm:py-20">
       <div class="mx-auto max-w-7xl px-4 sm:px-6">
         <div class="flex flex-col justify-between gap-3 md:flex-row md:items-end">
@@ -265,10 +270,9 @@
             <span class="font-mono-tech text-xs font-semibold uppercase tracking-widest text-blue-400">A · Data Beams &amp; Roteamento</span>
             <h2 class="mt-1.5 text-3xl font-bold text-white sm:text-5xl">Ecossistema Matriz vs. Sites Subnichados.</h2>
           </div>
-          <p class="max-w-md text-xs sm:text-sm text-slate-300">Clique em uma frente para acender o feixe, configurar o envio e rolar direto para a mesa.</p>
+          <p class="max-w-md text-xs sm:text-sm text-slate-300">Clique em uma frente para acender o feixe e puxar direto para o plantão do agente fora do horário.</p>
         </div>
 
-        <!-- Caixas de Frente Compactas (ganha espaço vertical para o quadro de animação) -->
         <div class="mt-5 grid grid-cols-2 gap-2.5 lg:grid-cols-4">
           <button type="button" data-front="Financiamento" onclick="selectAutomotiveFront('Financiamento', true)" class="chip-btn is-active rounded-xl border border-slate-700 bg-[#090D16] px-3.5 py-2.5 text-left transition">
             <span class="font-mono-tech text-[10px] text-blue-300">FRENTE 01</span>
@@ -288,23 +292,19 @@
           </button>
         </div>
 
-        <!-- Quadro Expandido de Telemetria SVG (Centro Matriz mais próximo das ramificações + alta legibilidade) -->
         <div class="mt-4 rounded-2xl border border-blue-500/30 bg-[#090D16] p-3 sm:p-5 shadow-2xl">
           <svg viewBox="0 0 1000 320" class="h-auto min-h-[260px] w-full" fill="none" aria-label="Diagrama Ecossistema Matriz para Sites Subnichados">
-            <!-- Feixes aproximados e legíveis -->
             <path id="beam-Financiamento" d="M330 160 C435 160, 465 52, 560 52" stroke="#3B82F6" stroke-width="3" class="beam-cobalt beam-active" />
             <path id="beam-Consórcio" d="M330 160 C435 160, 465 124, 560 124" stroke="#60A5FA" stroke-width="2.5" class="beam-cobalt" />
             <path id="beam-Troca" d="M330 160 C435 160, 465 196, 560 196" stroke="#10B981" stroke-width="2.5" class="beam-emerald" />
             <path id="beam-Troca + Financiamento (Upgrade)" d="M330 160 C435 160, 465 268, 560 268" stroke="#F59E0B" stroke-width="2.5" class="beam-cobalt" />
 
-            <!-- Centro Matriz de Distribuição -->
             <rect x="28" y="72" width="302" height="176" rx="20" fill="#0F172A" stroke="#2563EB" stroke-width="2.5" />
             <text x="179" y="114" text-anchor="middle" fill="#93C5FD" font-family="JetBrains Mono" font-size="13" font-weight="700">MATRIZ DE DISTRIBUIÇÃO</text>
             <text x="179" y="152" text-anchor="middle" fill="#FFFFFF" font-family="Inter" font-size="22" font-weight="700">Site + GMB + Meta</text>
             <text x="179" y="184" text-anchor="middle" fill="#34D399" font-family="JetBrains Mono" font-size="14" font-weight="600">UTM · API · SYN-XXXX</text>
             <text x="179" y="216" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono" font-size="12">Roteamento 100% Rastreado</text>
 
-            <!-- Ramificações Subnichadas -->
             <rect id="node-Financiamento" x="560" y="20" width="412" height="62" rx="14" fill="#172554" stroke="#60A5FA" stroke-width="2.5" />
             <text x="586" y="46" fill="#93C5FD" font-family="JetBrains Mono" font-size="12" font-weight="700">SUBNICHO 01 · MESA A</text>
             <text x="586" y="69" fill="#FFFFFF" font-family="Inter" font-size="17" font-weight="700">Financiamento &amp; Aprovação Direta</text>
@@ -325,42 +325,52 @@
       </div>
     </section>
 
-    <!-- 2B. TRIAGEM E AGENTE POR VENDEDOR -->
+    <!-- 2B. TRIAGEM E AGENTE POR VENDEDOR (DESTINO DO SCROLL AO CLICAR NAS FRENTES) -->
     <section id="triagem-vivo" class="reveal-telemetry bg-gradient-to-b from-[#1E293B] to-[#F1F5F9] py-16 sm:py-24">
       <div class="mx-auto grid max-w-7xl grid-cols-1 items-center gap-8 px-4 sm:px-6 lg:grid-cols-12">
-        <div class="lg:col-span-6 rounded-3xl border border-slate-700 bg-[#090D16] p-6 text-slate-100 shadow-2xl">
-          <div class="flex items-center justify-between border-b border-slate-800 pb-3 font-mono-tech text-xs">
-            <span class="text-blue-400">WHATSAPP / GMB · AGENTE 24/7</span>
-            <span class="text-emerald-400">0.6s</span>
+        <!-- Notificação / Mockup do Agente Fora do Horário -->
+        <div id="notificacaoAgenteBox" class="lg:col-span-6 rounded-3xl border border-amber-500/40 bg-[#090D16] p-6 text-slate-100 shadow-2xl">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-3 font-mono-tech text-xs">
+            <span class="inline-flex items-center gap-2 text-amber-300">
+              <span class="h-2 w-2 rounded-full bg-amber-400"></span>
+              PLANTÃO 18H–8H · FERIADOS &amp; FDS
+            </span>
+            <span id="agenteLatencia" class="text-emerald-400">0.6s · ATIVO</span>
           </div>
+
+          <div id="bannerPlantaoFrente" class="mt-4 rounded-2xl border border-amber-500/35 bg-amber-950/30 px-4 py-3 font-mono-tech text-xs text-amber-200">
+            Empresa fechada (18h às 8h, feriados e fins de semana) — o agente resolve <strong>Financiamento</strong> e deixa o dossiê pronto para a mesa.
+          </div>
+
           <div class="mt-4 space-y-3 text-sm">
-            <div class="rounded-2xl rounded-tl-sm bg-slate-800 p-3.5 text-slate-100">
+            <div id="msgClienteVivo" class="rounded-2xl rounded-tl-sm bg-slate-800 p-3.5 text-slate-100">
               “Vocês pegam um Corolla 2021 na troca dessa Hilux?”
             </div>
-            <div class="ml-auto max-w-[90%] rounded-2xl rounded-tr-sm border border-blue-500/40 bg-blue-950/60 p-3.5 text-blue-100">
-              Agente da Mesa: “Pegamos sim. Qual quilometragem, estado de pneus e entrada desejada para o upgrade?”
+            <div id="respostaAgenteBox" class="ml-auto max-w-[92%] rounded-2xl rounded-tr-sm border border-emerald-500/40 bg-emerald-950/50 p-3.5 text-emerald-100">
+              Agente (fora do expediente): “Sim, loja fecha às 18h e abre às 8h, mas já coletei ano, km, quitação e simulação de crédito para priorizar sua visita.”
             </div>
-            <div class="rounded-2xl rounded-tl-sm bg-slate-800 p-3.5 text-slate-100">
-              “62 mil km, quitado, quero financiar o saldo.”
+            <div id="msgResumoPlantao" class="rounded-2xl rounded-tl-sm border border-blue-500/30 bg-blue-950/40 p-3.5 font-mono-tech text-xs text-blue-200">
+              Fila noturna/FDS: ficha pré-validada, fotos solicitadas e horário reservado na agenda do vendedor.
             </div>
           </div>
         </div>
 
+        <!-- Card Painel do Vendedor -->
         <div id="cardPainelVendedor" class="lg:col-span-6 rounded-3xl border-2 border-blue-500/40 bg-white p-7 shadow-xl transition-colors duration-500">
-          <div class="flex items-center justify-between">
-            <span class="font-mono-tech text-xs font-bold uppercase text-slate-500">Painel do Vendedor · Picapes &amp; Troca</span>
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span id="painelVendedorTitulo" class="font-mono-tech text-xs font-bold uppercase text-slate-500">Painel do Vendedor · Financiamento</span>
             <span id="badgeStatusLead" class="rounded-full bg-blue-100 px-3.5 py-1 font-mono-tech text-xs font-bold text-blue-700">
               Lead Frio (Azul)
             </span>
           </div>
           <h3 class="mt-4 text-2xl font-bold text-slate-900">Qualificação automática sem digitar 1 linha</h3>
-          <p class="mt-2 text-sm text-slate-600">
-            Ao entrar na seção, o agente coleta ano, km, condição de troca e crédito — promovendo o card para <strong>Visita Agendada no Pátio</strong>.
+          <p id="painelVendedorDesc" class="mt-2 text-sm text-slate-600">
+            Enquanto a empresa está fechada (18h às 8h, feriados e fins de semana), o agente coleta dados, filtra curiosos e promove o card para <strong>Visita Agendada no Pátio</strong>.
           </p>
           <div class="mt-5 grid grid-cols-3 gap-3 font-mono-tech text-xs">
-            <div class="rounded-xl bg-slate-50 p-3 border border-slate-200"><span class="text-slate-400">VEÍCULO</span><strong class="mt-0.5 block text-slate-900">Corolla 2021</strong></div>
-            <div class="rounded-xl bg-slate-50 p-3 border border-slate-200"><span class="text-slate-400">KM</span><strong class="mt-0.5 block text-slate-900">62.000 km</strong></div>
-            <div class="rounded-xl bg-slate-50 p-3 border border-slate-200"><span class="text-slate-400">ROTA</span><strong class="mt-0.5 block text-emerald-700">Upgrade</strong></div>
+            <div class="rounded-xl bg-slate-50 p-3 border border-slate-200"><span class="text-slate-400">JANELA</span><strong class="mt-0.5 block text-slate-900">18h–8h / FDS</strong></div>
+            <div class="rounded-xl bg-slate-50 p-3 border border-slate-200"><span class="text-slate-400">STATUS</span><strong id="painelStatusCurto" class="mt-0.5 block text-slate-900">Pré-Triado</strong></div>
+            <div class="rounded-xl bg-slate-50 p-3 border border-slate-200"><span class="text-slate-400">ROTA</span><strong id="painelRotaCurta" class="mt-0.5 block text-emerald-700">Financiamento</strong></div>
           </div>
         </div>
       </div>
@@ -516,6 +526,33 @@
 
   <script>
     const FRONTS = ['Financiamento', 'Consórcio', 'Troca', 'Troca + Financiamento (Upgrade)'];
+    const PLANTAO_COPY = {
+      'Financiamento': {
+        banner: 'Empresa fechada (18h às 8h, feriados e fins de semana) — o agente resolve <strong>Financiamento</strong> e deixa a ficha pronta para a mesa.',
+        cliente: '“Consigo simular financiamento para esse SUV agora à noite?”',
+        agente: 'Agente (18h–8h / FDS): “Loja fechada no momento, mas já coletei entrada, prazo e faixa de renda para abrir sua ficha na mesa às 8h.”',
+        fila: 'Fila noturna/FDS: simulação pré-coletada, perfil de crédito mapeado e horário reservado.'
+      },
+      'Consórcio': {
+        banner: 'Empresa fechada (18h às 8h, feriados e fins de semana) — o agente resolve <strong>Consórcio</strong>, lance e contemplação sem perder o lead.',
+        cliente: '“Como funciona o consórcio ou lance para pegar esse carro?”',
+        agente: 'Agente (18h–8h / FDS): “Expediente encerra às 18h, mas já registrei sua parcela alvo, estratégia de lance e preferência de grupo para o consultor.”',
+        fila: 'Fila noturna/FDS: interesse em grupo/lance registrado e follow-up agendado.'
+      },
+      'Troca': {
+        banner: 'Empresa fechada (18h às 8h, feriados e fins de semana) — o agente resolve <strong>Troca</strong> e coleta os dados do usado para avaliação.',
+        cliente: '“Vocês pegam um Corolla 2021 na troca dessa Hilux?”',
+        agente: 'Agente (18h–8h / FDS): “Pegamos sim. Mesmo fechados até 8h, já anotei ano, km e quitação para o avaliador montar a base de troca.”',
+        fila: 'Fila noturna/FDS: dossiê do veículo usado montado para pré-avaliação.'
+      },
+      'Troca + Financiamento (Upgrade)': {
+        banner: 'Empresa fechada (18h às 8h, feriados e fins de semana) — o agente resolve <strong>Troca + Financiamento</strong> para upgrade de ticket.',
+        cliente: '“Quero dar meu carro na troca e financiar o saldo restante.”',
+        agente: 'Agente (18h–8h / FDS): “Perfeito. Enquanto a loja está fechada (18h–8h, feriados e FDS), já cruzei seu usado com a entrada e o saldo a financiar.”',
+        fila: 'Fila noturna/FDS: composição de troca + crédito estruturada para visita no pátio.'
+      }
+    };
+
     const appState = {
       model: 'COMPRA',
       front: 'Financiamento',
@@ -560,6 +597,39 @@
       });
     }
 
+    function atualizarNotificacaoPlantao(frontValue) {
+      const info = PLANTAO_COPY[frontValue] || PLANTAO_COPY['Financiamento'];
+      const banner = document.getElementById('bannerPlantaoFrente');
+      const cliente = document.getElementById('msgClienteVivo');
+      const agente = document.getElementById('respostaAgenteBox');
+      const fila = document.getElementById('msgResumoPlantao');
+      const titulo = document.getElementById('painelVendedorTitulo');
+      const rotaCurta = document.getElementById('painelRotaCurta');
+      const statusCurto = document.getElementById('painelStatusCurto');
+      const badge = document.getElementById('badgeStatusLead');
+      const card = document.getElementById('cardPainelVendedor');
+      const box = document.getElementById('notificacaoAgenteBox');
+
+      if (banner) banner.innerHTML = info.banner;
+      if (cliente) cliente.textContent = info.cliente;
+      if (agente) agente.textContent = info.agente;
+      if (fila) fila.textContent = info.fila;
+      if (titulo) titulo.textContent = `Painel do Vendedor · ${frontValue}`;
+      if (rotaCurta) rotaCurta.textContent = frontValue.split(' ')[0];
+      if (statusCurto) statusCurto.textContent = 'Visita Agendada';
+
+      if (badge && card) {
+        badge.textContent = 'Visita Agendada no Pátio (Esmeralda)';
+        badge.className = 'rounded-full bg-emerald-100 px-3.5 py-1 font-mono-tech text-xs font-bold text-emerald-800';
+        card.className = card.className.replace('border-blue-500/40', 'border-emerald-500');
+      }
+
+      if (box) {
+        box.classList.add('notify-focus');
+        setTimeout(() => box.classList.remove('notify-focus'), 1200);
+      }
+    }
+
     function selectAcquisitionModel(modelKey) {
       if (!MODEL_LABELS[modelKey]) return;
       appState.model = modelKey;
@@ -577,13 +647,14 @@
         btn.classList.toggle('is-active', btn.getAttribute('data-front') === frontValue);
       });
       highlightDiagramRoute(frontValue);
+      atualizarNotificacaoPlantao(frontValue);
       updateSummaryAndMessage();
 
       const fb = document.getElementById('statusFeedback');
-      if (fb) fb.textContent = `Rota "${frontValue}" ativada no diagrama e sincronizada para envio.`;
+      if (fb) fb.textContent = `Rota "${frontValue}" ativada no plantão 18h–8h / FDS.`;
 
       if (shouldScroll) {
-        document.getElementById('painelEnvio')?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        document.getElementById('triagem-vivo')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
       }
     }
 
@@ -658,13 +729,7 @@
         if (!entry.isIntersecting) return;
         entry.target.classList.add('is-visible');
         if (entry.target.id === 'triagem-vivo') {
-          const badge = document.getElementById('badgeStatusLead');
-          const card = document.getElementById('cardPainelVendedor');
-          if (badge && card) {
-            badge.textContent = 'Visita Agendada no Pátio (Esmeralda)';
-            badge.className = 'rounded-full bg-emerald-100 px-3.5 py-1 font-mono-tech text-xs font-bold text-emerald-800';
-            card.className = card.className.replace('border-blue-500/40', 'border-emerald-500');
-          }
+          atualizarNotificacaoPlantao(appState.front);
         }
       });
     }, { threshold: 0.22 });
@@ -674,6 +739,7 @@
       if (badge) badge.textContent = `SESSÃO ${appState.sessionId}`;
       document.querySelectorAll('.reveal-telemetry').forEach((el) => observer.observe(el));
       highlightDiagramRoute(appState.front);
+      atualizarNotificacaoPlantao(appState.front);
       updateSummaryAndMessage();
     });
   </script>
