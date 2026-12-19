@@ -55,9 +55,10 @@
       overflow-x: hidden;
     }
 
+    section[id] { scroll-margin-top: 84px; }
+
     .font-mono-tech { font-family: 'JetBrains Mono', ui-monospace, monospace; }
 
-    /* Contrast Flow: #090D16 -> #1E293B -> #F1F5F9 -> #F8FAFC */
     .contrast-flow-shell {
       background: linear-gradient(
         180deg,
@@ -70,7 +71,6 @@
       );
     }
 
-    /* Micro-interação tátil: brilho deslizando pela borda no hover */
     .cta-gleam {
       position: relative;
       overflow: hidden;
@@ -90,16 +90,20 @@
     .cta-gleam:hover::after { left: 150%; }
     .cta-gleam:hover { transform: translateY(-1px); }
 
-    /* Animações de telemetria SVG */
     .beam-cobalt {
-      stroke-dasharray: 7 11;
-      animation: beamFlow 1.5s linear infinite;
+      stroke-dasharray: 8 12;
+      animation: beamFlow 1.4s linear infinite;
     }
     .beam-emerald {
-      stroke-dasharray: 6 12;
-      animation: beamFlow 1.8s linear infinite;
+      stroke-dasharray: 7 11;
+      animation: beamFlow 1.6s linear infinite;
     }
-    @keyframes beamFlow { to { stroke-dashoffset: -72; } }
+    @keyframes beamFlow { to { stroke-dashoffset: -80; } }
+
+    .beam-active {
+      stroke-width: 4 !important;
+      filter: drop-shadow(0 0 8px rgba(96, 165, 250, 0.85));
+    }
 
     .orbit-spin {
       transform-origin: 160px 160px;
@@ -115,7 +119,6 @@
       50% { opacity: 1; transform: scale(1.18); }
     }
 
-    /* Scrollytelling reveal */
     .reveal-telemetry {
       opacity: 0;
       transform: translateY(18px);
@@ -129,8 +132,8 @@
     .chip-btn.is-active {
       background: linear-gradient(135deg, #1D4ED8 0%, #2563EB 100%);
       color: #FFFFFF;
-      border-color: #60A5FA;
-      box-shadow: 0 10px 26px -12px rgba(37, 99, 235, 0.7);
+      border-color: #93C5FD;
+      box-shadow: 0 10px 26px -12px rgba(37, 99, 235, 0.75);
     }
 
     .route-card.is-selected {
@@ -138,7 +141,6 @@
       box-shadow: 0 18px 36px -18px rgba(16, 185, 129, 0.45);
     }
 
-    /* Bento hover micro-interações */
     .bento-card:hover .geo-pin { transform: translateY(-4px) scale(1.08); }
     .bento-card:hover .aio-quote { border-color: #2563EB; background: #EFF6FF; }
     .bento-card:hover .bar-grow { transform: scaleY(1); }
@@ -154,12 +156,10 @@
 </head>
 
 <body class="contrast-flow-shell antialiased selection:bg-[#2563EB] selection:text-white">
-  <!-- Barra de Scrollytelling (Telemetria de Rolagem) -->
   <div class="fixed top-0 left-0 right-0 z-50 h-0.5 bg-slate-900/60">
     <div id="scrollProgressBar" class="h-full w-0 bg-gradient-to-r from-[#2563EB] via-[#10B981] to-[#F59E0B] transition-[width] duration-75"></div>
   </div>
 
-  <!-- Faixa Superior -->
   <div class="border-b border-slate-800/80 bg-[#090D16]/90 text-slate-300 backdrop-blur-md">
     <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2 px-4 py-2 font-mono-tech text-[11px] sm:px-6">
       <span class="flex items-center gap-2 text-blue-400">
@@ -172,7 +172,6 @@
     </div>
   </div>
 
-  <!-- Header -->
   <header class="sticky top-0.5 z-40 border-b border-slate-800/80 bg-[#090D16]/88 text-slate-50 backdrop-blur-md">
     <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3.5 sm:px-6">
       <a href="#topo" class="flex flex-wrap items-center gap-3">
@@ -200,7 +199,7 @@
   </header>
 
   <main id="topo">
-    <!-- 1. HERO (DARK MODE EXECUTIVO #090D16) -->
+    <!-- 1. HERO -->
     <section class="relative border-b border-slate-800/80 bg-[#090D16] py-14 text-slate-50 sm:py-20">
       <div class="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-4 sm:px-6 lg:grid-cols-12">
         <div class="lg:col-span-7 space-y-6">
@@ -232,7 +231,6 @@
           </div>
         </div>
 
-        <!-- Telemetria lateral (Regra 60-30-10) -->
         <aside class="lg:col-span-5 rounded-2xl border border-slate-800 bg-[#0F1624] p-6 space-y-4">
           <div class="flex items-center justify-between border-b border-slate-800 pb-3 font-mono-tech text-xs">
             <span class="text-blue-400">TELEMETRIA // 60-30-10</span>
@@ -259,82 +257,87 @@
       </div>
     </section>
 
-    <!-- 2A. ECOSSISTEMA MATRIZ VS. SITES SUBNICHADOS (DATA BEAMS) -->
-    <section id="matriz-subnichos" class="reveal-telemetry border-b border-slate-700/60 bg-[#131C2E] py-16 text-slate-50 sm:py-24">
+    <!-- 2A. ECOSSISTEMA MATRIZ VS. SITES SUBNICHADOS (MAIOR ÁREA DE ANIMAÇÃO + CAIXAS COMPACTAS + SCROLL AUTO) -->
+    <section id="matriz-subnichos" class="reveal-telemetry border-b border-slate-700/60 bg-[#131C2E] py-14 text-slate-50 sm:py-20">
       <div class="mx-auto max-w-7xl px-4 sm:px-6">
-        <div class="flex flex-col justify-between gap-4 md:flex-row md:items-end">
+        <div class="flex flex-col justify-between gap-3 md:flex-row md:items-end">
           <div class="max-w-2xl">
             <span class="font-mono-tech text-xs font-semibold uppercase tracking-widest text-blue-400">A · Data Beams &amp; Roteamento</span>
-            <h2 class="mt-2 text-3xl font-bold text-white sm:text-5xl">Ecossistema Matriz vs. Sites Subnichados.</h2>
+            <h2 class="mt-1.5 text-3xl font-bold text-white sm:text-5xl">Ecossistema Matriz vs. Sites Subnichados.</h2>
           </div>
-          <p class="max-w-md text-sm text-slate-300">100% da origem rastreada até o WhatsApp individual de cada vendedor e frente automotiva.</p>
+          <p class="max-w-md text-xs sm:text-sm text-slate-300">Clique em uma frente para acender o feixe, configurar o envio e rolar direto para a mesa.</p>
         </div>
 
-        <div class="mt-8 rounded-2xl border border-blue-500/25 bg-[#090D16] p-4 sm:p-6">
-          <svg viewBox="0 0 920 260" class="h-auto w-full" fill="none" aria-label="Diagrama Ecossistema Matriz para Sites Subnichados">
-            <!-- Feixes em Azul Cobalto -->
-            <path d="M220 130 C360 130, 410 46, 565 46" stroke="#2563EB" stroke-width="2.5" class="beam-cobalt" />
-            <path d="M220 130 C360 130, 410 102, 565 102" stroke="#2563EB" stroke-width="2.5" class="beam-cobalt" />
-            <path d="M220 130 C360 130, 410 158, 565 158" stroke="#10B981" stroke-width="2.5" class="beam-emerald" />
-            <path d="M220 130 C360 130, 410 214, 565 214" stroke="#F59E0B" stroke-width="2.5" class="beam-cobalt" />
+        <!-- Caixas de Frente Compactas (ganha espaço vertical para o quadro de animação) -->
+        <div class="mt-5 grid grid-cols-2 gap-2.5 lg:grid-cols-4">
+          <button type="button" data-front="Financiamento" onclick="selectAutomotiveFront('Financiamento', true)" class="chip-btn is-active rounded-xl border border-slate-700 bg-[#090D16] px-3.5 py-2.5 text-left transition">
+            <span class="font-mono-tech text-[10px] text-blue-300">FRENTE 01</span>
+            <span class="block text-sm font-bold text-white">Financiamento</span>
+          </button>
+          <button type="button" data-front="Consórcio" onclick="selectAutomotiveFront('Consórcio', true)" class="chip-btn rounded-xl border border-slate-700 bg-[#090D16] px-3.5 py-2.5 text-left text-slate-200 transition">
+            <span class="font-mono-tech text-[10px] text-blue-300">FRENTE 02</span>
+            <span class="block text-sm font-bold text-white">Consórcio</span>
+          </button>
+          <button type="button" data-front="Troca" onclick="selectAutomotiveFront('Troca', true)" class="chip-btn rounded-xl border border-slate-700 bg-[#090D16] px-3.5 py-2.5 text-left text-slate-200 transition">
+            <span class="font-mono-tech text-[10px] text-emerald-300">FRENTE 03</span>
+            <span class="block text-sm font-bold text-white">Troca</span>
+          </button>
+          <button type="button" data-front="Troca + Financiamento (Upgrade)" onclick="selectAutomotiveFront('Troca + Financiamento (Upgrade)', true)" class="chip-btn rounded-xl border border-slate-700 bg-[#090D16] px-3.5 py-2.5 text-left text-slate-200 transition">
+            <span class="font-mono-tech text-[10px] text-amber-300">FRENTE 04</span>
+            <span class="block text-sm font-bold text-white">Troca + Financiamento</span>
+          </button>
+        </div>
 
-            <!-- Nó Matriz -->
-            <rect x="28" y="76" width="192" height="108" rx="16" fill="#0F172A" stroke="#2563EB" stroke-width="2" />
-            <text x="124" y="112" text-anchor="middle" fill="#60A5FA" font-family="JetBrains Mono" font-size="11">ECOSSISTEMA MATRIZ</text>
-            <text x="124" y="136" text-anchor="middle" fill="#FFFFFF" font-family="Inter" font-size="14" font-weight="700">Site + GMB + Meta</text>
-            <text x="124" y="158" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono" font-size="10">UTM / API / SYN-XXXX</text>
+        <!-- Quadro Expandido de Telemetria SVG (Centro Matriz mais próximo das ramificações + alta legibilidade) -->
+        <div class="mt-4 rounded-2xl border border-blue-500/30 bg-[#090D16] p-3 sm:p-5 shadow-2xl">
+          <svg viewBox="0 0 1000 320" class="h-auto min-h-[260px] w-full" fill="none" aria-label="Diagrama Ecossistema Matriz para Sites Subnichados">
+            <!-- Feixes aproximados e legíveis -->
+            <path id="beam-Financiamento" d="M330 160 C435 160, 465 52, 560 52" stroke="#3B82F6" stroke-width="3" class="beam-cobalt beam-active" />
+            <path id="beam-Consórcio" d="M330 160 C435 160, 465 124, 560 124" stroke="#60A5FA" stroke-width="2.5" class="beam-cobalt" />
+            <path id="beam-Troca" d="M330 160 C435 160, 465 196, 560 196" stroke="#10B981" stroke-width="2.5" class="beam-emerald" />
+            <path id="beam-Troca + Financiamento (Upgrade)" d="M330 160 C435 160, 465 268, 560 268" stroke="#F59E0B" stroke-width="2.5" class="beam-cobalt" />
 
-            <!-- Nós Subnichados -->
-            <rect x="565" y="20" width="327" height="48" rx="12" fill="#0F172A" stroke="#3B82F6" stroke-opacity="0.7" />
-            <text x="585" y="49" fill="#E2E8F0" font-family="JetBrains Mono" font-size="12">Frente 01 · Financiamento (Mesa A)</text>
+            <!-- Centro Matriz de Distribuição -->
+            <rect x="28" y="72" width="302" height="176" rx="20" fill="#0F172A" stroke="#2563EB" stroke-width="2.5" />
+            <text x="179" y="114" text-anchor="middle" fill="#93C5FD" font-family="JetBrains Mono" font-size="13" font-weight="700">MATRIZ DE DISTRIBUIÇÃO</text>
+            <text x="179" y="152" text-anchor="middle" fill="#FFFFFF" font-family="Inter" font-size="22" font-weight="700">Site + GMB + Meta</text>
+            <text x="179" y="184" text-anchor="middle" fill="#34D399" font-family="JetBrains Mono" font-size="14" font-weight="600">UTM · API · SYN-XXXX</text>
+            <text x="179" y="216" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono" font-size="12">Roteamento 100% Rastreado</text>
 
-            <rect x="565" y="78" width="327" height="48" rx="12" fill="#0F172A" stroke="#3B82F6" stroke-opacity="0.7" />
-            <text x="585" y="107" fill="#E2E8F0" font-family="JetBrains Mono" font-size="12">Frente 02 · Consórcio &amp; Lance (Mesa B)</text>
+            <!-- Ramificações Subnichadas -->
+            <rect id="node-Financiamento" x="560" y="20" width="412" height="62" rx="14" fill="#172554" stroke="#60A5FA" stroke-width="2.5" />
+            <text x="586" y="46" fill="#93C5FD" font-family="JetBrains Mono" font-size="12" font-weight="700">SUBNICHO 01 · MESA A</text>
+            <text x="586" y="69" fill="#FFFFFF" font-family="Inter" font-size="17" font-weight="700">Financiamento &amp; Aprovação Direta</text>
 
-            <rect x="565" y="136" width="327" height="48" rx="12" fill="#064E3B" fill-opacity="0.45" stroke="#10B981" />
-            <text x="585" y="165" fill="#A7F3D0" font-family="JetBrains Mono" font-size="12">Frente 03 · Troca &amp; Avaliação (Ignição)</text>
+            <rect id="node-Consórcio" x="560" y="93" width="412" height="62" rx="14" fill="#0F172A" stroke="#3B82F6" stroke-opacity="0.75" stroke-width="1.8" />
+            <text x="586" y="119" fill="#93C5FD" font-family="JetBrains Mono" font-size="12" font-weight="700">SUBNICHO 02 · MESA B</text>
+            <text x="586" y="142" fill="#F8FAFC" font-family="Inter" font-size="17" font-weight="700">Consórcio, Lance &amp; Contemplação</text>
 
-            <rect x="565" y="194" width="327" height="48" rx="12" fill="#451A03" fill-opacity="0.45" stroke="#F59E0B" />
-            <text x="585" y="223" fill="#FDE68A" font-family="JetBrains Mono" font-size="12">Frente 04 · Upgrade Troca + Financiamento</text>
+            <rect id="node-Troca" x="560" y="166" width="412" height="62" rx="14" fill="#064E3B" fill-opacity="0.55" stroke="#10B981" stroke-width="1.8" />
+            <text x="586" y="192" fill="#6EE7B7" font-family="JetBrains Mono" font-size="12" font-weight="700">SUBNICHO 03 · AVALIAÇÃO</text>
+            <text x="586" y="215" fill="#FFFFFF" font-family="Inter" font-size="17" font-weight="700">Troca &amp; Giro de Usados no Pátio</text>
+
+            <rect id="node-Troca + Financiamento (Upgrade)" x="560" y="239" width="412" height="62" rx="14" fill="#451A03" fill-opacity="0.6" stroke="#F59E0B" stroke-width="1.8" />
+            <text x="586" y="265" fill="#FCD34D" font-family="JetBrains Mono" font-size="12" font-weight="700">SUBNICHO 04 · UPGRADE</text>
+            <text x="586" y="288" fill="#FFFFFF" font-family="Inter" font-size="17" font-weight="700">Troca + Financiamento de Ticket</text>
           </svg>
-        </div>
-
-        <!-- Seletor de Frentes Automotivas (sincronizado com o envio) -->
-        <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          <button type="button" data-front="Financiamento" onclick="selectAutomotiveFront('Financiamento')" class="chip-btn is-active rounded-2xl border border-slate-700 bg-[#090D16] p-4 text-left transition">
-            <span class="font-mono-tech text-[11px] text-blue-300">FRENTE 01</span>
-            <span class="mt-1 block text-base font-bold text-white">Financiamento</span>
-          </button>
-          <button type="button" data-front="Consórcio" onclick="selectAutomotiveFront('Consórcio')" class="chip-btn rounded-2xl border border-slate-700 bg-[#090D16] p-4 text-left text-slate-200 transition">
-            <span class="font-mono-tech text-[11px] text-blue-300">FRENTE 02</span>
-            <span class="mt-1 block text-base font-bold text-white">Consórcio</span>
-          </button>
-          <button type="button" data-front="Troca" onclick="selectAutomotiveFront('Troca')" class="chip-btn rounded-2xl border border-slate-700 bg-[#090D16] p-4 text-left text-slate-200 transition">
-            <span class="font-mono-tech text-[11px] text-emerald-300">FRENTE 03</span>
-            <span class="mt-1 block text-base font-bold text-white">Troca</span>
-          </button>
-          <button type="button" data-front="Troca + Financiamento (Upgrade)" onclick="selectAutomotiveFront('Troca + Financiamento (Upgrade)')" class="chip-btn rounded-2xl border border-slate-700 bg-[#090D16] p-4 text-left text-slate-200 transition">
-            <span class="font-mono-tech text-[11px] text-amber-300">FRENTE 04</span>
-            <span class="mt-1 block text-base font-bold text-white">Troca + Financiamento</span>
-          </button>
         </div>
       </div>
     </section>
 
-    <!-- 2B. TRIAGEM E AGENTE POR VENDEDOR (TRANSIÇÃO SLATE -> ASFALTO) -->
+    <!-- 2B. TRIAGEM E AGENTE POR VENDEDOR -->
     <section id="triagem-vivo" class="reveal-telemetry bg-gradient-to-b from-[#1E293B] to-[#F1F5F9] py-16 sm:py-24">
       <div class="mx-auto grid max-w-7xl grid-cols-1 items-center gap-8 px-4 sm:px-6 lg:grid-cols-12">
-        <!-- Mockup Smartphone -->
         <div class="lg:col-span-6 rounded-3xl border border-slate-700 bg-[#090D16] p-6 text-slate-100 shadow-2xl">
           <div class="flex items-center justify-between border-b border-slate-800 pb-3 font-mono-tech text-xs">
             <span class="text-blue-400">WHATSAPP / GMB · AGENTE 24/7</span>
-            <span id="agenteLatencia" class="text-emerald-400">0.6s</span>
+            <span class="text-emerald-400">0.6s</span>
           </div>
           <div class="mt-4 space-y-3 text-sm">
             <div class="rounded-2xl rounded-tl-sm bg-slate-800 p-3.5 text-slate-100">
               “Vocês pegam um Corolla 2021 na troca dessa Hilux?”
             </div>
-            <div id="respostaAgenteBox" class="ml-auto max-w-[90%] rounded-2xl rounded-tr-sm border border-blue-500/40 bg-blue-950/60 p-3.5 text-blue-100">
+            <div class="ml-auto max-w-[90%] rounded-2xl rounded-tr-sm border border-blue-500/40 bg-blue-950/60 p-3.5 text-blue-100">
               Agente da Mesa: “Pegamos sim. Qual quilometragem, estado de pneus e entrada desejada para o upgrade?”
             </div>
             <div class="rounded-2xl rounded-tl-sm bg-slate-800 p-3.5 text-slate-100">
@@ -343,7 +346,6 @@
           </div>
         </div>
 
-        <!-- Card Painel do Vendedor -->
         <div id="cardPainelVendedor" class="lg:col-span-6 rounded-3xl border-2 border-blue-500/40 bg-white p-7 shadow-xl transition-colors duration-500">
           <div class="flex items-center justify-between">
             <span class="font-mono-tech text-xs font-bold uppercase text-slate-500">Painel do Vendedor · Picapes &amp; Troca</span>
@@ -364,7 +366,7 @@
       </div>
     </section>
 
-    <!-- 2C. REATIVAÇÃO DE BASE E CICLO DE RECOMPRA (LOOP ORBITAL) -->
+    <!-- 2C. LOOP ORBITAL -->
     <section id="loop-reativacao" class="reveal-telemetry bg-[#F1F5F9] py-16 sm:py-20">
       <div class="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-4 sm:px-6 lg:grid-cols-12">
         <div class="lg:col-span-5 flex justify-center">
@@ -392,7 +394,7 @@
       </div>
     </section>
 
-    <!-- 2D. BENTO GRID (LIGHT MODE #F8FAFC) -->
+    <!-- 2D. BENTO GRID -->
     <section id="bento-busca" class="reveal-telemetry bg-[#F8FAFC] py-16 sm:py-24">
       <div class="mx-auto max-w-7xl px-4 sm:px-6">
         <span class="font-mono-tech text-xs font-bold uppercase tracking-widest text-[#2563EB]">D · SEO, GEO, AEO, AIO &amp; SXO</span>
@@ -468,10 +470,10 @@
             </div>
           </div>
 
-          <div class="mt-8 rounded-2xl border border-slate-200 bg-slate-50 p-5 sm:p-7">
+          <div id="painelEnvio" class="mt-8 rounded-2xl border border-slate-200 bg-slate-50 p-5 sm:p-7">
             <div class="grid gap-4 sm:grid-cols-2">
               <input id="garageName" type="text" placeholder="Garagem ou Concessionária (Ex.: Auto Prime)" oninput="updateSummaryAndMessage()" class="rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-slate-900" />
-              <select id="frontSelect" onchange="selectAutomotiveFront(this.value)" class="rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-slate-900">
+              <select id="frontSelect" onchange="selectAutomotiveFront(this.value, false)" class="rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-slate-900">
                 <option value="Financiamento" selected>Financiamento</option>
                 <option value="Consórcio">Consórcio</option>
                 <option value="Troca">Troca</option>
@@ -513,6 +515,7 @@
   </footer>
 
   <script>
+    const FRONTS = ['Financiamento', 'Consórcio', 'Troca', 'Troca + Financiamento (Upgrade)'];
     const appState = {
       model: 'COMPRA',
       front: 'Financiamento',
@@ -544,6 +547,19 @@
       };
     }
 
+    function highlightDiagramRoute(frontValue) {
+      FRONTS.forEach((f) => {
+        const beam = document.getElementById(`beam-${f}`);
+        const node = document.getElementById(`node-${f}`);
+        const isTarget = f === frontValue;
+        if (beam) beam.classList.toggle('beam-active', isTarget);
+        if (node) {
+          node.setAttribute('stroke-width', isTarget ? '3.2' : '1.8');
+          node.setAttribute('fill-opacity', isTarget ? '0.95' : '0.45');
+        }
+      });
+    }
+
     function selectAcquisitionModel(modelKey) {
       if (!MODEL_LABELS[modelKey]) return;
       appState.model = modelKey;
@@ -553,14 +569,22 @@
       updateSummaryAndMessage();
     }
 
-    function selectAutomotiveFront(frontValue) {
+    function selectAutomotiveFront(frontValue, shouldScroll = false) {
       appState.front = frontValue;
       const sel = document.getElementById('frontSelect');
       if (sel && sel.value !== frontValue) sel.value = frontValue;
       document.querySelectorAll('.chip-btn').forEach((btn) => {
         btn.classList.toggle('is-active', btn.getAttribute('data-front') === frontValue);
       });
+      highlightDiagramRoute(frontValue);
       updateSummaryAndMessage();
+
+      const fb = document.getElementById('statusFeedback');
+      if (fb) fb.textContent = `Rota "${frontValue}" ativada no diagrama e sincronizada para envio.`;
+
+      if (shouldScroll) {
+        document.getElementById('painelEnvio')?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
     }
 
     function buildWhatsAppMessage() {
@@ -622,7 +646,6 @@
       triggerBlobDownload('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url><loc>https://garagens.synaptica.com.br/</loc><lastmod>${today}</lastmod></url>\n</urlset>`, 'application/xml;charset=utf-8');
     }
 
-    // Scrollytelling: barra + revelação + transição do lead no painel do vendedor
     window.addEventListener('scroll', () => {
       const h = document.documentElement.scrollHeight - window.innerHeight;
       const pct = h > 0 ? Math.min(100, Math.round((window.scrollY / h) * 100)) : 0;
@@ -650,6 +673,7 @@
       const badge = document.getElementById('sessionBadge');
       if (badge) badge.textContent = `SESSÃO ${appState.sessionId}`;
       document.querySelectorAll('.reveal-telemetry').forEach((el) => observer.observe(el));
+      highlightDiagramRoute(appState.front);
       updateSummaryAndMessage();
     });
   </script>
