@@ -219,9 +219,9 @@
           </h1>
 
           <p class="max-w-2xl text-base leading-relaxed text-slate-300 sm:text-lg">
-            Garagens e concessionárias não perdem giro por falta de curiosos — perdem quando leads de
-            <strong class="text-white">financiamento</strong>, <strong class="text-white">consórcio</strong>,
-            <strong class="text-white">troca</strong> ou <strong class="text-white">upgrade</strong> chegam sem contexto para a mesa.
+            Garagens e concessionárias não perdem giro por falta de curiosos — perdem quando a operação não tem
+            <strong class="text-white">aluguel de infraestrutura</strong>, <strong class="text-white">compra própria</strong> ou
+            <strong class="text-white">integração com vendedores</strong> na mesa.
           </p>
 
           <div class="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
@@ -274,31 +274,26 @@
           <p class="max-w-md text-xs sm:text-sm text-slate-300">Clique em uma frente para acender o feixe e puxar direto para o plantão do agente fora do horário.</p>
         </div>
 
-        <div class="mt-5 grid grid-cols-2 gap-2.5 lg:grid-cols-4">
-          <button type="button" data-front="Financiamento" onclick="selectAutomotiveFront('Financiamento', true)" class="chip-btn is-active rounded-xl border border-slate-700 bg-[#090D16] px-3.5 py-2.5 text-left transition">
+        <div class="mt-5 grid grid-cols-1 gap-2.5 sm:grid-cols-3">
+          <button type="button" data-front="Alugar Infraestrutura" onclick="selectAutomotiveFront('Alugar Infraestrutura', true)" class="chip-btn is-active rounded-xl border border-slate-700 bg-[#090D16] px-3.5 py-2.5 text-left transition">
             <span class="font-mono-tech text-[10px] text-blue-300">FRENTE 01</span>
-            <span class="block text-sm font-bold text-white">Financiamento</span>
+            <span class="block text-sm font-bold text-white">Alugar Infraestrutura</span>
           </button>
-          <button type="button" data-front="Consórcio" onclick="selectAutomotiveFront('Consórcio', true)" class="chip-btn rounded-xl border border-slate-700 bg-[#090D16] px-3.5 py-2.5 text-left text-slate-200 transition">
-            <span class="font-mono-tech text-[10px] text-blue-300">FRENTE 02</span>
-            <span class="block text-sm font-bold text-white">Consórcio</span>
+          <button type="button" data-front="Comprar Infraestrutura" onclick="selectAutomotiveFront('Comprar Infraestrutura', true)" class="chip-btn rounded-xl border border-slate-700 bg-[#090D16] px-3.5 py-2.5 text-left text-slate-200 transition">
+            <span class="font-mono-tech text-[10px] text-emerald-300">FRENTE 02</span>
+            <span class="block text-sm font-bold text-white">Comprar Infraestrutura</span>
           </button>
-          <button type="button" data-front="Troca" onclick="selectAutomotiveFront('Troca', true)" class="chip-btn rounded-xl border border-slate-700 bg-[#090D16] px-3.5 py-2.5 text-left text-slate-200 transition">
-            <span class="font-mono-tech text-[10px] text-emerald-300">FRENTE 03</span>
-            <span class="block text-sm font-bold text-white">Troca</span>
-          </button>
-          <button type="button" data-front="Troca + Financiamento (Upgrade)" onclick="selectAutomotiveFront('Troca + Financiamento (Upgrade)', true)" class="chip-btn rounded-xl border border-slate-700 bg-[#090D16] px-3.5 py-2.5 text-left text-slate-200 transition">
-            <span class="font-mono-tech text-[10px] text-amber-300">FRENTE 04</span>
-            <span class="block text-sm font-bold text-white">Troca + Financiamento</span>
+          <button type="button" data-front="Integrar + Vendedores" onclick="selectAutomotiveFront('Integrar + Vendedores', true)" class="chip-btn rounded-xl border border-slate-700 bg-[#090D16] px-3.5 py-2.5 text-left text-slate-200 transition">
+            <span class="font-mono-tech text-[10px] text-amber-300">FRENTE 03</span>
+            <span class="block text-sm font-bold text-white">Integrar + Vendedores</span>
           </button>
         </div>
 
         <div class="mt-4 rounded-2xl border border-blue-500/30 bg-[#090D16] p-3 sm:p-5 shadow-2xl">
           <svg viewBox="0 0 1000 320" class="h-auto min-h-[260px] w-full" fill="none" aria-label="Diagrama Ecossistema Matriz para Sites Subnichados">
-            <path id="beam-Financiamento" d="M330 160 C435 160, 465 52, 560 52" stroke="#3B82F6" stroke-width="3" class="beam-cobalt beam-active" />
-            <path id="beam-Consórcio" d="M330 160 C435 160, 465 124, 560 124" stroke="#60A5FA" stroke-width="2.5" class="beam-cobalt" />
-            <path id="beam-Troca" d="M330 160 C435 160, 465 196, 560 196" stroke="#10B981" stroke-width="2.5" class="beam-emerald" />
-            <path id="beam-Troca + Financiamento (Upgrade)" d="M330 160 C435 160, 465 268, 560 268" stroke="#F59E0B" stroke-width="2.5" class="beam-cobalt" />
+            <path id="beam-Alugar Infraestrutura" d="M330 160 C435 160, 465 68, 560 68" stroke="#3B82F6" stroke-width="3" class="beam-cobalt beam-active" />
+            <path id="beam-Comprar Infraestrutura" d="M330 160 C435 160, 465 160, 560 160" stroke="#10B981" stroke-width="2.5" class="beam-emerald" />
+            <path id="beam-Integrar + Vendedores" d="M330 160 C435 160, 465 252, 560 252" stroke="#F59E0B" stroke-width="2.5" class="beam-cobalt" />
 
             <rect x="28" y="72" width="302" height="176" rx="20" fill="#0F172A" stroke="#2563EB" stroke-width="2.5" />
             <text x="179" y="114" text-anchor="middle" fill="#93C5FD" font-family="JetBrains Mono" font-size="13" font-weight="700">MATRIZ DE DISTRIBUIÇÃO</text>
@@ -306,21 +301,17 @@
             <text x="179" y="184" text-anchor="middle" fill="#34D399" font-family="JetBrains Mono" font-size="14" font-weight="600">UTM · API · SYN-XXXX</text>
             <text x="179" y="216" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono" font-size="12">Roteamento 100% Rastreado</text>
 
-            <rect id="node-Financiamento" x="560" y="20" width="412" height="62" rx="14" fill="#172554" stroke="#60A5FA" stroke-width="2.5" />
-            <text x="586" y="46" fill="#93C5FD" font-family="JetBrains Mono" font-size="12" font-weight="700">SUBNICHO 01 · MESA A</text>
-            <text x="586" y="69" fill="#FFFFFF" font-family="Inter" font-size="17" font-weight="700">Financiamento &amp; Aprovação Direta</text>
+            <rect id="node-Alugar Infraestrutura" x="560" y="34" width="412" height="68" rx="14" fill="#172554" stroke="#60A5FA" stroke-width="2.5" />
+            <text x="586" y="61" fill="#93C5FD" font-family="JetBrains Mono" font-size="12" font-weight="700">SUBNICHO 01 · MESA A</text>
+            <text x="586" y="86" fill="#FFFFFF" font-family="Inter" font-size="17" font-weight="700">Alugar Infraestrutura</text>
 
-            <rect id="node-Consórcio" x="560" y="93" width="412" height="62" rx="14" fill="#0F172A" stroke="#3B82F6" stroke-opacity="0.75" stroke-width="1.8" />
-            <text x="586" y="119" fill="#93C5FD" font-family="JetBrains Mono" font-size="12" font-weight="700">SUBNICHO 02 · MESA B</text>
-            <text x="586" y="142" fill="#F8FAFC" font-family="Inter" font-size="17" font-weight="700">Consórcio, Lance &amp; Contemplação</text>
+            <rect id="node-Comprar Infraestrutura" x="560" y="126" width="412" height="68" rx="14" fill="#064E3B" fill-opacity="0.55" stroke="#10B981" stroke-width="1.8" />
+            <text x="586" y="153" fill="#6EE7B7" font-family="JetBrains Mono" font-size="12" font-weight="700">SUBNICHO 02 · MESA B</text>
+            <text x="586" y="178" fill="#FFFFFF" font-family="Inter" font-size="17" font-weight="700">Comprar Infraestrutura</text>
 
-            <rect id="node-Troca" x="560" y="166" width="412" height="62" rx="14" fill="#064E3B" fill-opacity="0.55" stroke="#10B981" stroke-width="1.8" />
-            <text x="586" y="192" fill="#6EE7B7" font-family="JetBrains Mono" font-size="12" font-weight="700">SUBNICHO 03 · AVALIAÇÃO</text>
-            <text x="586" y="215" fill="#FFFFFF" font-family="Inter" font-size="17" font-weight="700">Troca &amp; Giro de Usados no Pátio</text>
-
-            <rect id="node-Troca + Financiamento (Upgrade)" x="560" y="239" width="412" height="62" rx="14" fill="#451A03" fill-opacity="0.6" stroke="#F59E0B" stroke-width="1.8" />
-            <text x="586" y="265" fill="#FCD34D" font-family="JetBrains Mono" font-size="12" font-weight="700">SUBNICHO 04 · UPGRADE</text>
-            <text x="586" y="288" fill="#FFFFFF" font-family="Inter" font-size="17" font-weight="700">Troca + Financiamento de Ticket</text>
+            <rect id="node-Integrar + Vendedores" x="560" y="218" width="412" height="68" rx="14" fill="#451A03" fill-opacity="0.6" stroke="#F59E0B" stroke-width="1.8" />
+            <text x="586" y="245" fill="#FCD34D" font-family="JetBrains Mono" font-size="12" font-weight="700">SUBNICHO 03 · EQUIPE</text>
+            <text x="586" y="270" fill="#FFFFFF" font-family="Inter" font-size="17" font-weight="700">Integrar + Vendedores</text>
           </svg>
         </div>
       </div>
@@ -339,37 +330,37 @@
           </div>
 
           <div id="bannerPlantaoFrente" class="mt-4 rounded-2xl border border-amber-500/35 bg-amber-950/30 px-4 py-3 font-mono-tech text-xs text-amber-200">
-            Empresa fechada (18h às 8h, feriados e fins de semana) — o agente resolve <strong>Financiamento</strong> e deixa o dossiê pronto para a mesa.
+            Operação fora do expediente (18h às 8h, feriados e fins de semana) — o agente qualifica e deixa o dossiê pronto para <strong>Alugar Infraestrutura</strong>.
           </div>
 
           <div class="mt-4 space-y-3 text-sm">
             <div id="msgClienteVivo" class="rounded-2xl rounded-tl-sm bg-slate-800 p-3.5 text-slate-100">
-              “Vocês pegam um Corolla 2021 na troca dessa Hilux?”
+              “Consigo testar a infraestrutura por aluguel antes de assumir o ativo?”
             </div>
             <div id="respostaAgenteBox" class="ml-auto max-w-[92%] rounded-2xl rounded-tr-sm border border-emerald-500/40 bg-emerald-950/50 p-3.5 text-emerald-100">
-              Agente (fora do expediente): “Sim, loja fecha às 18h e abre às 8h, mas já coletei ano, km, quitação e simulação de crédito para priorizar sua visita.”
+              Agente (18h–8h / FDS): “Sim. Deixei o pacote de aluguel com telemetria e triagem pré-configurados para o time comercial abrir às 8h.”
             </div>
             <div id="msgResumoPlantao" class="rounded-2xl rounded-tl-sm border border-blue-500/30 bg-blue-950/40 p-3.5 font-mono-tech text-xs text-blue-200">
-              Fila noturna/FDS: ficha pré-validada, fotos solicitadas e horário reservado na agenda do vendedor.
+              Fila noturna/FDS: escopo registrado, trilha UTM preservada e horário reservado.
             </div>
           </div>
         </div>
 
         <div id="cardPainelVendedor" class="lg:col-span-6 rounded-3xl border-2 border-blue-500/40 bg-white p-7 shadow-xl transition-colors duration-500">
           <div class="flex flex-wrap items-center justify-between gap-2">
-            <span id="painelVendedorTitulo" class="font-mono-tech text-xs font-bold uppercase text-slate-500">Painel do Vendedor · Financiamento</span>
+            <span id="painelVendedorTitulo" class="font-mono-tech text-xs font-bold uppercase text-slate-500">Painel Comercial · Alugar Infraestrutura</span>
             <span id="badgeStatusLead" class="rounded-full bg-blue-100 px-3.5 py-1 font-mono-tech text-xs font-bold text-blue-700">
               Lead Frio (Azul)
             </span>
           </div>
           <h3 class="mt-4 text-2xl font-bold text-slate-900">Qualificação automática sem digitar 1 linha</h3>
           <p id="painelVendedorDesc" class="mt-2 text-sm text-slate-600">
-            Enquanto a empresa está fechada (18h às 8h, feriados e fins de semana), o agente coleta dados, filtra curiosos e promove o card para <strong>Visita Agendada no Pátio</strong>.
+            Enquanto a operação está fora do expediente (18h às 8h, feriados e fins de semana), o agente coleta contexto, filtra curiosos e promove o card para <strong>Reunião Agendada</strong>.
           </p>
           <div class="mt-5 grid grid-cols-3 gap-3 font-mono-tech text-xs">
             <div class="rounded-xl bg-slate-50 p-3 border border-slate-200"><span class="text-slate-400">JANELA</span><strong class="mt-0.5 block text-slate-900">18h–8h / FDS</strong></div>
             <div class="rounded-xl bg-slate-50 p-3 border border-slate-200"><span class="text-slate-400">STATUS</span><strong id="painelStatusCurto" class="mt-0.5 block text-slate-900">Pré-Triado</strong></div>
-            <div class="rounded-xl bg-slate-50 p-3 border border-slate-200"><span class="text-slate-400">ROTA</span><strong id="painelRotaCurta" class="mt-0.5 block text-emerald-700">Financiamento</strong></div>
+            <div class="rounded-xl bg-slate-50 p-3 border border-slate-200"><span class="text-slate-400">ROTA</span><strong id="painelRotaCurta" class="mt-0.5 block text-emerald-700">Alugar</strong></div>
           </div>
         </div>
       </div>
@@ -467,14 +458,14 @@
               </button>
             </div>
 
-            <div id="card-PROPOSTA" onclick="irParaPainelEnvio('PROPOSTA')" class="route-card cursor-pointer rounded-2xl border border-slate-200 p-6 flex flex-col justify-between">
+            <div id="card-INTEGRAR" onclick="irParaPainelEnvio('INTEGRAR')" class="route-card cursor-pointer rounded-2xl border border-slate-200 p-6 flex flex-col justify-between">
               <div>
-                <span class="rounded-full bg-amber-100 px-3 py-1 font-mono-tech text-[10px] font-bold text-amber-800">03 · PROPOSTA</span>
-                <h3 class="mt-4 text-2xl font-bold text-slate-900">Proposta Captação &amp; Triagem</h3>
-                <p class="mt-2 text-sm text-slate-600">Operação integrada com roteamento por vendedor e reativação de base.</p>
+                <span class="rounded-full bg-amber-100 px-3 py-1 font-mono-tech text-[10px] font-bold text-amber-800">03 · INTEGRAR</span>
+                <h3 class="mt-4 text-2xl font-bold text-slate-900">Integrar + Vendedores</h3>
+                <p class="mt-2 text-sm text-slate-600">Operação integrada com roteamento por vendedor, lastro e reativação de base.</p>
               </div>
-              <button type="button" onclick="event.stopPropagation(); irParaPainelEnvio('PROPOSTA')" class="cta-gleam mt-6 w-full rounded-xl border border-slate-900 bg-white px-4 py-3 font-mono-tech text-xs font-bold uppercase text-slate-900">
-                Solicitar Proposta
+              <button type="button" onclick="event.stopPropagation(); irParaPainelEnvio('INTEGRAR')" class="cta-gleam mt-6 w-full rounded-xl border border-slate-900 bg-white px-4 py-3 font-mono-tech text-xs font-bold uppercase text-slate-900">
+                Integrar + Vendedores
               </button>
             </div>
           </div>
@@ -488,10 +479,9 @@
             <div class="grid gap-4 sm:grid-cols-2">
               <input id="garageName" type="text" placeholder="Garagem ou Concessionária (Ex.: Auto Prime)" oninput="updateSummaryAndMessage()" class="rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-slate-900" />
               <select id="frontSelect" onchange="selectAutomotiveFront(this.value, false)" class="rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-slate-900">
-                <option value="Financiamento" selected>Financiamento</option>
-                <option value="Consórcio">Consórcio</option>
-                <option value="Troca">Troca</option>
-                <option value="Troca + Financiamento (Upgrade)">Troca + Financiamento (Upgrade)</option>
+                <option value="Alugar Infraestrutura" selected>Alugar Infraestrutura</option>
+                <option value="Comprar Infraestrutura">Comprar Infraestrutura</option>
+                <option value="Integrar + Vendedores">Integrar + Vendedores</option>
               </select>
             </div>
 
@@ -529,37 +519,31 @@
   </footer>
 
   <script>
-    const FRONTS = ['Financiamento', 'Consórcio', 'Troca', 'Troca + Financiamento (Upgrade)'];
+    const FRONTS = ['Alugar Infraestrutura', 'Comprar Infraestrutura', 'Integrar + Vendedores'];
     const PLANTAO_COPY = {
-      'Financiamento': {
-        banner: 'Empresa fechada (18h às 8h, feriados e fins de semana) — o agente resolve <strong>Financiamento</strong> e deixa a ficha pronta para a mesa.',
-        cliente: '“Consigo simular financiamento para esse SUV agora à noite?”',
-        agente: 'Agente (18h–8h / FDS): “Loja fechada no momento, mas já coletei entrada, prazo e faixa de renda para abrir sua ficha na mesa às 8h.”',
-        fila: 'Fila noturna/FDS: simulação pré-coletada, perfil de crédito mapeado e horário reservado.'
+      'Alugar Infraestrutura': {
+        banner: 'Operação fora do expediente (18h às 8h, feriados e fins de semana) — o agente qualifica e deixa o dossiê pronto para <strong>Alugar Infraestrutura</strong>.',
+        cliente: '“Consigo testar a infraestrutura por aluguel antes de assumir o ativo?”',
+        agente: 'Agente (18h–8h / FDS): “Sim. Deixei o pacote de aluguel com telemetria e triagem pré-configurados para o time comercial abrir às 8h.”',
+        fila: 'Fila noturna/FDS: escopo registrado, trilha UTM preservada e horário reservado.'
       },
-      'Consórcio': {
-        banner: 'Empresa fechada (18h às 8h, feriados e fins de semana) — o agente resolve <strong>Consórcio</strong>, lance e contemplação sem perder o lead.',
-        cliente: '“Como funciona o consórcio ou lance para pegar esse carro?”',
-        agente: 'Agente (18h–8h / FDS): “Expediente encerra às 18h, mas já registrei sua parcela alvo, estratégia de lance e preferência de grupo para o consultor.”',
-        fila: 'Fila noturna/FDS: interesse em grupo/lance registrado e follow-up agendado.'
+      'Comprar Infraestrutura': {
+        banner: 'Operação fora do expediente (18h às 8h, feriados e fins de semana) — o agente estrutura a proposta de <strong>Comprar Infraestrutura</strong> própria.',
+        cliente: '“Quero o ecossistema matriz + subnichos no meu domínio e base.”',
+        agente: 'Agente (18h–8h / FDS): “Perfeito. Já registrei o interesse em compra definitiva para entrega técnica e fechamento no próximo expediente.”',
+        fila: 'Fila noturna/FDS: arquitetura de compra mapeada e follow-up agendado.'
       },
-      'Troca': {
-        banner: 'Empresa fechada (18h às 8h, feriados e fins de semana) — o agente resolve <strong>Troca</strong> e coleta os dados do usado para avaliação.',
-        cliente: '“Vocês pegam um Corolla 2021 na troca dessa Hilux?”',
-        agente: 'Agente (18h–8h / FDS): “Pegamos sim. Mesmo fechados até 8h, já anotei ano, km e quitação para o avaliador montar a base de troca.”',
-        fila: 'Fila noturna/FDS: dossiê do veículo usado montado para pré-avaliação.'
-      },
-      'Troca + Financiamento (Upgrade)': {
-        banner: 'Empresa fechada (18h às 8h, feriados e fins de semana) — o agente resolve <strong>Troca + Financiamento</strong> para upgrade de ticket.',
-        cliente: '“Quero dar meu carro na troca e financiar o saldo restante.”',
-        agente: 'Agente (18h–8h / FDS): “Perfeito. Enquanto a loja está fechada (18h–8h, feriados e FDS), já cruzei seu usado com a entrada e o saldo a financiar.”',
-        fila: 'Fila noturna/FDS: composição de troca + crédito estruturada para visita no pátio.'
+      'Integrar + Vendedores': {
+        banner: 'Operação fora do expediente (18h às 8h, feriados e fins de semana) — o agente organiza o roteamento de <strong>Integrar + Vendedores</strong>.',
+        cliente: '“Como distribuo os leads triados entre os vendedores da mesa?”',
+        agente: 'Agente (18h–8h / FDS): “Já mapeei fila, lastro e repasse por vendedor para o time começar o dia sem lead frio.”',
+        fila: 'Fila noturna/FDS: matriz de vendedores estruturada para integração.'
       }
     };
 
     const appState = {
       model: 'COMPRA',
-      front: 'Financiamento',
+      front: 'Alugar Infraestrutura',
       sessionId: generateSessionCode(),
       utm: extractUtmParams(),
     };
@@ -568,7 +552,7 @@
     const MODEL_LABELS = {
       COMPRA: 'Comprar Infraestrutura',
       ALUGUEL: 'Alugar Infraestrutura',
-      PROPOSTA: 'Proposta Captação & Triagem',
+      INTEGRAR: 'Integrar + Vendedores',
     };
 
     function generateSessionCode() {
@@ -602,7 +586,7 @@
     }
 
     function atualizarNotificacaoPlantao(frontValue) {
-      const info = PLANTAO_COPY[frontValue] || PLANTAO_COPY['Financiamento'];
+      const info = PLANTAO_COPY[frontValue] || PLANTAO_COPY['Alugar Infraestrutura'];
       const banner = document.getElementById('bannerPlantaoFrente');
       const cliente = document.getElementById('msgClienteVivo');
       const agente = document.getElementById('respostaAgenteBox');
@@ -618,12 +602,12 @@
       if (cliente) cliente.textContent = info.cliente;
       if (agente) agente.textContent = info.agente;
       if (fila) fila.textContent = info.fila;
-      if (titulo) titulo.textContent = `Painel do Vendedor · ${frontValue}`;
+      if (titulo) titulo.textContent = `Painel Comercial · ${frontValue}`;
       if (rotaCurta) rotaCurta.textContent = frontValue.split(' ')[0];
-      if (statusCurto) statusCurto.textContent = 'Visita Agendada';
+      if (statusCurto) statusCurto.textContent = 'Reunião Agendada';
 
       if (badge && card) {
-        badge.textContent = 'Visita Agendada no Pátio (Esmeralda)';
+        badge.textContent = 'Escopo Pronto (Esmeralda)';
         badge.className = 'rounded-full bg-emerald-100 px-3.5 py-1 font-mono-tech text-xs font-bold text-emerald-800';
         card.className = card.className.replace('border-blue-500/40', 'border-emerald-500');
       }
@@ -637,7 +621,7 @@
     function selectAcquisitionModel(modelKey) {
       if (!MODEL_LABELS[modelKey]) return;
       appState.model = modelKey;
-      ['COMPRA', 'ALUGUEL', 'PROPOSTA'].forEach((k) => {
+      ['COMPRA', 'ALUGUEL', 'INTEGRAR'].forEach((k) => {
         document.getElementById(`card-${k}`)?.classList.toggle('is-selected', k === modelKey);
       });
       const badge = document.getElementById('modeloAtivoBadge');
@@ -691,7 +675,7 @@
       return [
         'Olá! Vim pela Synaptica (Garagens & Concessionárias).',
         `Modelo: ${MODEL_LABELS[appState.model]}`,
-        `Frente automotiva: ${appState.front}`,
+        `Frente: ${appState.front}`,
         `Operação: ${garage}`,
         `Sessão: ${appState.sessionId}`,
         `UTM: ${appState.utm.utm_source} | ${appState.utm.utm_medium} | ${appState.utm.utm_campaign}`,
@@ -773,3 +757,4 @@
   </script>
 </body>
 </html>
+```[cite: 4]
