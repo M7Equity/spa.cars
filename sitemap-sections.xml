@@ -1,24 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://spacars.vercel.app/#estoque</loc>
+    <loc>https://spacars.vercel.app/#maquina-vendas</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://spacars.vercel.app/#trafego-pago</loc>
     <lastmod>2026-12-30</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://spacars.vercel.app/#financiamento</loc>
+    <loc>https://spacars.vercel.app/#rastreio-atribuicao</loc>
     <lastmod>2026-12-30</lastmod>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://spacars.vercel.app/#avaliacao-troca</loc>
+    <loc>https://spacars.vercel.app/#triagem-comercial</loc>
     <lastmod>2026-12-30</lastmod>
     <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://spacars.vercel.app/#trafego-aquisicao</loc>
-    <lastmod>2026-12-30</lastmod>
-    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://spacars.vercel.app/#whatsapp</loc>
