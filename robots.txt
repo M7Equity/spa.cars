@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://spacars.vercel.app/sitemap.xml
+Sitemap: https://spacars.vercel.app/sitemap-sections.xml
