@@ -6,6 +6,7 @@
   <title>SYNAPTICA — Garagens &amp; Concessionárias | Telemetria, Triagem &amp; Yield Automotivo</title>
   <meta name="description" content="Infraestrutura subnichada da Synaptica para garagens e concessionárias: Contrast Flow, ecossistema matriz vs. subnichos, triagem 24h no WhatsApp, reativação de base e SEO/GEO/AIO." />
   <meta name="robots" content="index, follow" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
   <meta name="msvalidate.01" content="D3BD7BB3B5CD2D6AA0FE6123436020D7" />
   <meta name="google-site-verification" content="vZAMl__RcPyy1eMZlT7gGfCdx5GdkkDE9fj5CHmYSDM" />
   <link rel="canonical" href="https://garagens.synaptica.com.br/" />
@@ -14,21 +15,54 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": ["AutoDealer", "LocalBusiness"],
-    "name": "Synaptica — Garagens & Concessionárias",
-    "alternateName": ["SYNAPTICA", "Synaptica Automotivo"],
-    "url": "https://garagens.synaptica.com.br/",
-    "telephone": "+55-69-98108-7781",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Porto Velho",
-      "addressRegion": "RO",
-      "addressCountry": "BR"
-    },
-    "areaServed": [
-      { "@type": "City", "name": "Porto Velho" },
-      { "@type": "State", "name": "Rondônia" },
-      { "@type": "Country", "name": "Brasil" }
+    "@graph": [
+      {
+        "@type": ["AutoDealer", "LocalBusiness"],
+        "name": "Synaptica — Garagens & Concessionárias",
+        "alternateName": ["SYNAPTICA", "Synaptica Automotivo"],
+        "url": "https://garagens.synaptica.com.br/",
+        "telephone": "+55-69-98108-7781",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Porto Velho",
+          "addressRegion": "RO",
+          "addressCountry": "BR"
+        },
+        "areaServed": [
+          { "@type": "City", "name": "Porto Velho" },
+          { "@type": "State", "name": "Rondônia" },
+          { "@type": "Country", "name": "Brasil" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Quem somos nós na Synaptica?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A Synaptica estrutura a casa para gerar tráfego pago com rastreamento, triagem 24h e integração comercial para garagens e concessionárias."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Posso alugar antes de comprar a infraestrutura?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim. É possível iniciar por aluguel preservando caixa, assumir compra própria ou integrar com vendedores na mesa."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Como funciona o plantão fora do horário comercial?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Entre 18h e 8h, feriados e fins de semana, o agente qualifica o lead, preserva UTMs e click IDs e deixa o dossiê SYN-XXXX pronto para o time."
+            }
+          }
+        ]
+      }
     ]
   }
   </script>
@@ -91,6 +125,21 @@
     }
     .cta-gleam:hover::after { left: 150%; }
     .cta-gleam:hover { transform: translateY(-1px); }
+
+    @keyframes subtleTrafficPulse {
+      0%, 100% {
+        transform: translateY(0) scale(1);
+        box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.38), 0 8px 20px -10px rgba(16, 185, 129, 0.58);
+      }
+      50% {
+        transform: translateY(-1px) scale(1.02);
+        box-shadow: 0 0 0 8px rgba(16, 185, 129, 0), 0 12px 26px -10px rgba(16, 185, 129, 0.75);
+      }
+    }
+
+    .btn-trafego-pulse {
+      animation: subtleTrafficPulse 2.6s ease-in-out infinite;
+    }
 
     .beam-cobalt {
       stroke-dasharray: 8 12;
@@ -156,7 +205,7 @@
     .bar-grow { transform-origin: bottom; transform: scaleY(0.55); transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1); }
 
     @media (prefers-reduced-motion: reduce) {
-      .beam-cobalt, .beam-emerald, .orbit-spin, .pulse-ring { animation: none !important; }
+      .beam-cobalt, .beam-emerald, .orbit-spin, .pulse-ring, .btn-trafego-pulse { animation: none !important; }
       .reveal-telemetry { opacity: 1; transform: none; transition: none; }
     }
   </style>
@@ -192,8 +241,8 @@
       <nav class="hidden items-center gap-6 text-xs font-medium text-slate-300 lg:flex">
         <a href="#matriz-subnichos" class="hover:text-blue-400">Matriz &amp; Rotas</a>
         <a href="#triagem-vivo" class="hover:text-emerald-400">Agente ao Vivo</a>
-        <a href="#loop-reativacao" class="hover:text-amber-400">Reativação</a>
         <a href="#bento-busca" class="hover:text-blue-400">SEO/GEO/AIO</a>
+        <a href="#faq-quem-somos" class="hover:text-amber-400">FAQ // Quem Somos</a>
         <a href="#aquisicao" class="cta-gleam rounded-full bg-[#10B981] px-4 py-2 font-semibold text-[#04130D]">
           Compra &amp; Aluguel
         </a>
@@ -225,8 +274,13 @@
             <strong class="text-white">integração com vendedores</strong> na mesa.
           </p>
 
-          <div class="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-            <button type="button" onclick="irParaPainelEnvio('COMPRA')" class="cta-gleam inline-flex items-center justify-center rounded-xl bg-[#10B981] px-6 py-3.5 text-sm font-bold text-[#04130D]">
+          <!-- ÂNGULO PRINCIPAL: TRÁFEGO PAGO PULSANTE + 3 ROTAS -->
+          <div class="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-start">
+            <button type="button" onclick="ativarTrafegoPago()" class="btn-trafego-pulse relative z-10 -mt-1 inline-flex items-center justify-center gap-2 rounded-xl border border-emerald-300/70 bg-[#10B981] px-6 py-3.5 text-sm font-bold text-[#04130D]">
+              <span class="h-2 w-2 rounded-full bg-[#04130D]"></span>
+              <span>Tráfego Pago</span>
+            </button>
+            <button type="button" onclick="irParaPainelEnvio('COMPRA')" class="cta-gleam inline-flex items-center justify-center rounded-xl bg-emerald-500/90 px-6 py-3.5 text-sm font-bold text-[#04130D]">
               Comprar Infraestrutura
             </button>
             <button type="button" onclick="irParaPainelEnvio('ALUGUEL')" class="cta-gleam inline-flex items-center justify-center rounded-xl border border-blue-500/50 bg-[#2563EB]/15 px-6 py-3.5 text-sm font-semibold text-blue-200 hover:bg-[#2563EB]/25">
@@ -396,7 +450,7 @@
     </section>
 
     <!-- 2D. BENTO GRID -->
-    <section id="bento-busca" class="reveal-telemetry bg-[#F8FAFC] py-16 sm:py-24">
+    <section id="bento-busca" class="reveal-telemetry bg-[#F8FAFC] py-16 sm:py-20">
       <div class="mx-auto max-w-7xl px-4 sm:px-6">
         <span class="font-mono-tech text-xs font-bold uppercase tracking-widest text-[#2563EB]">D · SEO, GEO, AEO, AIO &amp; SXO</span>
         <h2 class="mt-2 text-3xl font-bold text-slate-900 sm:text-5xl">Domínio de busca local e respostas generativas.</h2>
@@ -426,6 +480,49 @@
               <div class="bar-grow w-1/3 rounded-t bg-blue-500 h-8"></div>
               <div class="bar-grow w-1/3 rounded-t bg-blue-600 h-12"></div>
               <div class="bar-grow w-1/3 rounded-t bg-emerald-500 h-16"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2E. FAQ // QUEM SOMOS NÓS -->
+    <section id="faq-quem-somos" class="reveal-telemetry bg-[#F8FAFC] py-14 sm:py-20">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6">
+        <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm sm:p-10">
+          <div class="grid gap-8 lg:grid-cols-12 lg:items-start">
+            <div class="lg:col-span-5 space-y-3">
+              <span class="font-mono-tech text-xs font-bold uppercase tracking-widest text-[#2563EB]">E · FAQ // Quem Somos Nós</span>
+              <h2 class="text-3xl font-bold text-slate-900">Infraestrutura feita para girar pátio, não vaidade.</h2>
+              <p class="text-sm leading-relaxed text-slate-600">
+                A <strong class="text-slate-900">Synaptica</strong> estrutura a casa para gerar tráfego pago com rastreamento, triagem 24h e integração comercial para garagens e concessionárias em Porto Velho/RO e no Brasil.
+              </p>
+              <div class="rounded-2xl border border-emerald-500/30 bg-emerald-50/70 p-4 font-mono-tech text-xs text-emerald-900">
+                BASE: UTM + gclid/fbclid + dossiê SYN-XXXX antes da mesa.
+              </div>
+            </div>
+
+            <div class="lg:col-span-7 space-y-3">
+              <details open class="rounded-2xl border border-slate-200 bg-slate-50 p-5">
+                <summary class="cursor-pointer font-semibold text-slate-900">Quem somos nós e por que o botão de Tráfego Pago fica em destaque?</summary>
+                <p class="mt-2.5 text-sm leading-relaxed text-slate-600">
+                  Operamos arquitetura de aquisição e conversão automotiva. Estruturamos a casa para tráfego pago com atribuição limpa — e, se o cliente preferir, o agente fecha o escopo de tráfego direto na conversa.
+                </p>
+              </details>
+
+              <details class="rounded-2xl border border-slate-200 bg-slate-50 p-5">
+                <summary class="cursor-pointer font-semibold text-slate-900">Qual a diferença entre Comprar, Alugar ou Integrar + Vendedores?</summary>
+                <p class="mt-2.5 text-sm leading-relaxed text-slate-600">
+                  <strong>Compra</strong> entrega o ativo próprio; <strong>Aluguel</strong> preserva caixa com entrada ágil; <strong>Integrar + Vendedores</strong> conecta triagem, fila e reativação de base à mesa da garagem.
+                </p>
+              </details>
+
+              <details class="rounded-2xl border border-slate-200 bg-slate-50 p-5">
+                <summary class="cursor-pointer font-semibold text-slate-900">O que acontece fora do horário comercial (18h–8h, feriados e FDS)?</summary>
+                <p class="mt-2.5 text-sm leading-relaxed text-slate-600">
+                  O agente qualifica o interesse, mantém o código da sessão e prepara o resumo para o time abrir o expediente sem perder lead frio.
+                </p>
+              </details>
             </div>
           </div>
         </div>
@@ -501,11 +598,18 @@
                 <button type="button" onclick="downloadRobotsTxt()" class="rounded-lg border border-slate-300 bg-white px-3 py-1.5 font-mono-tech text-xs font-semibold text-slate-700">Baixar robots.txt</button>
                 <button type="button" onclick="downloadSitemapXml()" class="rounded-lg border border-slate-300 bg-white px-3 py-1.5 font-mono-tech text-xs font-semibold text-slate-700">Baixar sitemap.xml</button>
               </div>
-              <button type="button" onclick="triggerWhatsApp()" class="cta-gleam rounded-xl bg-[#10B981] px-6 py-3.5 text-sm font-bold text-[#04130D]">
-                Enviar para o WhatsApp (69) 98108-7781
-              </button>
+
+              <!-- FINAL: BOTÃO BASE (SEM TRÁFEGO PAGO) + BOTÃO PULSANTE TRÁFEGO PAGO -->
+              <div class="flex flex-wrap items-center gap-2.5">
+                <button id="btnCtaBase" type="button" onclick="triggerWhatsApp(null, false)" class="cta-gleam rounded-xl bg-[#10B981] px-5 py-3.5 text-sm font-bold text-[#04130D]">
+                  Enviar para o WhatsApp (69) 98108-7781
+                </button>
+                <button id="btnCtaTrafego" type="button" onclick="triggerWhatsApp(null, true)" class="btn-trafego-pulse rounded-xl border border-emerald-300/70 bg-emerald-950 px-5 py-3.5 text-sm font-bold text-emerald-200 hover:bg-[#10B981] hover:text-[#04130D]">
+                  Tráfego Pago
+                </button>
+              </div>
             </div>
-            <p id="statusFeedback" class="mt-2 font-mono-tech text-xs font-semibold text-[#10B981]" role="status"></p>
+            <p id="statusFeedback" class="mt-2 font-mono-tech text-xs font-semibold text-[#10B981]" role="status" aria-live="polite"></p>
           </div>
         </div>
       </div>
@@ -542,12 +646,18 @@
       }
     };
 
+    function readStore(k) { try { return sessionStorage.getItem(k) || localStorage.getItem(k) || ''; } catch (e) { return ''; } }
+    function writeStore(k, v) { try { sessionStorage.setItem(k, v); } catch (e) {} try { localStorage.setItem(k, v); } catch (e) {} }
+
     const appState = {
       model: 'COMPRA',
       front: 'Alugar Infraestrutura',
-      sessionId: generateSessionCode(),
+      trafegoPago: false,
+      sessionId: readStore('syn_auto_sess') || generateSessionCode(),
       utm: extractUtmParams(),
     };
+    writeStore('syn_auto_sess', appState.sessionId);
+
     window.SYNAPTICA_API_HOOK = window.SYNAPTICA_API_HOOK || null;
     const WHATSAPP_NUMBER = '5569981087781';
     const MODEL_LABELS = {
@@ -565,12 +675,17 @@
 
     function extractUtmParams() {
       const params = new URLSearchParams(window.location.search);
-      return {
-        utm_source: params.get('utm_source') || 'instagram_garagens',
-        utm_medium: params.get('utm_medium') || 'perfil_subnichado',
-        utm_campaign: params.get('utm_campaign') || 'synaptica_garagens_concessionarias',
-        utm_content: params.get('utm_content') || 'infra_compra_aluguel',
-      };
+      const src = (params.get('utm_source') || '').trim() || readStore('syn_auto_src') || 'instagram_garagens';
+      const med = (params.get('utm_medium') || '').trim() || readStore('syn_auto_med') || 'perfil_subnichado';
+      const cmp = (params.get('utm_campaign') || '').trim() || readStore('syn_auto_cmp') || 'synaptica_garagens_concessionarias';
+      const gclid = (params.get('gclid') || '').trim() || readStore('syn_auto_gclid') || '';
+      const fbclid = (params.get('fbclid') || '').trim() || readStore('syn_auto_fbclid') || '';
+      writeStore('syn_auto_src', src);
+      writeStore('syn_auto_med', med);
+      writeStore('syn_auto_cmp', cmp);
+      if (gclid) writeStore('syn_auto_gclid', gclid);
+      if (fbclid) writeStore('syn_auto_fbclid', fbclid);
+      return { utm_source: src, utm_medium: med, utm_campaign: cmp, gclid, fbclid };
     }
 
     function highlightDiagramRoute(frontValue) {
@@ -626,8 +741,15 @@
         document.getElementById(`card-${k}`)?.classList.toggle('is-selected', k === modelKey);
       });
       const badge = document.getElementById('modeloAtivoBadge');
-      if (badge) badge.textContent = `MODELO: ${modelKey}`;
+      if (badge) {
+        badge.textContent = appState.trafegoPago ? `MODELO: ${modelKey} + TRÁFEGO PAGO` : `MODELO: ${modelKey}`;
+      }
       updateSummaryAndMessage();
+    }
+
+    function ativarTrafegoPago() {
+      appState.trafegoPago = true;
+      irParaPainelEnvio(appState.model);
     }
 
     function irParaPainelEnvio(modelKey) {
@@ -635,7 +757,11 @@
       const painel = document.getElementById('painelEnvio');
       const input = document.getElementById('garageName');
       const fb = document.getElementById('statusFeedback');
-      if (fb) fb.textContent = `Modelo "${MODEL_LABELS[modelKey]}" selecionado. Preencha o nome da garagem e a frente antes de enviar.`;
+      if (fb) {
+        fb.textContent = appState.trafegoPago
+          ? `Modelo "${MODEL_LABELS[modelKey]}" + Tráfego Pago selecionado. Preencha o nome da garagem antes de enviar.`
+          : `Modelo "${MODEL_LABELS[modelKey]}" selecionado. Preencha o nome da garagem e a frente antes de enviar.`;
+      }
 
       if (painel) {
         const header = document.querySelector('header');
@@ -671,45 +797,77 @@
       }
     }
 
-    function buildWhatsAppMessage() {
+    function buildWhatsAppMessage(forceTraffic = false) {
       const garage = document.getElementById('garageName')?.value.trim() || 'Não informada';
+      const withTraffic = Boolean(forceTraffic || appState.trafegoPago);
+      const clickIds = [appState.utm.gclid && 'gclid', appState.utm.fbclid && 'fbclid'].filter(Boolean).join('+') || 'sem_click_id';
       return [
         'Olá! Vim pela Synaptica (Garagens & Concessionárias).',
         `Modelo: ${MODEL_LABELS[appState.model]}`,
+        `Tráfego Pago: ${withTraffic ? 'Incluir na conversa' : 'Avaliar na conversa com o agente'}`,
         `Frente: ${appState.front}`,
         `Operação: ${garage}`,
         `Sessão: ${appState.sessionId}`,
-        `UTM: ${appState.utm.utm_source} | ${appState.utm.utm_medium} | ${appState.utm.utm_campaign}`,
+        `UTM: ${appState.utm.utm_source} | ${appState.utm.utm_medium} | ${appState.utm.utm_campaign} (${clickIds})`,
       ].join(' | ');
     }
 
     function updateSummaryAndMessage() {
       const el = document.getElementById('whatsappPreview');
-      if (el) el.textContent = buildWhatsAppMessage();
+      if (el) el.textContent = buildWhatsAppMessage(appState.trafegoPago);
     }
 
-    function triggerWhatsApp(overrideModel) {
+    function triggerWhatsApp(overrideModel, withTraffic = false) {
+      if (withTraffic) appState.trafegoPago = true;
       if (overrideModel) selectAcquisitionModel(overrideModel);
-      const message = buildWhatsAppMessage();
+      const message = buildWhatsAppMessage(withTraffic);
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({
+        event: 'synaptica_garagens_apply',
+        session: appState.sessionId,
+        model: appState.model,
+        front: appState.front,
+        trafego_pago: Boolean(withTraffic || appState.trafegoPago),
+      });
       if (typeof window.SYNAPTICA_API_HOOK === 'function') {
-        try { window.SYNAPTICA_API_HOOK({ ...appState, message }); } catch (e) {}
+        try { window.SYNAPTICA_API_HOOK({ ...appState, trafegoPago: Boolean(withTraffic || appState.trafegoPago), message }); } catch (e) {}
       }
       const fb = document.getElementById('statusFeedback');
-      if (fb) fb.textContent = `Abrindo triagem no WhatsApp (${appState.sessionId})...`;
+      if (fb) {
+        fb.textContent = withTraffic
+          ? `Abrindo triagem no WhatsApp (${appState.sessionId}) + Tráfego Pago...`
+          : `Abrindo triagem no WhatsApp (${appState.sessionId})...`;
+      }
+      updateSummaryAndMessage();
       window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`, '_blank', 'noopener,noreferrer');
     }
 
     function copyMessageToClipboard() {
+      const msg = buildWhatsAppMessage(appState.trafegoPago);
+      const lbl = document.getElementById('copyLabel');
+      const done = () => {
+        if (lbl) { lbl.textContent = 'Copiado!'; setTimeout(() => { lbl.textContent = 'Copiar texto'; }, 1800); }
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(msg).then(done).catch(() => {
+          fallbackCopy(msg);
+          done();
+        });
+      } else {
+        fallbackCopy(msg);
+        done();
+      }
+    }
+
+    function fallbackCopy(text) {
       const helper = document.createElement('textarea');
-      helper.value = buildWhatsAppMessage();
+      helper.value = text;
       helper.style.position = 'fixed';
       helper.style.left = '-9999px';
       document.body.appendChild(helper);
       helper.select();
       try { document.execCommand('copy'); } catch (e) {}
       document.body.removeChild(helper);
-      const lbl = document.getElementById('copyLabel');
-      if (lbl) { lbl.textContent = 'Copiado!'; setTimeout(() => { lbl.textContent = 'Copiar texto'; }, 1800); }
     }
 
     function triggerBlobDownload(filename, content, mimeType) {
@@ -758,4 +916,3 @@
   </script>
 </body>
 </html>
-```[cite: 4]
