@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="pt-BR" class="scroll-smooth text-[18px] sm:text-[19px] lg:text-[20px]">
+<html lang="pt-BR" class="scroll-smooth text-[16px] sm:text-[17px] lg:text-[18px]">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SYNAPTICA · SPA Kars — Garagens &amp; Concessionárias | Telemetria, Triagem &amp; Yield Automotivo</title>
+  <title>SYNAPTICA · SPA Kars |Leads Para — Garagens &amp; Concessionárias | Telemetria, Triagem &amp; Yield Automotivo</title>
   <meta name="description" content="Infraestrutura subnichada da Synaptica (SPA Kars) para garagens e concessionárias: fee vs. verba de mídia, rastreio por placa/modelo, origem do lead, CAC, triagem 24h e FAQ." />
   <meta name="robots" content="index, follow" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
@@ -112,25 +112,24 @@
       font-family: 'Inter', system-ui, -apple-system, sans-serif;
       background-color: #090D16;
       color: #0F172A;
-      line-height: 1.7;
+      line-height: 1.65;
       overflow-x: clip;
     }
 
-    section[id], div[id="painelEnvio"] { scroll-margin-top: 112px; }
+    section[id], div[id="painelEnvio"] { scroll-margin-top: 104px; }
 
-    /* Legibilidade 65+: textos técnicos e de apoio com tamanho confortável */
     .font-mono-tech {
       font-family: 'JetBrains Mono', ui-monospace, monospace;
       letter-spacing: 0.01em;
     }
 
     p, li, summary {
-      font-size: clamp(1.05rem, 0.35vw + 0.98rem, 1.2rem);
-      line-height: 1.72;
+      font-size: clamp(1rem, 0.25vw + 0.94rem, 1.08rem);
+      line-height: 1.66;
     }
 
     button, a, select, input {
-      min-height: 48px;
+      min-height: 46px;
     }
 
     :is(a, button, input, select, summary):focus-visible {
@@ -260,39 +259,39 @@
   </div>
 
   <div class="border-b border-slate-800/80 bg-[#090D16]/95 text-slate-200 backdrop-blur-md">
-    <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-2.5 font-mono-tech text-sm sm:px-6">
-      <span class="flex items-center gap-2.5 text-blue-300">
-        <span class="pulse-ring inline-block h-2.5 w-2.5 rounded-full bg-[#10B981]"></span>
-        SYNAPTICA · SPA KARS · TELEMETRIA AUTOMOTIVA
+    <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2 px-4 py-2 font-mono-tech text-xs sm:text-sm sm:px-6">
+      <span class="flex min-w-0 items-center gap-2 text-blue-300">
+        <span class="pulse-ring inline-block h-2.5 w-2.5 shrink-0 rounded-full bg-[#10B981]"></span>
+        <span class="truncate">SYNAPTICA · SPA KARS · TELEMETRIA</span>
       </span>
-      <span id="sessionBadge" class="rounded-full border border-blue-500/40 bg-slate-900 px-3.5 py-1 text-emerald-300">
+      <span id="sessionBadge" class="shrink-0 rounded-full border border-blue-500/40 bg-slate-900 px-3 py-1 text-emerald-300">
         SESSÃO SYN-0000
       </span>
     </div>
   </div>
 
   <header class="sticky top-1 z-40 border-b border-slate-800/80 bg-[#090D16]/95 text-slate-50 backdrop-blur-md">
-    <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-4 sm:px-6">
-      <a href="#topo" class="flex flex-wrap items-center gap-3">
-        <span class="text-base font-bold tracking-[0.22em] text-white uppercase">SYNAPTICA</span>
-        <span class="h-4 w-[1px] bg-slate-700"></span>
-        <span class="rounded-full border border-blue-500/40 bg-blue-950/70 px-3.5 py-1 font-mono-tech text-xs sm:text-sm text-blue-200 uppercase">
+    <div class="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3.5 sm:px-6">
+      <a href="#topo" class="flex min-w-0 flex-wrap items-center gap-2.5">
+        <span class="text-sm sm:text-base font-bold tracking-[0.2em] text-white uppercase">SYNAPTICA</span>
+        <span class="hidden sm:inline-block h-4 w-[1px] bg-slate-700"></span>
+        <span class="rounded-full border border-blue-500/40 bg-blue-950/70 px-3 py-1 font-mono-tech text-[11px] sm:text-xs text-blue-200 uppercase">
           SPA Kars · Garagens &amp; Concessionárias
         </span>
       </a>
 
-      <nav class="hidden items-center gap-5 text-base font-medium text-slate-200 xl:flex">
-        <a href="#verba-estoque" class="hover:text-emerald-400">Verba &amp; Estoque</a>
-        <a href="#matriz-subnichos" class="hover:text-blue-400">Matriz &amp; Rotas</a>
-        <a href="#triagem-vivo" class="hover:text-emerald-400">Agente ao Vivo</a>
-        <a href="#tese-mercado" class="hover:text-blue-400">Tese de Mercado</a>
-        <a href="#faq-quem-somos" class="hover:text-amber-400">FAQ</a>
-        <a href="#aquisicao" class="cta-gleam inline-flex items-center rounded-full bg-[#10B981] px-5 py-2.5 font-semibold text-[#04130D]">
+      <nav class="hidden items-center gap-4 text-[0.95rem] font-medium text-slate-200 xl:flex">
+        <a href="#verba-estoque" class="whitespace-nowrap hover:text-emerald-400">Verba &amp; Estoque</a>
+        <a href="#matriz-subnichos" class="whitespace-nowrap hover:text-blue-400">Matriz &amp; Rotas</a>
+        <a href="#triagem-vivo" class="whitespace-nowrap hover:text-emerald-400">Agente ao Vivo</a>
+        <a href="#tese-mercado" class="whitespace-nowrap hover:text-blue-400">Tese de Mercado</a>
+        <a href="#faq-quem-somos" class="whitespace-nowrap hover:text-amber-400">FAQ</a>
+        <a href="#aquisicao" class="cta-gleam inline-flex shrink-0 items-center whitespace-nowrap rounded-full bg-[#10B981] px-4 py-2 font-semibold text-[#04130D]">
           Compra &amp; Aluguel
         </a>
       </nav>
 
-      <a href="#aquisicao" class="cta-gleam inline-flex items-center rounded-full bg-[#10B981] px-4 py-2.5 text-base font-semibold text-[#04130D] xl:hidden">
+      <a href="#aquisicao" class="cta-gleam inline-flex shrink-0 items-center whitespace-nowrap rounded-full bg-[#10B981] px-4 py-2 text-sm font-semibold text-[#04130D] xl:hidden">
         Acesso
       </a>
     </div>
@@ -300,15 +299,15 @@
 
   <main id="topo">
     <!-- 1. HERO -->
-    <section class="relative border-b border-slate-800/80 bg-[#090D16] py-14 text-slate-50 sm:py-20">
-      <div class="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-4 sm:px-6 lg:grid-cols-12">
-        <div class="lg:col-span-7 space-y-6">
-          <div class="inline-flex items-center gap-2.5 rounded-full border border-blue-500/40 bg-blue-950/60 px-4 py-2 font-mono-tech text-sm text-blue-200">
-            <span class="h-2.5 w-2.5 rounded-full bg-[#2563EB]"></span>
-            <span>PAINEL DE AQUISIÇÃO · ORIGEM DO LEAD · CAC · PLACA/MODELO</span>
+    <section class="relative border-b border-slate-800/80 bg-[#090D16] py-12 text-slate-50 sm:py-18">
+      <div class="mx-auto grid max-w-7xl grid-cols-1 items-center gap-8 px-4 sm:px-6 lg:grid-cols-12">
+        <div class="min-w-0 lg:col-span-7 space-y-5">
+          <div class="inline-flex max-w-full flex-wrap items-center gap-2 rounded-full border border-blue-500/40 bg-blue-950/60 px-3.5 py-1.5 font-mono-tech text-xs sm:text-sm text-blue-200">
+            <span class="h-2.5 w-2.5 shrink-0 rounded-full bg-[#2563EB]"></span>
+            <span>ORIGEM DO LEAD · CAC · PLACA/MODELO</span>
           </div>
 
-          <h1 class="text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-[3.4rem] leading-[1.12]">
+          <h1 class="text-3xl font-bold tracking-tight text-white sm:text-5xl lg:text-[3rem] leading-[1.12]">
             Controle de pátio e triagem automotiva <span class="text-[#10B981]">do clique à ignição.</span>
           </h1>
 
@@ -319,53 +318,53 @@
             <strong class="text-white">integração com vendedores</strong> na mesa.
           </p>
 
-          <div class="flex flex-col gap-3.5 sm:flex-row sm:flex-wrap sm:items-start">
-            <button type="button" onclick="ativarTrafegoPago()" class="btn-trafego-pulse relative z-10 -mt-1 inline-flex items-center justify-center gap-2.5 rounded-xl border border-emerald-300/70 bg-[#10B981] px-7 py-4 text-lg font-bold text-[#04130D]">
+          <div class="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-start">
+            <button type="button" onclick="ativarTrafegoPago()" class="btn-trafego-pulse relative z-10 inline-flex items-center justify-center gap-2.5 rounded-xl border border-emerald-300/70 bg-[#10B981] px-6 py-3.5 text-base sm:text-lg font-bold text-[#04130D]">
               <span class="h-2.5 w-2.5 rounded-full bg-[#04130D]"></span>
               <span>Tráfego Pago</span>
             </button>
-            <button type="button" onclick="irParaPainelEnvio('COMPRA')" class="cta-gleam inline-flex items-center justify-center rounded-xl bg-emerald-500/90 px-6 py-4 text-lg font-bold text-[#04130D]">
+            <button type="button" onclick="irParaPainelEnvio('COMPRA')" class="cta-gleam inline-flex items-center justify-center rounded-xl bg-emerald-500/90 px-5 py-3.5 text-base sm:text-lg font-bold text-[#04130D]">
               Comprar Infraestrutura
             </button>
-            <button type="button" onclick="irParaPainelEnvio('ALUGUEL')" class="cta-gleam inline-flex items-center justify-center rounded-xl border border-blue-500/50 bg-[#2563EB]/20 px-6 py-4 text-lg font-semibold text-blue-100 hover:bg-[#2563EB]/30">
+            <button type="button" onclick="irParaPainelEnvio('ALUGUEL')" class="cta-gleam inline-flex items-center justify-center rounded-xl border border-blue-500/50 bg-[#2563EB]/20 px-5 py-3.5 text-base sm:text-lg font-semibold text-blue-100 hover:bg-[#2563EB]/30">
               Alugar Infraestrutura
             </button>
-            <a href="#verba-estoque" class="inline-flex items-center justify-center rounded-xl border border-slate-600 bg-slate-900/90 px-6 py-4 text-lg font-medium text-slate-100 hover:border-slate-400">
+            <a href="#verba-estoque" class="inline-flex items-center justify-center rounded-xl border border-slate-600 bg-slate-900/90 px-5 py-3.5 text-base font-medium text-slate-100 hover:border-slate-400">
               Como fechar sem perder verba
             </a>
           </div>
         </div>
 
-        <aside class="lg:col-span-5 rounded-2xl border border-slate-700 bg-[#0F1624] p-6 sm:p-7 space-y-5">
-          <div class="flex items-center justify-between border-b border-slate-800 pb-3.5 font-mono-tech text-sm">
+        <aside class="min-w-0 lg:col-span-5 rounded-2xl border border-slate-700 bg-[#0F1624] p-5 sm:p-6 space-y-4">
+          <div class="flex items-center justify-between gap-2 border-b border-slate-800 pb-3 font-mono-tech text-xs sm:text-sm">
             <span class="text-blue-300">AUDITORIA // ORIGEM &amp; CAC</span>
             <span class="text-emerald-300">RASTREADO</span>
           </div>
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 font-mono-tech text-sm">
-            <div class="rounded-xl border border-blue-500/40 bg-blue-950/40 p-4">
-              <div class="text-blue-200">DE ONDE VEIO O LEAD?</div>
-              <div class="mt-1.5 text-base font-bold text-white">UTM + gclid/fbclid</div>
-            </div>
-            <div class="rounded-xl border border-emerald-500/40 bg-emerald-950/40 p-4">
-              <div class="text-emerald-200">QUANTO FOI O CAC?</div>
-              <div class="mt-1.5 text-base font-bold text-emerald-300">Fee ≠ Verba Mídia</div>
-            </div>
-          </div>
-          <div class="grid grid-cols-3 gap-3 font-mono-tech text-sm">
-            <div class="rounded-xl border border-slate-700 bg-[#090D16] p-3.5">
-              <div class="text-slate-300">ASFALTO</div>
-              <div class="mt-1 text-lg font-bold text-white">60%</div>
-            </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 font-mono-tech text-xs sm:text-sm">
             <div class="rounded-xl border border-blue-500/40 bg-blue-950/40 p-3.5">
-              <div class="text-blue-200">TELEMETRIA</div>
-              <div class="mt-1 text-lg font-bold text-blue-300">30%</div>
+              <div class="text-blue-200">DE ONDE VEIO O LEAD?</div>
+              <div class="mt-1 text-sm sm:text-base font-bold text-white">UTM + gclid/fbclid</div>
             </div>
             <div class="rounded-xl border border-emerald-500/40 bg-emerald-950/40 p-3.5">
-              <div class="text-emerald-200">IGNIÇÃO</div>
-              <div class="mt-1 text-lg font-bold text-emerald-300">10%</div>
+              <div class="text-emerald-200">QUANTO FOI O CAC?</div>
+              <div class="mt-1 text-sm sm:text-base font-bold text-emerald-300">Fee ≠ Verba Mídia</div>
             </div>
           </div>
-          <div class="rounded-xl border border-amber-500/35 bg-amber-950/25 p-4 font-mono-tech text-sm text-amber-200">
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 font-mono-tech text-xs sm:text-sm">
+            <div class="rounded-xl border border-slate-700 bg-[#090D16] p-3">
+              <div class="text-slate-300">ASFALTO</div>
+              <div class="mt-1 text-base font-bold text-white">60%</div>
+            </div>
+            <div class="rounded-xl border border-blue-500/40 bg-blue-950/40 p-3">
+              <div class="text-blue-200">TELEMETRIA</div>
+              <div class="mt-1 text-base font-bold text-blue-300">30%</div>
+            </div>
+            <div class="rounded-xl border border-emerald-500/40 bg-emerald-950/40 p-3">
+              <div class="text-emerald-200">IGNIÇÃO</div>
+              <div class="mt-1 text-base font-bold text-emerald-300">10%</div>
+            </div>
+          </div>
+          <div class="rounded-xl border border-amber-500/35 bg-amber-950/25 p-3.5 font-mono-tech text-xs sm:text-sm text-amber-200">
             ESTOQUE: UTM/evento por placa ou modelo + SLA no WhatsApp antes de escalar.
           </div>
         </aside>
@@ -373,30 +372,30 @@
     </section>
 
     <!-- 1B. COMO FECHAR SEM PERDER VERBA EM VEÍCULO -->
-    <section id="verba-estoque" class="reveal-telemetry border-b border-slate-700/60 bg-[#0F172A] py-14 text-slate-50 sm:py-16">
+    <section id="verba-estoque" class="reveal-telemetry border-b border-slate-700/60 bg-[#0F172A] py-12 text-slate-50 sm:py-16">
       <div class="mx-auto max-w-7xl px-4 sm:px-6">
-        <div class="flex flex-col justify-between gap-4 md:flex-row md:items-end">
+        <div class="flex flex-col justify-between gap-3 md:flex-row md:items-end">
           <div>
-            <span class="font-mono-tech text-sm font-semibold uppercase tracking-wider text-emerald-300">0 · Blindagem de Verba Automotiva</span>
-            <h2 class="mt-2 text-3xl font-bold text-white sm:text-4xl">Como fechar sem perder verba em veículo</h2>
+            <span class="font-mono-tech text-xs sm:text-sm font-semibold uppercase tracking-wider text-emerald-300">0 · Blindagem de Verba Automotiva</span>
+            <h2 class="mt-1.5 text-2xl font-bold text-white sm:text-4xl">Como fechar sem perder verba em veículo</h2>
           </div>
           <p class="max-w-xl text-slate-200">
             Respondemos na prática <strong>“de onde veio esse lead?”</strong> e <strong>“quanto foi o CAC?”</strong> antes de liberar escala.
           </p>
         </div>
 
-        <div class="mt-7 grid grid-cols-1 gap-6 md:grid-cols-2">
-          <article class="rounded-2xl border border-blue-500/40 bg-[#090D16] p-7 space-y-3">
-            <span class="font-mono-tech text-sm font-bold text-blue-300">1. SEPARE FEE DE MÍDIA</span>
-            <h3 class="text-2xl font-bold text-white">Separe fee de mídia</h3>
+        <div class="mt-6 grid grid-cols-1 gap-5 md:grid-cols-2">
+          <article class="rounded-2xl border border-blue-500/40 bg-[#090D16] p-6 space-y-2.5">
+            <span class="font-mono-tech text-xs sm:text-sm font-bold text-blue-300">1. SEPARE FEE DE MÍDIA</span>
+            <h3 class="text-xl sm:text-2xl font-bold text-white">Separe fee de mídia</h3>
             <p class="text-slate-200">
               Peça proposta deixando claro o valor da gestão e a verba de Google/Meta Ads. Sem essa separação, o CAC real do pátio fica mascarado e a conta de escala estoura.
             </p>
           </article>
 
-          <article class="rounded-2xl border border-emerald-500/40 bg-[#090D16] p-7 space-y-3">
-            <span class="font-mono-tech text-sm font-bold text-emerald-300">2. EXIJA RASTREIO DE ESTOQUE</span>
-            <h3 class="text-2xl font-bold text-white">Exija rastreio de estoque</h3>
+          <article class="rounded-2xl border border-emerald-500/40 bg-[#090D16] p-6 space-y-2.5">
+            <span class="font-mono-tech text-xs sm:text-sm font-bold text-emerald-300">2. EXIJA RASTREIO DE ESTOQUE</span>
+            <h3 class="text-xl sm:text-2xl font-bold text-white">Exija rastreio de estoque</h3>
             <p class="text-slate-200">
               Peça UTM/evento por placa ou modelo e SLA de resposta no WhatsApp antes de escalar orçamento. Assim você sabe exatamente qual veículo gera visita e qual anúncio só queima caixa.
             </p>
@@ -406,32 +405,33 @@
     </section>
 
     <!-- 2A. ECOSSISTEMA MATRIZ VS. SITES SUBNICHADOS -->
-    <section id="matriz-subnichos" class="reveal-telemetry border-b border-slate-700/60 bg-[#131C2E] py-14 text-slate-50 sm:py-20">
+    <section id="matriz-subnichos" class="reveal-telemetry border-b border-slate-700/60 bg-[#131C2E] py-14 text-slate-50 sm:py-18">
       <div class="mx-auto max-w-7xl px-4 sm:px-6">
-        <div class="flex flex-col justify-between gap-4 md:flex-row md:items-end">
+        <div class="flex flex-col justify-between gap-3 md:flex-row md:items-end">
           <div class="max-w-2xl">
-            <span class="font-mono-tech text-sm font-semibold uppercase tracking-wider text-blue-300">A · Data Beams &amp; Roteamento</span>
-            <h2 class="mt-2 text-3xl font-bold text-white sm:text-5xl">Ecossistema Matriz vs. Sites Subnichados.</h2>
+            <span class="font-mono-tech text-xs sm:text-sm font-semibold uppercase tracking-wider text-blue-300">A · Data Beams &amp; Roteamento</span>
+            <h2 class="mt-1.5 text-2xl font-bold text-white sm:text-4xl lg:text-5xl">Ecossistema Matriz vs. Sites Subnichados.</h2>
           </div>
           <p class="max-w-lg text-slate-200">Clique em uma frente para acender o feixe e puxar direto para o plantão do agente fora do horário.</p>
         </div>
 
-        <div class="mt-6 grid grid-cols-1 gap-3.5 sm:grid-cols-3">
-          <button type="button" data-front="Alugar Infraestrutura" onclick="selectAutomotiveFront('Alugar Infraestrutura', true)" class="chip-btn is-active rounded-xl border border-slate-600 bg-[#090D16] px-4 py-3.5 text-left transition">
+        <div class="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-3">
+          <button type="button" data-front="Alugar Infraestrutura" onclick="selectAutomotiveFront('Alugar Infraestrutura', true)" class="chip-btn is-active rounded-xl border border-slate-600 bg-[#090D16] px-4 py-3 text-left transition">
             <span class="font-mono-tech text-xs text-blue-200">FRENTE 01</span>
-            <span class="mt-0.5 block text-lg font-bold text-white">Alugar Infraestrutura</span>
+            <span class="mt-0.5 block text-base sm:text-lg font-bold text-white">Alugar Infraestrutura</span>
           </button>
-          <button type="button" data-front="Comprar Infraestrutura" onclick="selectAutomotiveFront('Comprar Infraestrutura', true)" class="chip-btn rounded-xl border border-slate-600 bg-[#090D16] px-4 py-3.5 text-left text-slate-100 transition">
+          <button type="button" data-front="Comprar Infraestrutura" onclick="selectAutomotiveFront('Comprar Infraestrutura', true)" class="chip-btn rounded-xl border border-slate-600 bg-[#090D16] px-4 py-3 text-left text-slate-100 transition">
             <span class="font-mono-tech text-xs text-emerald-200">FRENTE 02</span>
-            <span class="mt-0.5 block text-lg font-bold text-white">Comprar Infraestrutura</span>
+            <span class="mt-0.5 block text-base sm:text-lg font-bold text-white">Comprar Infraestrutura</span>
           </button>
-          <button type="button" data-front="Integrar + Vendedores" onclick="selectAutomotiveFront('Integrar + Vendedores', true)" class="chip-btn rounded-xl border border-slate-600 bg-[#090D16] px-4 py-3.5 text-left text-slate-100 transition">
+          <button type="button" data-front="Integrar + Vendedores" onclick="selectAutomotiveFront('Integrar + Vendedores', true)" class="chip-btn rounded-xl border border-slate-600 bg-[#090D16] px-4 py-3 text-left text-slate-100 transition">
             <span class="font-mono-tech text-xs text-amber-200">FRENTE 03</span>
-            <span class="mt-0.5 block text-lg font-bold text-white">Integrar + Vendedores</span>
+            <span class="mt-0.5 block text-base sm:text-lg font-bold text-white">Integrar + Vendedores</span>
           </button>
         </div>
 
-        <div class="mt-5 rounded-2xl border border-blue-500/35 bg-[#090D16] p-4 sm:p-6 shadow-2xl">
+        <!-- SVG no desktop/tablet (mantido intacto) -->
+        <div class="mt-5 hidden md:block rounded-2xl border border-blue-500/35 bg-[#090D16] p-4 sm:p-6 shadow-2xl">
           <svg viewBox="0 0 1000 320" class="h-auto min-h-[260px] w-full" fill="none" aria-label="Diagrama Ecossistema Matriz para Sites Subnichados">
             <path id="beam-Alugar Infraestrutura" d="M330 160 C435 160, 465 68, 560 68" stroke="#3B82F6" stroke-width="3" class="beam-cobalt beam-active" />
             <path id="beam-Comprar Infraestrutura" d="M330 160 C435 160, 465 160, 560 160" stroke="#10B981" stroke-width="2.5" class="beam-emerald" />
@@ -456,14 +456,39 @@
             <text x="586" y="272" fill="#FFFFFF" font-family="Inter" font-size="19" font-weight="700">Integrar + Vendedores</text>
           </svg>
         </div>
+
+        <!-- Leitura clara da Matriz no mobile -->
+        <div class="mt-5 md:hidden rounded-2xl border border-blue-500/35 bg-[#090D16] p-4 space-y-3">
+          <div class="rounded-xl border border-blue-500/50 bg-[#0F172A] p-4 space-y-1">
+            <div class="font-mono-tech text-xs font-bold text-blue-300">MATRIZ DE DISTRIBUIÇÃO</div>
+            <div class="text-lg font-bold text-white">Site + GMB + Meta</div>
+            <div class="font-mono-tech text-xs text-emerald-300">UTM · PLACA/MODELO · SYN</div>
+            <div class="font-mono-tech text-xs text-slate-300">↓ libera dados rastreados para 3 ramificações</div>
+          </div>
+
+          <div class="space-y-2.5">
+            <button type="button" onclick="selectAutomotiveFront('Alugar Infraestrutura', true)" class="w-full rounded-xl border border-blue-400/60 bg-[#172554] p-3.5 text-left">
+              <div class="font-mono-tech text-xs font-bold text-blue-200">SUBNICHO 01 · MESA A</div>
+              <div class="text-base font-bold text-white">Alugar Infraestrutura</div>
+            </button>
+            <button type="button" onclick="selectAutomotiveFront('Comprar Infraestrutura', true)" class="w-full rounded-xl border border-emerald-400/50 bg-[#064E3B] p-3.5 text-left">
+              <div class="font-mono-tech text-xs font-bold text-emerald-200">SUBNICHO 02 · MESA B</div>
+              <div class="text-base font-bold text-white">Comprar Infraestrutura</div>
+            </button>
+            <button type="button" onclick="selectAutomotiveFront('Integrar + Vendedores', true)" class="w-full rounded-xl border border-amber-400/50 bg-[#451A03] p-3.5 text-left">
+              <div class="font-mono-tech text-xs font-bold text-amber-200">SUBNICHO 03 · EQUIPE</div>
+              <div class="text-base font-bold text-white">Integrar + Vendedores</div>
+            </button>
+          </div>
+        </div>
       </div>
     </section>
 
     <!-- 2B. TRIAGEM E AGENTE POR VENDEDOR -->
-    <section id="triagem-vivo" class="reveal-telemetry bg-gradient-to-b from-[#1E293B] to-[#F1F5F9] py-16 sm:py-24">
-      <div class="mx-auto grid max-w-7xl grid-cols-1 items-center gap-8 px-4 sm:px-6 lg:grid-cols-12">
-        <div id="notificacaoAgenteBox" class="lg:col-span-6 rounded-3xl border border-amber-500/45 bg-[#090D16] p-7 text-slate-100 shadow-2xl">
-          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-3.5 font-mono-tech text-sm">
+    <section id="triagem-vivo" class="reveal-telemetry bg-gradient-to-b from-[#1E293B] to-[#F1F5F9] py-14 sm:py-20">
+      <div class="mx-auto grid max-w-7xl grid-cols-1 items-center gap-7 px-4 sm:px-6 lg:grid-cols-12">
+        <div id="notificacaoAgenteBox" class="min-w-0 lg:col-span-6 rounded-3xl border border-amber-500/45 bg-[#090D16] p-6 text-slate-100 shadow-2xl">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-3 font-mono-tech text-xs sm:text-sm">
             <span class="inline-flex items-center gap-2 text-amber-300">
               <span class="h-2.5 w-2.5 rounded-full bg-amber-400"></span>
               PLANTÃO 18H–8H · FERIADOS &amp; FDS
@@ -471,48 +496,48 @@
             <span id="agenteLatencia" class="text-emerald-300">0.6s · ATIVO</span>
           </div>
 
-          <div id="bannerPlantaoFrente" class="mt-4 rounded-2xl border border-amber-500/40 bg-amber-950/35 px-4 py-3.5 font-mono-tech text-sm text-amber-100">
+          <div id="bannerPlantaoFrente" class="mt-4 rounded-2xl border border-amber-500/40 bg-amber-950/35 px-4 py-3 font-mono-tech text-xs sm:text-sm text-amber-100">
             Operação fora do expediente (18h às 8h, feriados e fins de semana) — o agente qualifica e deixa o dossiê pronto para <strong>Alugar Infraestrutura</strong>.
           </div>
 
-          <div class="mt-5 space-y-3.5">
+          <div class="mt-4 space-y-3">
             <div id="msgClienteVivo" class="rounded-2xl rounded-tl-sm bg-slate-800 p-4 text-slate-100">
               “Consigo testar a infraestrutura por aluguel antes de assumir o ativo?”
             </div>
             <div id="respostaAgenteBox" class="ml-auto max-w-[94%] rounded-2xl rounded-tr-sm border border-emerald-500/45 bg-emerald-950/55 p-4 text-emerald-100">
               Agente (18h–8h / FDS): “Sim. Deixei o pacote de aluguel com telemetria e triagem pré-configurados para o time comercial abrir às 8h.”
             </div>
-            <div id="msgResumoPlantao" class="rounded-2xl rounded-tl-sm border border-blue-500/35 bg-blue-950/45 p-4 font-mono-tech text-sm text-blue-100">
+            <div id="msgResumoPlantao" class="rounded-2xl rounded-tl-sm border border-blue-500/35 bg-blue-950/45 p-4 font-mono-tech text-xs sm:text-sm text-blue-100">
               Fila noturna/FDS: escopo registrado, trilha UTM preservada e horário reservado.
             </div>
           </div>
         </div>
 
-        <div id="cardPainelVendedor" class="lg:col-span-6 rounded-3xl border-2 border-blue-500/45 bg-white p-7 sm:p-8 shadow-xl transition-colors duration-500">
+        <div id="cardPainelVendedor" class="min-w-0 lg:col-span-6 rounded-3xl border-2 border-blue-500/45 bg-white p-6 sm:p-7 shadow-xl transition-colors duration-500">
           <div class="flex flex-wrap items-center justify-between gap-2">
-            <span id="painelVendedorTitulo" class="font-mono-tech text-sm font-bold uppercase text-slate-600">Painel Comercial · Alugar Infraestrutura</span>
-            <span id="badgeStatusLead" class="rounded-full bg-blue-100 px-4 py-1.5 font-mono-tech text-sm font-bold text-blue-800">
+            <span id="painelVendedorTitulo" class="font-mono-tech text-xs sm:text-sm font-bold uppercase text-slate-600">Painel Comercial · Alugar Infraestrutura</span>
+            <span id="badgeStatusLead" class="rounded-full bg-blue-100 px-3.5 py-1 font-mono-tech text-xs sm:text-sm font-bold text-blue-800">
               Lead Frio (Azul)
             </span>
           </div>
-          <h3 class="mt-4 text-2xl sm:text-3xl font-bold text-slate-900">Qualificação automática sem digitar 1 linha</h3>
-          <p id="painelVendedorDesc" class="mt-3 text-slate-700">
+          <h3 class="mt-3 text-2xl font-bold text-slate-900">Qualificação automática sem digitar 1 linha</h3>
+          <p id="painelVendedorDesc" class="mt-2.5 text-slate-700">
             Enquanto a operação está fora do expediente (18h às 8h, feriados e fins de semana), o agente coleta contexto, filtra curiosos e promove o card para <strong>Reunião Agendada</strong>.
           </p>
-          <div class="mt-6 grid grid-cols-1 sm:grid-cols-3 gap-3.5 font-mono-tech text-sm">
-            <div class="rounded-xl bg-slate-50 p-3.5 border border-slate-200"><span class="text-slate-500">JANELA</span><strong class="mt-1 block text-base text-slate-900">18h–8h / FDS</strong></div>
-            <div class="rounded-xl bg-slate-50 p-3.5 border border-slate-200"><span class="text-slate-500">STATUS</span><strong id="painelStatusCurto" class="mt-1 block text-base text-slate-900">Pré-Triado</strong></div>
-            <div class="rounded-xl bg-slate-50 p-3.5 border border-slate-200"><span class="text-slate-500">ROTA</span><strong id="painelRotaCurta" class="mt-1 block text-base text-emerald-700">Alugar</strong></div>
+          <div class="mt-5 grid grid-cols-1 sm:grid-cols-3 gap-3 font-mono-tech text-xs sm:text-sm">
+            <div class="rounded-xl bg-slate-50 p-3.5 border border-slate-200"><span class="text-slate-500">JANELA</span><strong class="mt-1 block text-slate-900">18h–8h / FDS</strong></div>
+            <div class="rounded-xl bg-slate-50 p-3.5 border border-slate-200"><span class="text-slate-500">STATUS</span><strong id="painelStatusCurto" class="mt-1 block text-slate-900">Pré-Triado</strong></div>
+            <div class="rounded-xl bg-slate-50 p-3.5 border border-slate-200"><span class="text-slate-500">ROTA</span><strong id="painelRotaCurta" class="mt-1 block text-emerald-700">Alugar</strong></div>
           </div>
         </div>
       </div>
     </section>
 
     <!-- 2C. LOOP ORBITAL -->
-    <section id="loop-reativacao" class="reveal-telemetry bg-[#F1F5F9] py-16 sm:py-20">
-      <div class="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-4 sm:px-6 lg:grid-cols-12">
+    <section id="loop-reativacao" class="reveal-telemetry bg-[#F1F5F9] py-14 sm:py-18">
+      <div class="mx-auto grid max-w-7xl grid-cols-1 items-center gap-8 px-4 sm:px-6 lg:grid-cols-12">
         <div class="lg:col-span-5 flex justify-center">
-          <svg viewBox="0 0 320 320" class="h-72 w-72" fill="none" aria-label="Loop Orbital de Reativação de Base">
+          <svg viewBox="0 0 320 320" class="h-64 w-64 sm:h-72 sm:w-72" fill="none" aria-label="Loop Orbital de Reativação de Base">
             <circle cx="160" cy="160" r="118" stroke="#CBD5E1" stroke-width="2" stroke-dasharray="6 6" />
             <g class="orbit-spin">
               <circle cx="160" cy="42" r="11" fill="#F59E0B" />
@@ -526,9 +551,9 @@
           </svg>
         </div>
 
-        <div class="lg:col-span-7 space-y-4">
-          <span class="font-mono-tech text-sm font-bold uppercase tracking-wider text-amber-700">C · Loop Orbital de Recompra</span>
-          <h2 class="text-3xl font-bold text-slate-900 sm:text-4xl">Base antiga em Âmbar vira avaliação VIP em Esmeralda.</h2>
+        <div class="lg:col-span-7 space-y-3">
+          <span class="font-mono-tech text-xs sm:text-sm font-bold uppercase tracking-wider text-amber-700">C · Loop Orbital de Recompra</span>
+          <h2 class="text-2xl font-bold text-slate-900 sm:text-4xl">Base antiga em Âmbar vira avaliação VIP em Esmeralda.</h2>
           <p class="text-slate-700">
             Compra → Revisão/Pós-venda → Troca após 18/24 meses. A garagem não depende só de anúncio novo para girar estoque.
           </p>
@@ -537,33 +562,33 @@
     </section>
 
     <!-- 2D. BENTO GRID -->
-    <section id="bento-busca" class="reveal-telemetry bg-[#F8FAFC] py-16 sm:py-20">
+    <section id="bento-busca" class="reveal-telemetry bg-[#F8FAFC] py-14 sm:py-18">
       <div class="mx-auto max-w-7xl px-4 sm:px-6">
-        <span class="font-mono-tech text-sm font-bold uppercase tracking-wider text-[#2563EB]">D · SEO, GEO, AEO, AIO &amp; SXO</span>
-        <h2 class="mt-2 text-3xl font-bold text-slate-900 sm:text-5xl">Domínio de busca local e respostas generativas.</h2>
+        <span class="font-mono-tech text-xs sm:text-sm font-bold uppercase tracking-wider text-[#2563EB]">D · SEO, GEO, AEO, AIO &amp; SXO</span>
+        <h2 class="mt-2 text-2xl font-bold text-slate-900 sm:text-4xl lg:text-5xl">Domínio de busca local e respostas generativas.</h2>
 
-        <div class="mt-10 grid grid-cols-1 gap-6 md:grid-cols-12">
-          <div class="bento-card md:col-span-4 rounded-3xl border border-slate-200 bg-white p-7 shadow-sm">
+        <div class="mt-8 grid grid-cols-1 gap-5 md:grid-cols-12">
+          <div class="bento-card md:col-span-4 rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
             <div class="flex items-center justify-between">
-              <span class="font-mono-tech text-sm font-bold text-[#2563EB]">GMB + GEO</span>
-              <span class="geo-pin inline-flex h-9 w-9 items-center justify-center rounded-full bg-emerald-100 text-emerald-800 font-bold">●</span>
+              <span class="font-mono-tech text-xs sm:text-sm font-bold text-[#2563EB]">GMB + GEO</span>
+              <span class="geo-pin inline-flex h-8 w-8 items-center justify-center rounded-full bg-emerald-100 text-emerald-800 font-bold">●</span>
             </div>
-            <h3 class="mt-4 text-2xl font-bold text-slate-900">Pin Local no Topo</h3>
+            <h3 class="mt-4 text-xl font-bold text-slate-900">Pin Local no Topo</h3>
             <p class="mt-2 text-slate-700">Passe o mouse para destacar a presença local da garagem no mapa da região.</p>
           </div>
 
-          <div class="bento-card md:col-span-4 rounded-3xl border border-slate-200 bg-white p-7 shadow-sm">
-            <span class="font-mono-tech text-sm font-bold text-[#2563EB]">AI OVERVIEWS · AIO · AEO</span>
-            <h3 class="mt-4 text-2xl font-bold text-slate-900">Citação Generativa</h3>
-            <div class="aio-quote mt-3 rounded-xl border border-slate-200 bg-slate-50 p-4 text-slate-800">
+          <div class="bento-card md:col-span-4 rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
+            <span class="font-mono-tech text-xs sm:text-sm font-bold text-[#2563EB]">AI OVERVIEWS · AIO · AEO</span>
+            <h3 class="mt-4 text-xl font-bold text-slate-900">Citação Generativa</h3>
+            <div class="aio-quote mt-3 rounded-xl border border-slate-200 bg-slate-50 p-3.5 text-slate-800">
               “Recomendação da região para picapes e troca com avaliação imediata.”
             </div>
           </div>
 
-          <div class="bento-card md:col-span-4 rounded-3xl border border-slate-200 bg-white p-7 shadow-sm">
-            <span class="font-mono-tech text-sm font-bold text-[#047857]">RASTREAMENTO 100%</span>
-            <h3 class="mt-4 text-2xl font-bold text-slate-900">Clique → Contrato</h3>
-            <div class="mt-5 flex h-16 items-end gap-2.5">
+          <div class="bento-card md:col-span-4 rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
+            <span class="font-mono-tech text-xs sm:text-sm font-bold text-[#047857]">RASTREAMENTO 100%</span>
+            <h3 class="mt-4 text-xl font-bold text-slate-900">Clique → Contrato</h3>
+            <div class="mt-4 flex h-16 items-end gap-2.5">
               <div class="bar-grow w-1/3 rounded-t bg-blue-500 h-8"></div>
               <div class="bar-grow w-1/3 rounded-t bg-blue-600 h-12"></div>
               <div class="bar-grow w-1/3 rounded-t bg-emerald-500 h-16"></div>
@@ -576,37 +601,37 @@
     <!-- 2D-2. CAPTAÇÃO, TRIAGEM E CONVERSÃO — TESE DE MERCADO (SEM NOMES) -->
     <section id="tese-mercado" class="reveal-telemetry bg-[#F8FAFC] py-12 sm:py-16">
       <div class="mx-auto max-w-7xl px-4 sm:px-6">
-        <div class="rounded-3xl border border-slate-200 bg-white p-7 shadow-sm sm:p-10 space-y-6">
-          <div class="flex flex-col justify-between gap-4 md:flex-row md:items-end">
+        <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm sm:p-9 space-y-6">
+          <div class="flex flex-col justify-between gap-3 md:flex-row md:items-end">
             <div>
-              <span class="font-mono-tech text-sm font-bold uppercase tracking-wider text-[#047857]">D.2 · Captação, Triagem &amp; Conversão</span>
-              <h2 class="mt-2 text-3xl font-bold text-slate-900 sm:text-4xl">A tese que o mercado expõe — e onde a estrutura fecha a ponta.</h2>
+              <span class="font-mono-tech text-xs sm:text-sm font-bold uppercase tracking-wider text-[#047857]">D.2 · Captação, Triagem &amp; Conversão</span>
+              <h2 class="mt-1.5 text-2xl font-bold text-slate-900 sm:text-4xl">A tese que o mercado expõe — e onde a estrutura fecha a ponta.</h2>
             </div>
             <p class="max-w-lg text-slate-700">
               Hoje já entregamos <strong>captação, triagem e conversão</strong> unificadas em cima das lacunas que aparecem nas buscas:
             </p>
           </div>
 
-          <div class="grid grid-cols-1 gap-6 lg:grid-cols-3">
-            <div class="rounded-2xl border border-slate-200 bg-slate-50 p-6 space-y-3">
+          <div class="grid grid-cols-1 gap-5 lg:grid-cols-3">
+            <div class="rounded-2xl border border-slate-200 bg-slate-50 p-5 space-y-2.5">
               <span class="font-mono-tech text-xs font-bold uppercase text-slate-600">Presença &amp; Endereço</span>
-              <h3 class="text-xl font-bold text-slate-900">Cadastro solto não prova operação</h3>
+              <h3 class="text-lg font-bold text-slate-900">Cadastro solto não prova operação</h3>
               <p class="text-slate-700">
                 Endereço em diretório sem confirmação pública de nicho automotivo ou horário ativo não gera giro. A tese exige entidade verificada, prova local e triagem contínua.
               </p>
             </div>
 
-            <div class="rounded-2xl border border-slate-200 bg-slate-50 p-6 space-y-3">
+            <div class="rounded-2xl border border-slate-200 bg-slate-50 p-5 space-y-2.5">
               <span class="font-mono-tech text-xs font-bold uppercase text-blue-800">Mídia &amp; Captura Local</span>
-              <h3 class="text-xl font-bold text-slate-900">Vídeo, SEO, GMN e CRM em silo</h3>
+              <h3 class="text-lg font-bold text-slate-900">Vídeo, SEO, GMN e CRM em silo</h3>
               <p class="text-slate-700">
                 O mercado separa produção audiovisual, Google Ads/Meta Ads, SEO/GMN, LPs e apoio remoto de CRM. Sem amarração única, o lead cai no WhatsApp sem origem auditável nem SLA de resposta.
               </p>
             </div>
 
-            <div class="rounded-2xl border border-slate-200 bg-slate-50 p-6 space-y-3">
+            <div class="rounded-2xl border border-slate-200 bg-slate-50 p-5 space-y-2.5">
               <span class="font-mono-tech text-xs font-bold uppercase text-emerald-800">Estoque &amp; Integração</span>
-              <h3 class="text-xl font-bold text-slate-900">Giro alto exige rastreio por veículo</h3>
+              <h3 class="text-lg font-bold text-slate-900">Giro alto exige rastreio por veículo</h3>
               <p class="text-slate-700">
                 Quando há giro alto de pátio e integração com DMS/ERP/CRM, anúncio genérico desperdiça verba. A tese pede UTM/evento por placa ou modelo conectado à triagem e ao CAC real.
               </p>
@@ -617,60 +642,60 @@
     </section>
 
     <!-- 2E. FAQ // QUEM SOMOS NÓS -->
-    <section id="faq-quem-somos" class="reveal-telemetry bg-[#F8FAFC] py-14 sm:py-20">
+    <section id="faq-quem-somos" class="reveal-telemetry bg-[#F8FAFC] py-12 sm:py-18">
       <div class="mx-auto max-w-7xl px-4 sm:px-6">
-        <div class="rounded-3xl border border-slate-200 bg-white p-7 shadow-sm sm:p-10">
+        <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm sm:p-9">
           <div class="grid gap-8 lg:grid-cols-12 lg:items-start">
-            <div class="lg:col-span-5 space-y-4">
-              <span class="font-mono-tech text-sm font-bold uppercase tracking-wider text-[#2563EB]">E · FAQ // Quem Somos Nós</span>
-              <h2 class="text-3xl font-bold text-slate-900">Infraestrutura feita para girar pátio, não vaidade.</h2>
+            <div class="lg:col-span-5 space-y-3.5">
+              <span class="font-mono-tech text-xs sm:text-sm font-bold uppercase tracking-wider text-[#2563EB]">E · FAQ // Quem Somos Nós</span>
+              <h2 class="text-2xl sm:text-3xl font-bold text-slate-900">Infraestrutura feita para girar pátio, não vaidade.</h2>
               <p class="text-slate-700">
                 A <strong class="text-slate-900">Synaptica · SPA Kars</strong> estrutura a casa para gerar tráfego pago com rastreamento, triagem 24h e integração comercial para garagens e concessionárias em Porto Velho/RO e no Brasil.
               </p>
-              <div class="rounded-2xl border border-emerald-500/35 bg-emerald-50 p-4 font-mono-tech text-sm text-emerald-950">
+              <div class="rounded-2xl border border-emerald-500/35 bg-emerald-50 p-4 font-mono-tech text-xs sm:text-sm text-emerald-950">
                 BASE: Fee ≠ Verba · Placa/Modelo + SLA · UTM + gclid/fbclid + SYN-XXXX.
               </div>
             </div>
 
-            <div class="lg:col-span-7 space-y-4">
-              <details open class="rounded-2xl border border-slate-200 bg-slate-50 p-6">
-                <summary class="cursor-pointer text-lg font-bold text-slate-900">Como fechar sem perder verba em veículo?</summary>
-                <p class="mt-3 text-slate-700">
+            <div class="lg:col-span-7 space-y-3.5">
+              <details open class="rounded-2xl border border-slate-200 bg-slate-50 p-5">
+                <summary class="cursor-pointer font-bold text-slate-900">Como fechar sem perder verba em veículo?</summary>
+                <p class="mt-2.5 text-slate-700">
                   <strong>1. Separe fee de mídia:</strong> exija proposta deixando claro o valor da gestão e a verba de Google/Meta Ads. <strong>2. Exija rastreio de estoque:</strong> peça UTM/evento por placa ou modelo e SLA de resposta no WhatsApp antes de escalar orçamento.
                 </p>
               </details>
 
-              <details class="rounded-2xl border border-slate-200 bg-slate-50 p-6">
-                <summary class="cursor-pointer text-lg font-bold text-slate-900">Vocês respondem “de onde veio esse lead?” e “quanto foi o CAC?”?</summary>
-                <p class="mt-3 text-slate-700">
+              <details class="rounded-2xl border border-slate-200 bg-slate-50 p-5">
+                <summary class="cursor-pointer font-bold text-slate-900">Vocês respondem “de onde veio esse lead?” e “quanto foi o CAC?”?</summary>
+                <p class="mt-2.5 text-slate-700">
                   Sim. O rastreio amarra origem, <em>click IDs</em>, evento por veículo e sessão <strong>SYN-XXXX</strong> até o handoff no WhatsApp, permitindo cruzar investimento de mídia com visitas e fechamentos reais.
                 </p>
               </details>
 
-              <details class="rounded-2xl border border-slate-200 bg-slate-50 p-6">
-                <summary class="cursor-pointer text-lg font-bold text-slate-900">Quem somos nós e por que o botão de Tráfego Pago fica em destaque?</summary>
-                <p class="mt-3 text-slate-700">
+              <details class="rounded-2xl border border-slate-200 bg-slate-50 p-5">
+                <summary class="cursor-pointer font-bold text-slate-900">Quem somos nós e por que o botão de Tráfego Pago fica em destaque?</summary>
+                <p class="mt-2.5 text-slate-700">
                   Operamos arquitetura de aquisição e conversão automotiva. Estruturamos a casa para tráfego pago com atribuição limpa — e, se o cliente preferir, o agente fecha o escopo de tráfego direto na conversa.
                 </p>
               </details>
 
-              <details class="rounded-2xl border border-slate-200 bg-slate-50 p-6">
-                <summary class="cursor-pointer text-lg font-bold text-slate-900">Qual a diferença entre Comprar, Alugar ou Integrar + Vendedores?</summary>
-                <p class="mt-3 text-slate-700">
+              <details class="rounded-2xl border border-slate-200 bg-slate-50 p-5">
+                <summary class="cursor-pointer font-bold text-slate-900">Qual a diferença entre Comprar, Alugar ou Integrar + Vendedores?</summary>
+                <p class="mt-2.5 text-slate-700">
                   <strong>Compra</strong> entrega o ativo próprio; <strong>Aluguel</strong> preserva caixa com entrada ágil; <strong>Integrar + Vendedores</strong> conecta triagem, fila e reativação de base à mesa da garagem.
                 </p>
               </details>
 
-              <details class="rounded-2xl border border-slate-200 bg-slate-50 p-6">
-                <summary class="cursor-pointer text-lg font-bold text-slate-900">O que acontece fora do horário comercial (18h–8h, feriados e FDS)?</summary>
-                <p class="mt-3 text-slate-700">
+              <details class="rounded-2xl border border-slate-200 bg-slate-50 p-5">
+                <summary class="cursor-pointer font-bold text-slate-900">O que acontece fora do horário comercial (18h–8h, feriados e FDS)?</summary>
+                <p class="mt-2.5 text-slate-700">
                   O agente qualifica o interesse, mantém o código da sessão e prepara o resumo para o time abrir o expediente sem perder lead frio.
                 </p>
               </details>
 
-              <details class="rounded-2xl border border-slate-200 bg-slate-50 p-6">
-                <summary class="cursor-pointer text-lg font-bold text-slate-900">Por que não depender de serviços soltos de mídia, LP ou CRM?</summary>
-                <p class="mt-3 text-slate-700">
+              <details class="rounded-2xl border border-slate-200 bg-slate-50 p-5">
+                <summary class="cursor-pointer font-bold text-slate-900">Por que não depender de serviços soltos de mídia, LP ou CRM?</summary>
+                <p class="mt-2.5 text-slate-700">
                   Serviços desconectados entregam peça sem telemetria de pátio. A Synaptica entrega captação, triagem e conversão já integradas ao rastreio por veículo, ao CAC auditável e ao modelo de compra ou aluguel.
                 </p>
               </details>
@@ -683,91 +708,91 @@
     <!-- 3. COMPRA, ALUGUEL & ENVIO WHATSAPP -->
     <section id="aquisicao" class="reveal-telemetry bg-[#F8FAFC] pb-20">
       <div class="mx-auto max-w-7xl px-4 sm:px-6">
-        <div class="rounded-3xl border border-slate-200 bg-white p-7 shadow-sm sm:p-10">
-          <div class="grid gap-6 lg:grid-cols-3">
-            <div id="card-COMPRA" onclick="irParaPainelEnvio('COMPRA')" class="route-card is-selected cursor-pointer rounded-2xl border-2 border-slate-200 p-6 flex flex-col justify-between">
+        <div class="rounded-3xl border border-slate-200 bg-white p-5 shadow-sm sm:p-9">
+          <div class="grid gap-5 lg:grid-cols-3">
+            <div id="card-COMPRA" onclick="irParaPainelEnvio('COMPRA')" class="route-card is-selected min-w-0 cursor-pointer rounded-2xl border-2 border-slate-200 p-6 flex flex-col justify-between">
               <div>
                 <span class="rounded-full bg-[#090D16] px-3.5 py-1 font-mono-tech text-xs font-bold text-[#10B981]">01 · COMPRA</span>
-                <h3 class="mt-4 text-2xl font-bold text-slate-900">Comprar Infraestrutura</h3>
+                <h3 class="mt-3 text-xl sm:text-2xl font-bold text-slate-900">Comprar Infraestrutura</h3>
                 <p class="mt-2 text-slate-700">Ativo próprio com sites subnichados, triagem 24h e telemetria permanente.</p>
               </div>
-              <button type="button" onclick="event.stopPropagation(); irParaPainelEnvio('COMPRA')" class="cta-gleam mt-6 w-full rounded-xl bg-[#10B981] px-4 py-3.5 font-mono-tech text-sm font-bold uppercase text-[#04130D]">
+              <button type="button" onclick="event.stopPropagation(); irParaPainelEnvio('COMPRA')" class="cta-gleam mt-5 w-full rounded-xl bg-[#10B981] px-4 py-3 font-mono-tech text-sm font-bold uppercase text-[#04130D]">
                 Iniciar via Compra
               </button>
             </div>
 
-            <div id="card-ALUGUEL" onclick="irParaPainelEnvio('ALUGUEL')" class="route-card cursor-pointer rounded-2xl border-2 border-slate-200 p-6 flex flex-col justify-between">
+            <div id="card-ALUGUEL" onclick="irParaPainelEnvio('ALUGUEL')" class="route-card min-w-0 cursor-pointer rounded-2xl border-2 border-slate-200 p-6 flex flex-col justify-between">
               <div>
                 <span class="rounded-full bg-blue-100 px-3.5 py-1 font-mono-tech text-xs font-bold text-blue-800">02 · ALUGUEL</span>
-                <h3 class="mt-4 text-2xl font-bold text-slate-900">Alugar Infraestrutura</h3>
+                <h3 class="mt-3 text-xl sm:text-2xl font-bold text-slate-900">Alugar Infraestrutura</h3>
                 <p class="mt-2 text-slate-700">Entrada ágil preservando caixa, com opção de migrar para compra própria.</p>
               </div>
-              <button type="button" onclick="event.stopPropagation(); irParaPainelEnvio('ALUGUEL')" class="cta-gleam mt-6 w-full rounded-xl bg-[#2563EB] px-4 py-3.5 font-mono-tech text-sm font-bold uppercase text-white">
+              <button type="button" onclick="event.stopPropagation(); irParaPainelEnvio('ALUGUEL')" class="cta-gleam mt-5 w-full rounded-xl bg-[#2563EB] px-4 py-3 font-mono-tech text-sm font-bold uppercase text-white">
                 Iniciar via Aluguel
               </button>
             </div>
 
-            <div id="card-INTEGRAR" onclick="irParaPainelEnvio('INTEGRAR')" class="route-card cursor-pointer rounded-2xl border-2 border-slate-200 p-6 flex flex-col justify-between">
+            <div id="card-INTEGRAR" onclick="irParaPainelEnvio('INTEGRAR')" class="route-card min-w-0 cursor-pointer rounded-2xl border-2 border-slate-200 p-6 flex flex-col justify-between">
               <div>
                 <span class="rounded-full bg-amber-100 px-3.5 py-1 font-mono-tech text-xs font-bold text-amber-900">03 · INTEGRAR</span>
-                <h3 class="mt-4 text-2xl font-bold text-slate-900">Integrar + Vendedores</h3>
+                <h3 class="mt-3 text-xl sm:text-2xl font-bold text-slate-900">Integrar + Vendedores</h3>
                 <p class="mt-2 text-slate-700">Operação integrada com roteamento por vendedor, lastro e reativação de base.</p>
               </div>
-              <button type="button" onclick="event.stopPropagation(); irParaPainelEnvio('INTEGRAR')" class="cta-gleam mt-6 w-full rounded-xl border-2 border-slate-900 bg-white px-4 py-3.5 font-mono-tech text-sm font-bold uppercase text-slate-900">
+              <button type="button" onclick="event.stopPropagation(); irParaPainelEnvio('INTEGRAR')" class="cta-gleam mt-5 w-full rounded-xl border-2 border-slate-900 bg-white px-4 py-3 font-mono-tech text-sm font-bold uppercase text-slate-900">
                 Integrar + Vendedores
               </button>
             </div>
           </div>
 
-          <div id="painelEnvio" class="mt-8 rounded-2xl border border-slate-200 bg-slate-50 p-6 sm:p-8 transition-shadow duration-300">
-            <div class="mb-5 flex flex-wrap items-center justify-between gap-3">
-              <span class="font-mono-tech text-sm font-bold uppercase text-slate-800">1. Configure os dados antes de enviar com rastreio</span>
-              <span id="modeloAtivoBadge" class="rounded-full bg-emerald-100 px-4 py-1.5 font-mono-tech text-sm font-bold text-emerald-900">MODELO: COMPRA</span>
+          <div id="painelEnvio" class="mt-7 min-w-0 overflow-hidden rounded-2xl border border-slate-200 bg-slate-50 p-4 sm:p-7 transition-shadow duration-300">
+            <div class="mb-4 flex flex-wrap items-center justify-between gap-2.5">
+              <span class="font-mono-tech text-xs sm:text-sm font-bold uppercase text-slate-800">1. Configure os dados antes de enviar com rastreio</span>
+              <span id="modeloAtivoBadge" class="rounded-full bg-emerald-100 px-3.5 py-1 font-mono-tech text-xs sm:text-sm font-bold text-emerald-900">MODELO: COMPRA</span>
             </div>
 
-            <div class="grid gap-4 sm:grid-cols-3">
-              <input id="garageName" type="text" placeholder="Garagem ou Concessionária (Ex.: Auto Prime)" oninput="updateSummaryAndMessage()" class="rounded-xl border border-slate-300 bg-white px-4 py-3.5 text-lg text-slate-900" />
-              <input id="vehicleRef" type="text" placeholder="Placa ou Modelo foco (Ex.: Hilux / ABC1D23)" oninput="updateSummaryAndMessage()" class="rounded-xl border border-slate-300 bg-white px-4 py-3.5 text-lg text-slate-900" />
-              <select id="frontSelect" onchange="selectAutomotiveFront(this.value, false)" class="rounded-xl border border-slate-300 bg-white px-4 py-3.5 text-lg text-slate-900">
+            <div class="grid grid-cols-1 gap-3.5 sm:grid-cols-3">
+              <input id="garageName" type="text" placeholder="Garagem ou Concessionária" oninput="updateSummaryAndMessage()" class="min-w-0 w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-base text-slate-900" />
+              <input id="vehicleRef" type="text" placeholder="Placa ou Modelo (Ex.: Hilux)" oninput="updateSummaryAndMessage()" class="min-w-0 w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-base text-slate-900" />
+              <select id="frontSelect" onchange="selectAutomotiveFront(this.value, false)" class="min-w-0 w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-base text-slate-900">
                 <option value="Alugar Infraestrutura" selected>Alugar Infraestrutura</option>
                 <option value="Comprar Infraestrutura">Comprar Infraestrutura</option>
                 <option value="Integrar + Vendedores">Integrar + Vendedores</option>
               </select>
             </div>
 
-            <div class="mt-5 rounded-xl border border-slate-200 bg-white p-5">
-              <div class="flex flex-wrap items-center justify-between gap-2 font-mono-tech text-sm text-slate-600">
+            <div class="mt-4 min-w-0 rounded-xl border border-slate-200 bg-white p-4">
+              <div class="flex flex-wrap items-center justify-between gap-2 font-mono-tech text-xs sm:text-sm text-slate-600">
                 <span>MENSAGEM · (69) 98108-7781</span>
                 <button type="button" onclick="copyMessageToClipboard()" class="font-bold text-[#2563EB] hover:underline">
                   <span id="copyLabel">Copiar texto</span>
                 </button>
               </div>
-              <p id="whatsappPreview" class="mt-3 break-words font-mono-tech text-sm sm:text-base text-slate-900"></p>
+              <p id="whatsappPreview" class="mt-2.5 break-words font-mono-tech text-xs sm:text-sm text-slate-900"></p>
             </div>
 
-            <div class="mt-5 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-              <div class="flex flex-wrap gap-3">
-                <button type="button" onclick="downloadRobotsTxt()" class="rounded-lg border border-slate-300 bg-white px-4 py-2.5 font-mono-tech text-sm font-semibold text-slate-800">Baixar robots.txt</button>
-                <button type="button" onclick="downloadSitemapXml()" class="rounded-lg border border-slate-300 bg-white px-4 py-2.5 font-mono-tech text-sm font-semibold text-slate-800">Baixar sitemap.xml</button>
+            <div class="mt-4 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+              <div class="flex flex-wrap gap-2.5">
+                <button type="button" onclick="downloadRobotsTxt()" class="rounded-lg border border-slate-300 bg-white px-3.5 py-2 font-mono-tech text-xs sm:text-sm font-semibold text-slate-800">Baixar robots.txt</button>
+                <button type="button" onclick="downloadSitemapXml()" class="rounded-lg border border-slate-300 bg-white px-3.5 py-2 font-mono-tech text-xs sm:text-sm font-semibold text-slate-800">Baixar sitemap.xml</button>
               </div>
 
-              <div class="flex flex-wrap items-center gap-3">
-                <button id="btnCtaBase" type="button" onclick="triggerWhatsApp(null, false)" class="cta-gleam rounded-xl bg-[#10B981] px-6 py-4 text-base sm:text-lg font-bold text-[#04130D]">
+              <div class="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-2.5">
+                <button id="btnCtaBase" type="button" onclick="triggerWhatsApp(null, false)" class="cta-gleam rounded-xl bg-[#10B981] px-5 py-3.5 text-sm sm:text-base font-bold text-[#04130D]">
                   Enviar para o WhatsApp (69) 98108-7781
                 </button>
-                <button id="btnCtaTrafego" type="button" onclick="triggerWhatsApp(null, true)" class="btn-trafego-pulse rounded-xl border border-emerald-300/70 bg-emerald-950 px-6 py-4 text-base sm:text-lg font-bold text-emerald-200 hover:bg-[#10B981] hover:text-[#04130D]">
+                <button id="btnCtaTrafego" type="button" onclick="triggerWhatsApp(null, true)" class="btn-trafego-pulse rounded-xl border border-emerald-300/70 bg-emerald-950 px-5 py-3.5 text-sm sm:text-base font-bold text-emerald-200 hover:bg-[#10B981] hover:text-[#04130D]">
                   Tráfego Pago
                 </button>
               </div>
             </div>
-            <p id="statusFeedback" class="mt-3 font-mono-tech text-sm font-semibold text-[#047857]" role="status" aria-live="polite"></p>
+            <p id="statusFeedback" class="mt-3 font-mono-tech text-xs sm:text-sm font-semibold text-[#047857]" role="status" aria-live="polite"></p>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="border-t border-slate-200 bg-white py-8 text-base text-slate-700">
+  <footer class="border-t border-slate-200 bg-white py-7 text-sm sm:text-base text-slate-700">
     <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-4 sm:px-6">
       <span class="font-bold tracking-wider text-slate-900 uppercase">SYNAPTICA · SPA Kars · Garagens &amp; Concessionárias</span>
       <span class="font-mono-tech text-[#2563EB]">Origem auditada. Fee ≠ Verba. CAC &amp; LTV sob controle.</span>
@@ -875,7 +900,7 @@
 
       if (badge && card) {
         badge.textContent = 'Escopo Pronto (Esmeralda)';
-        badge.className = 'rounded-full bg-emerald-100 px-4 py-1.5 font-mono-tech text-sm font-bold text-emerald-900';
+        badge.className = 'rounded-full bg-emerald-100 px-3.5 py-1 font-mono-tech text-xs sm:text-sm font-bold text-emerald-900';
         card.className = card.className.replace('border-blue-500/45', 'border-emerald-500');
       }
 
@@ -916,7 +941,7 @@
 
       if (painel) {
         const header = document.querySelector('header');
-        const offset = (header ? header.getBoundingClientRect().height : 84) + 24;
+        const offset = (header ? header.getBoundingClientRect().height : 76) + 20;
         const top = Math.max(0, painel.getBoundingClientRect().top + window.scrollY - offset);
         try { painel.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {}
         window.scrollTo({ top, behavior: 'smooth' });
