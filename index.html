@@ -283,8 +283,8 @@
       <nav class="hidden items-center gap-4 text-[0.95rem] font-medium text-slate-200 xl:flex">
         <a href="#verba-estoque" class="whitespace-nowrap hover:text-emerald-400">Verba &amp; Estoque</a>
         <a href="#matriz-subnichos" class="whitespace-nowrap hover:text-blue-400">Matriz &amp; Rotas</a>
+        <a href="#diagnostico-forms-kars" class="whitespace-nowrap hover:text-emerald-400">Diagnóstico Forms</a>
         <a href="#triagem-vivo" class="whitespace-nowrap hover:text-emerald-400">Agente ao Vivo</a>
-        <a href="#tese-mercado" class="whitespace-nowrap hover:text-blue-400">Tese de Mercado</a>
         <a href="#faq-quem-somos" class="whitespace-nowrap hover:text-amber-400">FAQ</a>
         <a href="#aquisicao" class="cta-gleam inline-flex shrink-0 items-center whitespace-nowrap rounded-full bg-[#10B981] px-4 py-2 font-semibold text-[#04130D]">
           Compra &amp; Aluguel
@@ -323,6 +323,9 @@
               <span class="h-2.5 w-2.5 rounded-full bg-[#04130D]"></span>
               <span>Tráfego Pago</span>
             </button>
+            <a href="#diagnostico-forms-kars" class="cta-gleam inline-flex items-center justify-center rounded-xl border border-emerald-400/50 bg-emerald-950/50 px-5 py-3.5 text-base sm:text-lg font-semibold text-emerald-200">
+              Abrir Diagnóstico Forms
+            </a>
             <button type="button" onclick="irParaPainelEnvio('COMPRA')" class="cta-gleam inline-flex items-center justify-center rounded-xl bg-emerald-500/90 px-5 py-3.5 text-base sm:text-lg font-bold text-[#04130D]">
               Comprar Infraestrutura
             </button>
@@ -430,7 +433,6 @@
           </button>
         </div>
 
-        <!-- SVG no desktop/tablet (mantido intacto) -->
         <div class="mt-5 hidden md:block rounded-2xl border border-blue-500/35 bg-[#090D16] p-4 sm:p-6 shadow-2xl">
           <svg viewBox="0 0 1000 320" class="h-auto min-h-[260px] w-full" fill="none" aria-label="Diagrama Ecossistema Matriz para Sites Subnichados">
             <path id="beam-Alugar Infraestrutura" d="M330 160 C435 160, 465 68, 560 68" stroke="#3B82F6" stroke-width="3" class="beam-cobalt beam-active" />
@@ -457,7 +459,6 @@
           </svg>
         </div>
 
-        <!-- Leitura clara da Matriz no mobile -->
         <div class="mt-5 md:hidden rounded-2xl border border-blue-500/35 bg-[#090D16] p-4 space-y-3">
           <div class="rounded-xl border border-blue-500/50 bg-[#0F172A] p-4 space-y-1">
             <div class="font-mono-tech text-xs font-bold text-blue-300">MATRIZ DE DISTRIBUIÇÃO</div>
@@ -479,6 +480,39 @@
               <div class="font-mono-tech text-xs font-bold text-amber-200">SUBNICHO 03 · EQUIPE</div>
               <div class="text-base font-bold text-white">Integrar + Vendedores</div>
             </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2A-2. DIAGNÓSTICO FORMS (IA MACHINE / GOOGLE FORMS EMBUTIDO · UTM: forms_kars) -->
+    <section id="diagnostico-forms-kars" class="reveal-telemetry border-b border-slate-700/60 bg-[#090D16] py-14 text-slate-50 sm:py-18">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6">
+        <div class="rounded-3xl border border-emerald-500/40 bg-[#0F1624] p-6 sm:p-9 space-y-5 shadow-2xl">
+          <div class="flex flex-col justify-between gap-3 border-b border-slate-800 pb-4 lg:flex-row lg:items-end">
+            <div class="space-y-1.5 max-w-3xl">
+              <span class="font-mono-tech text-xs sm:text-sm font-bold uppercase tracking-wider text-[#10B981]">A.2 · Diagnóstico Forms · URL Própria (forms_kars)</span>
+              <h2 class="text-2xl sm:text-4xl font-bold text-white">Mapeie os gargalos do pátio antes de ir para o WhatsApp.</h2>
+              <p class="text-slate-200">
+                Responda sobre separação de fee vs. mídia, rastreio por placa/modelo, origem/CAC e plantão 18h–8h para qualificar o lead mesmo antes do clique direto.
+              </p>
+            </div>
+            <span id="badgeUtmKars" class="shrink-0 rounded-full border border-emerald-500/40 bg-emerald-950/60 px-3.5 py-1.5 font-mono-tech text-xs sm:text-sm font-bold text-emerald-300">
+              UTM: forms_kars · SYN-0000
+            </span>
+          </div>
+
+          <div class="overflow-hidden rounded-2xl border border-slate-700 bg-white">
+            <iframe
+              id="iframeFormsKars"
+              src="https://docs.google.com/forms/d/e/1FAIpQLSfx_FCHxwqc6tERhdIgFJBp4gFTGSB2N_XzvLaNcc6IMwtxGg/viewform?embedded=true&utm_source=spa_kars&utm_medium=embed&utm_campaign=forms_kars"
+              width="640"
+              height="961"
+              class="w-full min-h-[780px] border-0"
+              loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin"
+              title="Diagnóstico SPA Kars — Garagens & Concessionárias"
+            >Carregando…</iframe>
           </div>
         </div>
       </div>
@@ -801,6 +835,7 @@
 
   <script>
     const FRONTS = ['Alugar Infraestrutura', 'Comprar Infraestrutura', 'Integrar + Vendedores'];
+    const UTM_FORMS_KARS = 'forms_kars';
     const PLANTAO_COPY = {
       'Alugar Infraestrutura': {
         banner: 'Operação fora do expediente (18h às 8h, feriados e fins de semana) — o agente qualifica e deixa o dossiê pronto para <strong>Alugar Infraestrutura</strong>.',
@@ -852,8 +887,8 @@
     function extractUtmParams() {
       const params = new URLSearchParams(window.location.search);
       const src = (params.get('utm_source') || '').trim() || readStore('syn_auto_src') || 'instagram_garagens';
-      const med = (params.get('utm_medium') || '').trim() || readStore('syn_auto_med') || 'perfil_subnichado';
-      const cmp = (params.get('utm_campaign') || '').trim() || readStore('syn_auto_cmp') || 'synaptica_spa_kars';
+      const med = (params.get('utm_medium') || '').trim() || readStore('syn_auto_med') || 'embed';
+      const cmp = (params.get('utm_campaign') || '').trim() || UTM_FORMS_KARS;
       const gclid = (params.get('gclid') || '').trim() || readStore('syn_auto_gclid') || '';
       const fbclid = (params.get('fbclid') || '').trim() || readStore('syn_auto_fbclid') || '';
       writeStore('syn_auto_src', src);
@@ -862,6 +897,22 @@
       if (gclid) writeStore('syn_auto_gclid', gclid);
       if (fbclid) writeStore('syn_auto_fbclid', fbclid);
       return { utm_source: src, utm_medium: med, utm_campaign: cmp, gclid, fbclid };
+    }
+
+    function syncFormsKarsIframe() {
+      const iframe = document.getElementById('iframeFormsKars');
+      if (!iframe) return;
+      const base = 'https://docs.google.com/forms/d/e/1FAIpQLSfx_FCHxwqc6tERhdIgFJBp4gFTGSB2N_XzvLaNcc6IMwtxGg/viewform';
+      const qs = new URLSearchParams({
+        embedded: 'true',
+        utm_source: appState.utm.utm_source,
+        utm_medium: 'embed',
+        utm_campaign: UTM_FORMS_KARS,
+        utm_content: appState.sessionId
+      });
+      iframe.src = `${base}?${qs.toString()}`;
+      const badge = document.getElementById('badgeUtmKars');
+      if (badge) badge.textContent = `UTM: ${UTM_FORMS_KARS} · ${appState.sessionId}`;
     }
 
     function highlightDiagramRoute(frontValue) {
@@ -986,7 +1037,7 @@
         `Operação: ${garage}`,
         `Placa/Modelo: ${vehicle}`,
         `Sessão: ${appState.sessionId}`,
-        `UTM: ${appState.utm.utm_source} | ${appState.utm.utm_medium} | ${appState.utm.utm_campaign} (${clickIds})`,
+        `UTM: ${appState.utm.utm_source} | ${appState.utm.utm_medium} | ${UTM_FORMS_KARS} (${clickIds})`,
       ].join(' | ');
     }
 
@@ -1006,6 +1057,7 @@
         session: appState.sessionId,
         model: appState.model,
         front: appState.front,
+        utm_campaign: UTM_FORMS_KARS,
         trafego_pago: Boolean(withTraffic || appState.trafegoPago),
       });
       if (typeof window.SYNAPTICA_API_HOOK === 'function') {
@@ -1087,6 +1139,7 @@
     document.addEventListener('DOMContentLoaded', () => {
       const badge = document.getElementById('sessionBadge');
       if (badge) badge.textContent = `SESSÃO ${appState.sessionId}`;
+      syncFormsKarsIframe();
       document.querySelectorAll('.reveal-telemetry').forEach((el) => observer.observe(el));
       highlightDiagramRoute(appState.front);
       atualizarNotificacaoPlantao(appState.front);
